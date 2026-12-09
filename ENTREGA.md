@@ -17,11 +17,11 @@ Cuentas y pedidos se guardan en una base de datos Supabase de producción. No ha
 
 ## 2. Código fuente
 
-`petlife-codigo-fuente.zip` (va junto a este documento). No necesita compilación ni dependencias.
+Repositorio público: **https://github.com/lordfrijolito013/petlife** (también se puede bajar como zip con el botón "Code" → "Download ZIP"). No necesita compilación ni dependencias.
 
 Para correrlo en una computadora:
 
-1. Descomprime el zip y abre una terminal en la carpeta `petlife`.
+1. Clona el repositorio (`git clone https://github.com/lordfrijolito013/petlife.git`) o descomprime el zip, y abre una terminal en la carpeta `petlife`.
 2. Levanta un servidor estático, por ejemplo `npx serve .` o `python -m http.server 3000`.
 3. Abre http://localhost:3000.
 

@@ -1,0 +1,160 @@
+[
+ {
+  "area": "Portada",
+  "nombre": "Computadora: la foto carga en WebP, el texto a la izquierda y el perro a la derecha",
+  "estado": "APROBADO",
+  "nota": "golden-1600.webp"
+ },
+ {
+  "area": "Portada",
+  "nombre": "Los 3 puntos se ven sobre la foto; la tarjeta abre, se cierra con Esc (vuelve el foco) y con un clic afuera",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Portada",
+  "nombre": "Con ratón, las capas siguen al cursor (la foto y las motas en sentidos opuestos)",
+  "estado": "APROBADO",
+  "nota": "foto -11.4 px, motas 18.0 px"
+ },
+ {
+  "area": "Portada",
+  "nombre": "Botón principal lleva al configurador; el secundario a \"Cómo funciona\"",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Portada",
+  "nombre": "Celular 390 px: foto arriba y texto abajo, botón visible, sin seguir al cursor",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Portada",
+  "nombre": "Celular: los puntos abren su tarjeta dentro de la pantalla",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Portada",
+  "nombre": "Celular 360 px: foto arriba y texto abajo, botón visible, sin seguir al cursor",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Portada",
+  "nombre": "Menos movimiento: sin animaciones ni parallax",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Portada",
+  "nombre": "Si la foto no carga: queda un fondo de amanecer, sin puntos, y el texto se lee",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Accesibilidad",
+  "nombre": "index.html (claro): sin fallas graves de axe (WCAG 2.1 AA)",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Accesibilidad",
+  "nombre": "index.html (oscuro): sin fallas graves de axe (WCAG 2.1 AA)",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Accesibilidad",
+  "nombre": "mi-petlife.html (claro): sin fallas graves de axe (WCAG 2.1 AA)",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Accesibilidad",
+  "nombre": "mi-petlife.html (oscuro): sin fallas graves de axe (WCAG 2.1 AA)",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Accesibilidad",
+  "nombre": "confianza.html (claro): sin fallas graves de axe (WCAG 2.1 AA)",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Accesibilidad",
+  "nombre": "confianza.html (oscuro): sin fallas graves de axe (WCAG 2.1 AA)",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Accesibilidad",
+  "nombre": "Teclado: \"Saltar al contenido\" es lo primero y el foco se ve",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Accesibilidad",
+  "nombre": "Teclado: las hojas atrapan el foco y Esc regresa al botón que las abrió",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Rendimiento",
+  "nombre": "Inicio a 1440 px: peso, solicitudes y LCP",
+  "estado": "APROBADO",
+  "nota": "223 KB en 21 solicitudes (foto de portada 88 KB), LCP 1380 ms, DOM listo 436 ms con red simulada de 16 Mb/s"
+ },
+ {
+  "area": "Rendimiento",
+  "nombre": "Inicio a 390 px: peso, solicitudes y LCP",
+  "estado": "APROBADO",
+  "nota": "245 KB en 21 solicitudes (foto de portada 110 KB), LCP 1076 ms, DOM listo 452 ms con red simulada de 16 Mb/s"
+ },
+ {
+  "area": "Rendimiento",
+  "nombre": "Tiempos reales en Netlify y en un celular real",
+  "estado": "NO VERIFICADO",
+  "nota": "Se midió en local con red simulada; falta una medición con Lighthouse sobre el sitio publicado."
+ },
+ {
+  "area": "Seguridad",
+  "nombre": "Ninguna clave secreta en el sitio",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Seguridad",
+  "nombre": "La función del asistente lee su clave del servidor, no del sitio",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Seguridad",
+  "nombre": "El esquema de Supabase activa RLS en cada tabla con datos de clientes",
+  "estado": "APROBADO",
+  "nota": "11 tablas (revisión del archivo, no de una base en vivo)"
+ },
+ {
+  "area": "Seguridad",
+  "nombre": "Encabezados de seguridad en Netlify",
+  "estado": "PARCIAL",
+  "nota": "Tiene nosniff y Referrer-Policy; faltan Content-Security-Policy, X-Frame-Options|frame-ancestors, Permissions-Policy",
+  "prioridad": "P3"
+ },
+ {
+  "area": "Técnico",
+  "nombre": "Archivos sin uso publicados",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Técnico",
+  "nombre": "Tamaño de los módulos",
+  "estado": "PARCIAL",
+  "nota": "recorrido.js 766 líneas, mi-petlife.js 537 líneas, inicio.js 476 líneas, tienda.js 452 líneas, nucleo.js 403 líneas",
+  "prioridad": "P3"
+ }
+]

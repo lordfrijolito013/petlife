@@ -1,0 +1,1598 @@
+[
+ {
+  "area": "Navegación",
+  "nombre": "index.html: enlaces a secciones de la misma página",
+  "estado": "APROBADO",
+  "nota": "72 enlaces internos"
+ },
+ {
+  "area": "Navegación",
+  "nombre": "index.html: enlaces a otras páginas y archivos del sitio",
+  "estado": "APROBADO",
+  "nota": "3 destinos"
+ },
+ {
+  "area": "Técnico",
+  "nombre": "index.html: sin errores de consola ni solicitudes fallidas al cargar",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "confianza.html: enlaces a secciones de la misma página",
+  "estado": "APROBADO",
+  "nota": "9 enlaces internos"
+ },
+ {
+  "area": "Navegación",
+  "nombre": "confianza.html: enlaces a otras páginas y archivos del sitio",
+  "estado": "APROBADO",
+  "nota": "23 destinos"
+ },
+ {
+  "area": "Técnico",
+  "nombre": "confianza.html: sin errores de consola ni solicitudes fallidas al cargar",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "mi-petlife.html: enlaces a secciones de la misma página",
+  "estado": "APROBADO",
+  "nota": "12 enlaces internos"
+ },
+ {
+  "area": "Navegación",
+  "nombre": "mi-petlife.html: enlaces a otras páginas y archivos del sitio",
+  "estado": "APROBADO",
+  "nota": "10 destinos"
+ },
+ {
+  "area": "Técnico",
+  "nombre": "mi-petlife.html: sin errores de consola ni solicitudes fallidas al cargar",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "academico.html: enlaces a secciones de la misma página",
+  "estado": "APROBADO",
+  "nota": "44 enlaces internos"
+ },
+ {
+  "area": "Navegación",
+  "nombre": "academico.html: enlaces a otras páginas y archivos del sitio",
+  "estado": "APROBADO",
+  "nota": "23 destinos"
+ },
+ {
+  "area": "Técnico",
+  "nombre": "academico.html: sin errores de consola ni solicitudes fallidas al cargar",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Enlaces externos (Profeco, leyes, fuentes, redes)",
+  "estado": "NO VERIFICADO",
+  "nota": "No se abrieron uno por uno: dependen de sitios de terceros."
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Menú de escritorio: #como-funciona",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Menú de escritorio: #la-caja",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Menú de escritorio: #planes",
+  "estado": "FALLIDO",
+  "nota": "la sección quedó en y=-132",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Menú de escritorio: Mi PetLife abre su página",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Botón Atrás del navegador regresa a la página anterior",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Celular: el botón Menú abre el menú",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Celular: Esc cierra el menú",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Celular, menú: #arma-su-plan",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Celular, menú: #la-caja",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Celular, menú: #planes",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Celular, menú: #como-funciona",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Celular, menú: #tranquilidad",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Celular, menú: #derechos",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Celular, menú: #preguntas",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Celular, menú: #encuesta",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Celular, menú: #blog",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Celular, menú: #aviso",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Ruta vieja ?ir=la-caja lleva a #la-caja",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Ruta vieja ?desde=landing lleva a #arma-su-plan",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Ruta vieja ?ir=derechos lleva a #derechos",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Ruta inexistente responde 404",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Página 404 propia con estilos y regreso al sitio, también en una ruta anidada",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Redirecciones 301 de netlify.toml (/landing, /productos, /legal)",
+  "estado": "NO VERIFICADO",
+  "nota": "Solo funcionan en Netlify; en local se probaron los destinos (?ir=, ?desde=)."
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Pantalla de carga se quita sola",
+  "estado": "APROBADO",
+  "nota": "oculta"
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Celular (360 px): mi-petlife.html muestra sus 4 enlaces (con Arma su plan) sin tapar el contenido",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Celular (360 px): confianza.html muestra sus 4 enlaces (con Arma su plan) sin tapar el contenido",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Carga los 11 productos con precio y foto",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Todas las fotos del catálogo y de las fichas existen",
+  "estado": "APROBADO",
+  "nota": "22 imágenes"
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Las fotos se ven al desplazarse (cargan de verdad)",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Búsqueda por marca, sin acentos y por varias palabras",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Sin resultados: mensaje y botón para limpiar",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Categoría \"alimento\"",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Categoría \"premios\"",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Categoría \"higiene\"",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Categoría \"juguetes\"",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Categoría \"paseo\"",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Filtro por marca",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Filtro por precio",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Filtros de etapa y \"sensible a la res\"",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Ordenar por precio (asc)",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Ordenar por precio (desc)",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Ordenar por nombre",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Ficha completa: abre, muestra etiqueta, envío, fuente y se cierra con Esc",
+  "estado": "FALLIDO",
+  "nota": "Esc no la cerró",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Productos relacionados abren su ficha",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Cantidad en la ficha: no acepta 0, negativos ni más de 20; el precio se actualiza",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Enlace directo ?producto=kong abre su ficha",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Enlace a un producto que no existe no rompe la página",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Estados \"cargando\" y \"error\" del catálogo",
+  "estado": "NO VERIFICADO",
+  "nota": "El catálogo viene en datos.js con la página (no hay petición que pueda tardar o fallar). Con Supabase tampoco se lee de la base."
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Selección de presentaciones",
+  "estado": "NO VERIFICADO",
+  "nota": "Cada producto tiene una sola presentación (la que vende la tienda); no hay selector que probar."
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Producto no disponible: se explica cómo se confirma la existencia",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador computadora",
+  "nombre": "1. Nombre vacío: muestra el error y no avanza",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador computadora",
+  "nombre": "2. Nombre válido avanza a la raza",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador computadora",
+  "nombre": "3. Mestizo pide el tamaño antes de avanzar",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador computadora",
+  "nombre": "4. Fecha de nacimiento futura no deja avanzar",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador computadora",
+  "nombre": "5. Edad válida y sexo (opcional)",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador computadora",
+  "nombre": "6. Peso: el control no acepta valores fuera de 0.5 a 25 kg",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador computadora",
+  "nombre": "6b. Un solo progreso visible: etapas y \"Pregunta n de 5\"; el contador queda para lector de pantalla",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador computadora",
+  "nombre": "7. Actividad avanza sola al elegirla",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador computadora",
+  "nombre": "7b. El resumen lleva a cada pregunta: tocar \"Peso\" regresa a esa pregunta con el foco en ella",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador computadora",
+  "nombre": "8. Necesidades: exige contestar \"no le cae bien\"",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador computadora",
+  "nombre": "9. Preferencias, restricciones, objetivo y alimento actual se guardan",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador computadora",
+  "nombre": "10. Resultado: línea de tiempo y caja con su alimento de cachorro",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador computadora",
+  "nombre": "10b. La caja dice con qué datos se calculó la porción; tocar uno lo corrige y regresa a la caja",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador computadora",
+  "nombre": "11. Plan: exige elegir uno; el resumen dice cada cuánto llega y se cobra",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador computadora",
+  "nombre": "12. Pasaporte y guardar el perfil en Mi PetLife",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador computadora",
+  "nombre": "12b. Descargar el pasaporte genera un PNG de 1080 × 1350 con su nombre",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador computadora",
+  "nombre": "13. Al recargar la página sigue donde iba",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador computadora",
+  "nombre": "14. Editar: regresar a una etapa y cambiar el peso actualiza la porción",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador computadora",
+  "nombre": "15. Sin desborde horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Técnico",
+  "nombre": "Configurador computadora: sin errores de consola",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador celular",
+  "nombre": "1. Nombre vacío: muestra el error y no avanza",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador celular",
+  "nombre": "2. Nombre válido avanza a la raza",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador celular",
+  "nombre": "3. Mestizo pide el tamaño antes de avanzar",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador celular",
+  "nombre": "4. Fecha de nacimiento futura no deja avanzar",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador celular",
+  "nombre": "5. Edad válida y sexo (opcional)",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador celular",
+  "nombre": "6. Peso: el control no acepta valores fuera de 0.5 a 25 kg",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador celular",
+  "nombre": "6b. Un solo progreso visible: etapas y \"Pregunta n de 5\"; el contador queda para lector de pantalla",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador celular",
+  "nombre": "7. Actividad avanza sola al elegirla",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador celular",
+  "nombre": "7b. El resumen lleva a cada pregunta: tocar \"Peso\" regresa a esa pregunta con el foco en ella",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador celular",
+  "nombre": "8. Necesidades: exige contestar \"no le cae bien\"",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador celular",
+  "nombre": "9. Preferencias, restricciones, objetivo y alimento actual se guardan",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador celular",
+  "nombre": "10. Resultado: línea de tiempo y caja con su alimento de cachorro",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador celular",
+  "nombre": "10b. La caja dice con qué datos se calculó la porción; tocar uno lo corrige y regresa a la caja",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador celular",
+  "nombre": "11. Plan: exige elegir uno; el resumen dice cada cuánto llega y se cobra",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador celular",
+  "nombre": "12. Pasaporte y guardar el perfil en Mi PetLife",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador celular",
+  "nombre": "12b. Descargar el pasaporte genera un PNG de 1080 × 1350 con su nombre",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador celular",
+  "nombre": "13. Al recargar la página sigue donde iba",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador celular",
+  "nombre": "14. Editar: regresar a una etapa y cambiar el peso actualiza la porción",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador celular",
+  "nombre": "15. Sin desborde horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Técnico",
+  "nombre": "Configurador celular: sin errores de consola",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador reglas",
+  "nombre": "Adulto sensible a la res: no se le ofrece un alimento con res sin decirlo",
+  "estado": "FALLIDO",
+  "nota": "SecurityError: Failed to read the 'localStorage' property from 'Window': Access is denied for this document.",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Configurador reglas",
+  "nombre": "Cachorro sensible a la res: su alimento no lleva res según su etiqueta",
+  "estado": "FALLIDO",
+  "nota": "SecurityError: Failed to read the 'localStorage' property from 'Window': Access is denied for this document.",
+  "prioridad": "P1"
+ },
+ {
+  "area": "compra",
+  "nombre": "La prueba se interrumpió",
+  "estado": "FALLIDO",
+  "nota": "Error: TypeError: Cannot read properties of undefined (reading 'alimento')\n    at Object.ev (file:///C:/Users/fraij/projects/petlife/herramientas/pruebas/lib.mjs:53:35)\n    at async Module.default (file:///C:/Users/fraij/projects/petlife/herramientas/pruebas/compra-y-panel.mjs:11:18)\n    at async file:///C:/Users/fraij/projects/petlife/herramientas/pruebas/correr.mjs:18:11",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Responsive",
+  "nombre": "index.html a 1920 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "index.html a 1920 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "mi-petlife.html a 1920 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "mi-petlife.html a 1920 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "confianza.html a 1920 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "confianza.html a 1920 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "academico.html a 1920 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "academico.html a 1920 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Técnico",
+  "nombre": "Responsive a 1920 px: sin errores de consola",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "index.html a 1440 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "index.html a 1440 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "mi-petlife.html a 1440 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "mi-petlife.html a 1440 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "confianza.html a 1440 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "confianza.html a 1440 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "academico.html a 1440 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "academico.html a 1440 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Técnico",
+  "nombre": "Responsive a 1440 px: sin errores de consola",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "index.html a 1024 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "index.html a 1024 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "mi-petlife.html a 1024 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "mi-petlife.html a 1024 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "confianza.html a 1024 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "confianza.html a 1024 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "academico.html a 1024 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "academico.html a 1024 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Técnico",
+  "nombre": "Responsive a 1024 px: sin errores de consola",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "index.html a 768 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "index.html a 768 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "mi-petlife.html a 768 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "mi-petlife.html a 768 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "confianza.html a 768 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "confianza.html a 768 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "academico.html a 768 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "academico.html a 768 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "Hoja \"carrito\" a 768 px cabe en la pantalla",
+  "estado": "FALLIDO",
+  "nota": "TypeError: Cannot read properties of null (reading 'click')",
+  "prioridad": "P2"
+ },
+ {
+  "area": "Responsive",
+  "nombre": "Hoja \"producto\" a 768 px cabe en la pantalla",
+  "estado": "FALLIDO",
+  "nota": "TypeError: Cannot read properties of null (reading 'click')",
+  "prioridad": "P2"
+ },
+ {
+  "area": "Responsive",
+  "nombre": "Hoja \"pago\" a 768 px cabe en la pantalla",
+  "estado": "FALLIDO",
+  "nota": "SecurityError: Failed to read the 'localStorage' property from 'Window': Access is denied for this document.",
+  "prioridad": "P2"
+ },
+ {
+  "area": "Responsive",
+  "nombre": "Hoja \"menu\" a 768 px cabe en la pantalla",
+  "estado": "FALLIDO",
+  "nota": "TypeError: Cannot read properties of null (reading 'click')",
+  "prioridad": "P2"
+ },
+ {
+  "area": "Responsive",
+  "nombre": "Hoja \"terminos\" a 768 px cabe en la pantalla",
+  "estado": "FALLIDO",
+  "nota": "TypeError: Cannot read properties of null (reading 'click')",
+  "prioridad": "P2"
+ },
+ {
+  "area": "Técnico",
+  "nombre": "Responsive a 768 px: sin errores de consola",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "index.html a 390 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "index.html a 390 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "mi-petlife.html a 390 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "mi-petlife.html a 390 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "confianza.html a 390 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "confianza.html a 390 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "academico.html a 390 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "academico.html a 390 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "Hoja \"carrito\" a 390 px cabe en la pantalla",
+  "estado": "FALLIDO",
+  "nota": "TypeError: Cannot read properties of null (reading 'click')",
+  "prioridad": "P2"
+ },
+ {
+  "area": "Responsive",
+  "nombre": "Hoja \"producto\" a 390 px cabe en la pantalla",
+  "estado": "FALLIDO",
+  "nota": "TypeError: Cannot read properties of null (reading 'click')",
+  "prioridad": "P2"
+ },
+ {
+  "area": "Responsive",
+  "nombre": "Hoja \"pago\" a 390 px cabe en la pantalla",
+  "estado": "FALLIDO",
+  "nota": "SecurityError: Failed to read the 'localStorage' property from 'Window': Access is denied for this document.",
+  "prioridad": "P2"
+ },
+ {
+  "area": "Responsive",
+  "nombre": "Hoja \"menu\" a 390 px cabe en la pantalla",
+  "estado": "FALLIDO",
+  "nota": "TypeError: Cannot read properties of null (reading 'click')",
+  "prioridad": "P2"
+ },
+ {
+  "area": "Responsive",
+  "nombre": "Hoja \"terminos\" a 390 px cabe en la pantalla",
+  "estado": "FALLIDO",
+  "nota": "TypeError: Cannot read properties of null (reading 'click')",
+  "prioridad": "P2"
+ },
+ {
+  "area": "Técnico",
+  "nombre": "Responsive a 390 px: sin errores de consola",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "index.html a 360 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "index.html a 360 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "mi-petlife.html a 360 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "mi-petlife.html a 360 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "confianza.html a 360 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "confianza.html a 360 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "academico.html a 360 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "academico.html a 360 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "Hoja \"carrito\" a 360 px cabe en la pantalla",
+  "estado": "FALLIDO",
+  "nota": "TypeError: Cannot read properties of null (reading 'click')",
+  "prioridad": "P2"
+ },
+ {
+  "area": "Responsive",
+  "nombre": "Hoja \"producto\" a 360 px cabe en la pantalla",
+  "estado": "FALLIDO",
+  "nota": "TypeError: Cannot read properties of null (reading 'click')",
+  "prioridad": "P2"
+ },
+ {
+  "area": "Responsive",
+  "nombre": "Hoja \"pago\" a 360 px cabe en la pantalla",
+  "estado": "FALLIDO",
+  "nota": "SecurityError: Failed to read the 'localStorage' property from 'Window': Access is denied for this document.",
+  "prioridad": "P2"
+ },
+ {
+  "area": "Responsive",
+  "nombre": "Hoja \"menu\" a 360 px cabe en la pantalla",
+  "estado": "FALLIDO",
+  "nota": "TypeError: Cannot read properties of null (reading 'click')",
+  "prioridad": "P2"
+ },
+ {
+  "area": "Responsive",
+  "nombre": "Hoja \"terminos\" a 360 px cabe en la pantalla",
+  "estado": "FALLIDO",
+  "nota": "TypeError: Cannot read properties of null (reading 'click')",
+  "prioridad": "P2"
+ },
+ {
+  "area": "Técnico",
+  "nombre": "Responsive a 360 px: sin errores de consola",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Portada",
+  "nombre": "Computadora: la foto carga en WebP, el texto a la izquierda y el perro a la derecha",
+  "estado": "FALLIDO",
+  "nota": "TypeError: Cannot read properties of null (reading 'getBoundingClientRect')",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Portada",
+  "nombre": "Los 3 puntos se ven sobre la foto; la tarjeta abre, se cierra con Esc (vuelve el foco) y con un clic afuera",
+  "estado": "FALLIDO",
+  "nota": "se ven 0 de 3 puntos",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Portada",
+  "nombre": "Con ratón, las capas siguen al cursor (la foto y las motas en sentidos opuestos)",
+  "estado": "FALLIDO",
+  "nota": "TypeError: Failed to execute 'getComputedStyle' on 'Window': parameter 1 is not of type 'Element'.",
+  "prioridad": "P2"
+ },
+ {
+  "area": "Portada",
+  "nombre": "Botón principal lleva al configurador; el secundario a \"Cómo funciona\"",
+  "estado": "FALLIDO",
+  "nota": "No existe .h-texto .btn",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Portada",
+  "nombre": "Celular 390 px: foto arriba y texto abajo, botón visible, sin seguir al cursor",
+  "estado": "FALLIDO",
+  "nota": "TypeError: Cannot read properties of null (reading 'getBoundingClientRect')",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Portada",
+  "nombre": "Celular: los puntos abren su tarjeta dentro de la pantalla",
+  "estado": "FALLIDO",
+  "nota": "No existe .por-spot[data-i=\"2\"]",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Portada",
+  "nombre": "Celular 360 px: foto arriba y texto abajo, botón visible, sin seguir al cursor",
+  "estado": "FALLIDO",
+  "nota": "TypeError: Cannot read properties of null (reading 'getBoundingClientRect')",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Portada",
+  "nombre": "Menos movimiento: sin animaciones ni parallax",
+  "estado": "FALLIDO",
+  "nota": "TypeError: Failed to execute 'getComputedStyle' on 'Window': parameter 1 is not of type 'Element'.",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Portada",
+  "nombre": "Si la foto no carga: queda un fondo de amanecer, sin puntos, y el texto se lee",
+  "estado": "FALLIDO",
+  "nota": "TypeError: Cannot read properties of null (reading 'classList')",
+  "prioridad": "P2"
+ },
+ {
+  "area": "Accesibilidad",
+  "nombre": "index.html (claro): sin fallas graves de axe (WCAG 2.1 AA)",
+  "estado": "FALLIDO",
+  "nota": "meta-viewport ×1 (meta[name=\"viewport\"])",
+  "prioridad": "P2"
+ },
+ {
+  "area": "calidad",
+  "nombre": "La prueba se interrumpió",
+  "estado": "FALLIDO",
+  "nota": "Error: SecurityError: Failed to read the 'localStorage' property from 'Window': Access is denied for this document.\n    at Object.ev (file:///C:/Users/fraij/projects/petlife/herramientas/pruebas/lib.mjs:53:35)\n    at async Module.default (file:///C:/Users/fraij/projects/petlife/herramientas/pruebas/calidad.mjs:93:21)\n    at async file:///C:/Users/fraij/projects/petlife/herramientas/pruebas/correr.",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Cuentas",
+  "nombre": "Sin sesión el panel va primero: barra compacta y el resumen se ve sin desplazarse",
+  "estado": "FALLIDO",
+  "nota": "TypeError: Cannot read properties of null (reading 'getBoundingClientRect')",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Cuentas",
+  "nombre": "\"Crear cuenta\" abre el formulario y \"Ahora no\" lo cierra y devuelve el foco",
+  "estado": "FALLIDO",
+  "nota": "No existe .mp-sesion [data-acceso=\"crear\"]",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Cuentas",
+  "nombre": "Modo local: ofrece crear cuenta y dice que la cuenta vive en este navegador",
+  "estado": "FALLIDO",
+  "nota": "no hay formulario de crear cuenta",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Cuentas",
+  "nombre": "Modo local: crear cuenta pide correo válido, 8 caracteres y aceptar el aviso",
+  "estado": "FALLIDO",
+  "nota": "TypeError: Cannot read properties of null (reading 'focus')",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Cuentas",
+  "nombre": "Modo local: con datos correctos crea la cuenta e inicia sesión",
+  "estado": "FALLIDO",
+  "nota": "No existe .mp-entrar [name=privacidad]",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Cuentas",
+  "nombre": "Modo local: la contraseña no se guarda en texto",
+  "estado": "FALLIDO",
+  "nota": "SecurityError: Failed to read the 'localStorage' property from 'Window': Access is denied for this document.",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Cuentas",
+  "nombre": "Modo local: la sesión sigue al recargar y aparece en el pago",
+  "estado": "FALLIDO",
+  "nota": "se perdió la sesión al recargar",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Cuentas",
+  "nombre": "Modo local: cerrar sesión, contraseña equivocada y volver a entrar",
+  "estado": "FALLIDO",
+  "nota": "No existe .mp-salir",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Cuentas",
+  "nombre": "Modo local: no deja crear dos cuentas con el mismo correo",
+  "estado": "FALLIDO",
+  "nota": "No existe .mp-salir",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Cuentas",
+  "nombre": "Modo local: \"Borrar mis datos\" también borra las cuentas de este navegador",
+  "estado": "FALLIDO",
+  "nota": "No existe .mp-borrar-b",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Cuentas",
+  "nombre": "Con conexión lenta, lo que escribió no se borra cuando termina de cargar Supabase",
+  "estado": "FALLIDO",
+  "nota": "el formulario no aparece mientras carga Supabase",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Cuentas",
+  "nombre": "Con base conectada aparece \"Crear cuenta\" con correo, contraseña y aviso de privacidad",
+  "estado": "FALLIDO",
+  "nota": "no apareció el formulario",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Cuentas",
+  "nombre": "Crear cuenta valida correo, 8 caracteres y aviso antes de llamar a Supabase",
+  "estado": "FALLIDO",
+  "nota": "No existe .mp-entrar .btn",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Cuentas",
+  "nombre": "Crear cuenta: Supabase recibe el registro y la página pide confirmar el correo",
+  "estado": "FALLIDO",
+  "nota": "No existe .mp-entrar [name=privacidad]",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Cuentas",
+  "nombre": "Crear cuenta con un correo ya registrado o una contraseña débil da un mensaje claro",
+  "estado": "FALLIDO",
+  "nota": "TypeError: Cannot read properties of null (reading 'focus')",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Cuentas",
+  "nombre": "Si Supabase no contesta al iniciar sesión, a los 20 s lo dice y el botón vuelve a funcionar",
+  "estado": "FALLIDO",
+  "nota": "No existe [data-acceso=\"entrar\"]",
+  "prioridad": "P2"
+ },
+ {
+  "area": "Cuentas",
+  "nombre": "Iniciar sesión: conserva el correo, rechaza la contraseña equivocada y entra con la correcta",
+  "estado": "FALLIDO",
+  "nota": "TypeError: Cannot read properties of null (reading 'focus')",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Cuentas",
+  "nombre": "La sesión sigue al recargar y \"Cerrar sesión\" regresa al formulario",
+  "estado": "FALLIDO",
+  "nota": "se perdió la sesión al recargar",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Cuentas",
+  "nombre": "Entrar con un enlace al correo (sirve si olvidó su contraseña)",
+  "estado": "FALLIDO",
+  "nota": "No existe .mp-sesion [data-acceso=\"entrar\"]",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Cuentas",
+  "nombre": "El formulario cabe en la pantalla",
+  "estado": "FALLIDO",
+  "nota": "TypeError: Cannot read properties of null (reading 'getBoundingClientRect')",
+  "prioridad": "P2"
+ },
+ {
+  "area": "Técnico",
+  "nombre": "Cuentas: sin errores de consola",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Cuentas (celular)",
+  "nombre": "Con conexión lenta, lo que escribió no se borra cuando termina de cargar Supabase",
+  "estado": "FALLIDO",
+  "nota": "el formulario no aparece mientras carga Supabase",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Cuentas (celular)",
+  "nombre": "Con base conectada aparece \"Crear cuenta\" con correo, contraseña y aviso de privacidad",
+  "estado": "FALLIDO",
+  "nota": "no apareció el formulario",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Cuentas (celular)",
+  "nombre": "Crear cuenta valida correo, 8 caracteres y aviso antes de llamar a Supabase",
+  "estado": "FALLIDO",
+  "nota": "No existe .mp-entrar .btn",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Cuentas (celular)",
+  "nombre": "Crear cuenta: Supabase recibe el registro y la página pide confirmar el correo",
+  "estado": "FALLIDO",
+  "nota": "No existe .mp-entrar [name=privacidad]",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Cuentas (celular)",
+  "nombre": "Crear cuenta con un correo ya registrado o una contraseña débil da un mensaje claro",
+  "estado": "FALLIDO",
+  "nota": "TypeError: Cannot read properties of null (reading 'focus')",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Cuentas (celular)",
+  "nombre": "Iniciar sesión: conserva el correo, rechaza la contraseña equivocada y entra con la correcta",
+  "estado": "FALLIDO",
+  "nota": "TypeError: Cannot read properties of null (reading 'focus')",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Cuentas (celular)",
+  "nombre": "La sesión sigue al recargar y \"Cerrar sesión\" regresa al formulario",
+  "estado": "FALLIDO",
+  "nota": "se perdió la sesión al recargar",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Cuentas (celular)",
+  "nombre": "Entrar con un enlace al correo (sirve si olvidó su contraseña)",
+  "estado": "FALLIDO",
+  "nota": "No existe .mp-sesion [data-acceso=\"entrar\"]",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Cuentas (celular)",
+  "nombre": "El formulario cabe en la pantalla",
+  "estado": "FALLIDO",
+  "nota": "TypeError: Cannot read properties of null (reading 'getBoundingClientRect')",
+  "prioridad": "P2"
+ },
+ {
+  "area": "Técnico",
+  "nombre": "Cuentas (celular): sin errores de consola",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Integridad computadora",
+  "nombre": "A. El perro guardado desde el configurador aparece en Mis perros con la misma porción, sin pedir guardarlo otra vez",
+  "estado": "FALLIDO",
+  "nota": "SecurityError: Failed to read the 'localStorage' property from 'Window': Access is denied for this document.",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Integridad computadora",
+  "nombre": "B. Editar el peso propone la cotización nueva y no la aplica hasta que se acepta (M1, decisión 2)",
+  "estado": "FALLIDO",
+  "nota": "SecurityError: Failed to read the 'localStorage' property from 'Window': Access is denied for this document.",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Integridad computadora",
+  "nombre": "B. \"Mantener la actual\" deja la suscripción como estaba",
+  "estado": "FALLIDO",
+  "nota": "SecurityError: Failed to read the 'localStorage' property from 'Window': Access is denied for this document.",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Integridad computadora",
+  "nombre": "B. Eliminar un perro con suscripción lo advierte, y la suscripción lo dice después (M2)",
+  "estado": "FALLIDO",
+  "nota": "SecurityError: Failed to read the 'localStorage' property from 'Window': Access is denied for this document.",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Integridad computadora",
+  "nombre": "B. Una suscripción cotizada con el perro de ejemplo lo dice (no se muestra como si fuera de su perro)",
+  "estado": "FALLIDO",
+  "nota": "SecurityError: Failed to read the 'localStorage' property from 'Window': Access is denied for this document.",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Integridad computadora",
+  "nombre": "C. \"Hoy\" usa la hora local: la fecha del bulto no se corre al día siguiente (M3)",
+  "estado": "FALLIDO",
+  "nota": "SecurityError: Failed to read the 'localStorage' property from 'Window': Access is denied for this document.",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Integridad computadora",
+  "nombre": "C. Formulario de perro: dos grupos, nombre obligatorio y peso fuera de rango con su mensaje",
+  "estado": "FALLIDO",
+  "nota": "No existe .mp-nuevo",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Integridad computadora",
+  "nombre": "C. \"Configurar avisos\" lleva directo a los avisos",
+  "estado": "FALLIDO",
+  "nota": "No existe .mp-acciones a[data-avisos]",
+  "prioridad": "P3"
+ },
+ {
+  "area": "Integridad computadora",
+  "nombre": "D. Sin desborde horizontal en Mi PetLife",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Técnico",
+  "nombre": "Integridad computadora: sin errores de consola",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Integridad celular",
+  "nombre": "A. El perro guardado desde el configurador aparece en Mis perros con la misma porción, sin pedir guardarlo otra vez",
+  "estado": "FALLIDO",
+  "nota": "SecurityError: Failed to read the 'localStorage' property from 'Window': Access is denied for this document.",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Integridad celular",
+  "nombre": "B. Editar el peso propone la cotización nueva y no la aplica hasta que se acepta (M1, decisión 2)",
+  "estado": "FALLIDO",
+  "nota": "SecurityError: Failed to read the 'localStorage' property from 'Window': Access is denied for this document.",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Integridad celular",
+  "nombre": "B. \"Mantener la actual\" deja la suscripción como estaba",
+  "estado": "FALLIDO",
+  "nota": "SecurityError: Failed to read the 'localStorage' property from 'Window': Access is denied for this document.",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Integridad celular",
+  "nombre": "B. Eliminar un perro con suscripción lo advierte, y la suscripción lo dice después (M2)",
+  "estado": "FALLIDO",
+  "nota": "SecurityError: Failed to read the 'localStorage' property from 'Window': Access is denied for this document.",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Integridad celular",
+  "nombre": "B. Una suscripción cotizada con el perro de ejemplo lo dice (no se muestra como si fuera de su perro)",
+  "estado": "FALLIDO",
+  "nota": "SecurityError: Failed to read the 'localStorage' property from 'Window': Access is denied for this document.",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Integridad celular",
+  "nombre": "C. \"Hoy\" usa la hora local: la fecha del bulto no se corre al día siguiente (M3)",
+  "estado": "FALLIDO",
+  "nota": "SecurityError: Failed to read the 'localStorage' property from 'Window': Access is denied for this document.",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Integridad celular",
+  "nombre": "C. Formulario de perro: dos grupos, nombre obligatorio y peso fuera de rango con su mensaje",
+  "estado": "FALLIDO",
+  "nota": "No existe .mp-nuevo",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Integridad celular",
+  "nombre": "C. \"Configurar avisos\" lleva directo a los avisos",
+  "estado": "FALLIDO",
+  "nota": "No existe .mp-acciones a[data-avisos]",
+  "prioridad": "P3"
+ },
+ {
+  "area": "Integridad celular",
+  "nombre": "D. Sin desborde horizontal en Mi PetLife",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "integridad",
+  "nombre": "La prueba se interrumpió",
+  "estado": "FALLIDO",
+  "nota": "Error: No existe .mp-nuevo\n    at Object.clic (file:///C:/Users/fraij/projects/petlife/herramientas/pruebas/lib.mjs:83:19)\n    at async Module.default (file:///C:/Users/fraij/projects/petlife/herramientas/pruebas/integridad.mjs:121:66)\n    at async file:///C:/Users/fraij/projects/petlife/herramientas/pruebas/correr.mjs:18:11",
+  "prioridad": "P1"
+ },
+ {
+  "area": "remoto",
+  "nombre": "La prueba se interrumpió",
+  "estado": "FALLIDO",
+  "nota": "Error: SecurityError: Failed to read the 'localStorage' property from 'Window': Access is denied for this document.\n    at Object.ev (file:///C:/Users/fraij/projects/petlife/herramientas/pruebas/lib.mjs:53:35)\n    at async Module.default (file:///C:/Users/fraij/projects/petlife/herramientas/pruebas/remoto.mjs:71:5)\n    at async file:///C:/Users/fraij/projects/petlife/herramientas/pruebas/correr.mj",
+  "prioridad": "P1"
+ },
+ {
+  "area": "Servidor (PGlite)",
+  "nombre": "El esquema, la semilla y la migración 2.2 se instalan; la migración se puede correr dos veces",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Servidor (PGlite)",
+  "nombre": "Prueba 1 · Crear mascota y suscripción: el servidor cotiza con la mascota guardada, igual que nucleo.js",
+  "estado": "APROBADO",
+  "nota": "$3076, cada 58 días, 155 g · pedido PL-00001"
+ },
+ {
+  "area": "Servidor (PGlite)",
+  "nombre": "Prueba 1 · Cambiar el peso deja una propuesta; el precio vigente no cambia hasta aceptarla",
+  "estado": "APROBADO",
+  "nota": "155 → 230 g, 58 → 39 días, $3076 → $3076; el pedido sigue en $3076"
+ },
+ {
+  "area": "Servidor (PGlite)",
+  "nombre": "\"Mantener la actual\" quita la propuesta y no cambia el precio",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Servidor (PGlite)",
+  "nombre": "Prueba 2 · Otro usuario no puede leer, editar ni recotizar la mascota ni la suscripción ajenas",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Servidor (PGlite)",
+  "nombre": "Prueba 2 · Nadie fija precios ni edita tablas directo: solo con las funciones",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Servidor (PGlite)",
+  "nombre": "Prueba 3 · Datos inválidos se rechazan y no se guarda nada",
+  "estado": "APROBADO",
+  "nota": "9 casos rechazados"
+ },
+ {
+  "area": "Servidor (PGlite)",
+  "nombre": "Prueba 6 · Concurrencia: un cambio con una versión vieja se rechaza (conflicto) y no pisa al otro",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Servidor (PGlite)",
+  "nombre": "Repetir la misma solicitud no duplica la propuesta ni el historial",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Servidor (PGlite)",
+  "nombre": "Si el catálogo cambió desde la propuesta, aceptar no aplica números que la persona no vio",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Servidor (PGlite)",
+  "nombre": "Prueba 5 · Paridad: nucleo.js y cotizar_caja dan la misma porción, frecuencia, precio y kit",
+  "estado": "APROBADO",
+  "nota": "504 combinaciones iguales"
+ },
+ {
+  "area": "Servidor (PGlite)",
+  "nombre": "La edad en meses del servidor (hora de Hermosillo) es la misma regla que nucleo.js",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Servidor (PGlite)",
+  "nombre": "Prueba 6 con dos sesiones reales a la vez",
+  "estado": "NO VERIFICADO",
+  "nota": "PGlite tiene una sola conexión: se probó el conflicto de versión, no dos transacciones simultáneas. Requiere un Supabase real."
+ },
+ {
+  "area": "Servidor (PGlite)",
+  "nombre": "Prueba 7 · Cerrar sesión y volver a entrar",
+  "estado": "NO VERIFICADO",
+  "nota": "Requiere Supabase Auth real."
+ },
+ {
+  "area": "Servidor (PGlite)",
+  "nombre": "PostgREST y supabase-js contra la base",
+  "estado": "NO VERIFICADO",
+  "nota": "Las funciones se llamaron con SQL, no por la API HTTP de Supabase. Requiere un proyecto real."
+ }
+]

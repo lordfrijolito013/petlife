@@ -1,0 +1,13 @@
+LCP 1440 (ms): 4304, 1368, 1316, 5480, 1336, 6016, 1268, 5396, 1296, 4572
+elemento LCP: H1.  | IMG.logo logo.svg · DOM listo: 478, 480, 486, 468, 469, 453, 497, 449, 450, 474
+#planes:
+  1: y=0 (1.5 s después y=0) · alto 16041→16041 · layout-shift: —
+  2: y=0 (1.5 s después y=0) · alto 16041→16041 · layout-shift: —
+  3: y=0 (1.5 s después y=0) · alto 16041→16041 · layout-shift: —
+  4: y=0 (1.5 s después y=0) · alto 16041→16041 · layout-shift: —
+  5: y=0 (1.5 s después y=0) · alto 16041→16041 · layout-shift: —
+  6: y=0 (1.5 s después y=0) · alto 16041→16041 · layout-shift: —
+  7: y=0 (1.5 s después y=0) · alto 16041→16041 · layout-shift: —
+  8: y=0 (1.5 s después y=0) · alto 16041→16041 · layout-shift: —
+  9: y=0 (1.5 s después y=0) · alto 16215→16215 · layout-shift: —
+  10: y=0 (1.5 s después y=0) · alto 16215→16215 · layout-shift: —

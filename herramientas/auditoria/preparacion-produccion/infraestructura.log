@@ -1,0 +1,6 @@
+OK    A cerrar() libera el puerto (no queda serve huérfano)
+OK    A2 salir sin cerrar() también libera el puerto
+OK    B puerto ocupado: usa http://localhost:60473/ y contesta serve
+OK    C vivo() con el servidor arriba
+OK    C vivo() detecta el servidor caído
+OK    D ir() a un servidor caído: [infraestructura] no cargó http://localhost:60473/index.html: Chrome mostró su página de e

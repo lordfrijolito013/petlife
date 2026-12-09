@@ -1,0 +1,188 @@
+[
+ {
+  "area": "Cuentas",
+  "nombre": "Sin sesión el panel va primero: barra compacta y el resumen se ve sin desplazarse",
+  "estado": "APROBADO",
+  "nota": "resumen en y=291"
+ },
+ {
+  "area": "Cuentas",
+  "nombre": "\"Crear cuenta\" abre el formulario y \"Ahora no\" lo cierra y devuelve el foco",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Cuentas",
+  "nombre": "Modo local: ofrece crear cuenta y dice que la cuenta vive en este navegador",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Cuentas",
+  "nombre": "Modo local: crear cuenta pide correo válido, 8 caracteres y aceptar el aviso",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Cuentas",
+  "nombre": "Modo local: con datos correctos crea la cuenta e inicia sesión",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Cuentas",
+  "nombre": "Modo local: la contraseña no se guarda en texto",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Cuentas",
+  "nombre": "Modo local: la sesión sigue al recargar y aparece en el pago",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Cuentas",
+  "nombre": "Modo local: cerrar sesión, contraseña equivocada y volver a entrar",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Cuentas",
+  "nombre": "Modo local: no deja crear dos cuentas con el mismo correo",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Cuentas",
+  "nombre": "Modo local: \"Borrar mis datos\" también borra las cuentas de este navegador",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Cuentas",
+  "nombre": "Con conexión lenta, lo que escribió no se borra cuando termina de cargar Supabase",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Cuentas",
+  "nombre": "Con base conectada aparece \"Crear cuenta\" con correo, contraseña y aviso de privacidad",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Cuentas",
+  "nombre": "Crear cuenta valida correo, 8 caracteres y aviso antes de llamar a Supabase",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Cuentas",
+  "nombre": "Crear cuenta: Supabase recibe el registro y la página pide confirmar el correo",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Cuentas",
+  "nombre": "Crear cuenta con un correo ya registrado o una contraseña débil da un mensaje claro",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Cuentas",
+  "nombre": "Si Supabase no contesta al iniciar sesión, a los 20 s lo dice y el botón vuelve a funcionar",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Cuentas",
+  "nombre": "Iniciar sesión: conserva el correo, rechaza la contraseña equivocada y entra con la correcta",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Cuentas",
+  "nombre": "La sesión sigue al recargar y \"Cerrar sesión\" regresa al formulario",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Cuentas",
+  "nombre": "Entrar con un enlace al correo (sirve si olvidó su contraseña)",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Cuentas",
+  "nombre": "El formulario cabe en la pantalla",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Técnico",
+  "nombre": "Cuentas: sin errores de consola",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Cuentas (celular)",
+  "nombre": "Con conexión lenta, lo que escribió no se borra cuando termina de cargar Supabase",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Cuentas (celular)",
+  "nombre": "Con base conectada aparece \"Crear cuenta\" con correo, contraseña y aviso de privacidad",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Cuentas (celular)",
+  "nombre": "Crear cuenta valida correo, 8 caracteres y aviso antes de llamar a Supabase",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Cuentas (celular)",
+  "nombre": "Crear cuenta: Supabase recibe el registro y la página pide confirmar el correo",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Cuentas (celular)",
+  "nombre": "Crear cuenta con un correo ya registrado o una contraseña débil da un mensaje claro",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Cuentas (celular)",
+  "nombre": "Iniciar sesión: conserva el correo, rechaza la contraseña equivocada y entra con la correcta",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Cuentas (celular)",
+  "nombre": "La sesión sigue al recargar y \"Cerrar sesión\" regresa al formulario",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Cuentas (celular)",
+  "nombre": "Entrar con un enlace al correo (sirve si olvidó su contraseña)",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Cuentas (celular)",
+  "nombre": "El formulario cabe en la pantalla",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Técnico",
+  "nombre": "Cuentas (celular): sin errores de consola",
+  "estado": "APROBADO",
+  "nota": ""
+ }
+]

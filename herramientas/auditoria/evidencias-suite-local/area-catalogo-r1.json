@@ -1,0 +1,146 @@
+[
+ {
+  "area": "Catálogo",
+  "nombre": "Carga los 11 productos con precio y foto",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Todas las fotos del catálogo y de las fichas existen",
+  "estado": "APROBADO",
+  "nota": "22 imágenes"
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Las fotos se ven al desplazarse (cargan de verdad)",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Búsqueda por marca, sin acentos y por varias palabras",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Sin resultados: mensaje y botón para limpiar",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Categoría \"alimento\"",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Categoría \"premios\"",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Categoría \"higiene\"",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Categoría \"juguetes\"",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Categoría \"paseo\"",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Filtro por marca",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Filtro por precio",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Filtros de etapa y \"sensible a la res\"",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Ordenar por precio (asc)",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Ordenar por precio (desc)",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Ordenar por nombre",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Ficha completa: abre, muestra etiqueta, envío, fuente y se cierra con Esc",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Productos relacionados abren su ficha",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Cantidad en la ficha: no acepta 0, negativos ni más de 20; el precio se actualiza",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Enlace directo ?producto=kong abre su ficha",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Enlace a un producto que no existe no rompe la página",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Estados \"cargando\" y \"error\" del catálogo",
+  "estado": "NO VERIFICADO",
+  "nota": "El catálogo viene en datos.js con la página (no hay petición que pueda tardar o fallar). Con Supabase tampoco se lee de la base."
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Selección de presentaciones",
+  "estado": "NO VERIFICADO",
+  "nota": "Cada producto tiene una sola presentación (la que vende la tienda); no hay selector que probar."
+ },
+ {
+  "area": "Catálogo",
+  "nombre": "Producto no disponible: se explica cómo se confirma la existencia",
+  "estado": "APROBADO",
+  "nota": ""
+ }
+]

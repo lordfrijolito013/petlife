@@ -1,0 +1,13 @@
+{
+  "name": "petlife-golden",
+  "private": true,
+  "description": "Genera media/golden.glb (golden retriever de la portada) con campos de distancia y pelo por capas",
+  "type": "module",
+  "scripts": { "golden": "node gen_golden.mjs ../../media/golden.glb" },
+  "dependencies": {
+    "@gltf-transform/core": "4.1.1",
+    "@gltf-transform/extensions": "4.1.1",
+    "@gltf-transform/functions": "4.1.1",
+    "meshoptimizer": "0.22.0"
+  }
+}

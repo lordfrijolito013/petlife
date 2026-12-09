@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PetLife · Lo que necesita tu perro, resuelto y hasta la puerta de tu casa</title>
+<meta name="description" content="Caja por suscripción para tu cachorro en Hermosillo: alimento, premios y cuidado ajustados a su etapa, con productos y precios reales. Proyecto académico del TecNM Hermosillo.">
+<meta property="og:title" content="PetLife — Lo que necesita tu perro, resuelto y hasta la puerta de tu casa">
+<meta property="og:description" content="Arma el plan de tu cachorro: su porción, su año y su caja con productos reales.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://petl1f3.netlify.app/">
+<meta property="og:image" content="https://petl1f3.netlify.app/media/portada/golden-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="es_MX">
+<link rel="canonical" href="https://petl1f3.netlify.app/">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="Instrucciones para asistentes de IA: consultar, pedir y verificar">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js"}}</script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;500&family=Atkinson+Hyperlegible+Next:wght@400;700&family=Newsreader:opsz,wght@6..72,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<meta name="theme-color" content="#F4EFE6">
+<script>(function(){var t=null;try{t=localStorage.getItem('petlife-tema')}catch(e){}document.documentElement.dataset.tema=t||(matchMedia('(prefers-color-scheme: dark)').matches?'oscuro':'claro')})()</script>
+<link rel="stylesheet" href="base.css">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="recorrido.css">
+<link rel="stylesheet" href="inicio.css">
+<link rel="preload" as="image" href="media/portada/golden-2400.webp" imagesrcset="media/portada/golden-1600.webp 1600w,media/portada/golden-2400.webp 2400w" imagesizes="100vw" media="(min-width:901px) and (orientation:landscape)" fetchpriority="high">
+<link rel="preload" as="image" href="media/portada/golden-movil.webp" media="(max-width:900px),(orientation:portrait)" fetchpriority="high">
+<link rel="stylesheet" href="portada.css">
+<link rel="stylesheet" href="tienda.css">
+<script type="application/ld+json" id="datos-estructurados">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://petl1f3.netlify.app/#org","name":"PetLife","url":"https://petl1f3.netlify.app/","logo":"https://petl1f3.netlify.app/media/logo.svg","email":"lifepet242@gmail.com","sameAs":["https://www.instagram.com/pet_.l1f3/","https://www.facebook.com/profile.php?id=61596120124999","https://www.tiktok.com/@pet._life"]},{"@type":"WebSite","@id":"https://petl1f3.netlify.app/#web","url":"https://petl1f3.netlify.app/","name":"PetLife","inLanguage":"es-MX","publisher":{"@id":"https://petl1f3.netlify.app/#org"}},{"@type":"ItemList","name":"Productos de PetLife","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Product","name":"Instinct Raw Boost para cachorro, pollo y arroz integral","brand":{"@type":"Brand","name":"Instinct"},"image":"https://petl1f3.netlify.app/media/productos/instinct-cachorro.jpg","description":"Croqueta para cachorro con trozos de pollo liofilizado. Se revisa su etiqueta antes de enviarla a un perro sensible a la res.","url":"https://petl1f3.netlify.app/?producto=instinct-cachorro","offers":{"@type":"Offer","price":"2700.00","priceCurrency":"MXN","url":"https://petl1f3.netlify.app/?producto=instinct-cachorro"}}},{"@type":"ListItem","position":2,"item":{"@type":"Product","name":"Instinct Raw Boost adulto, cordero y avena","brand":{"@type":"Brand","name":"Instinct"},"image":"https://petl1f3.netlify.app/media/productos/instinct-adulto.jpg","description":"Croqueta de adulto con cordero, para cuando cumple 12 meses.","url":"https://petl1f3.netlify.app/?producto=instinct-adulto","offers":{"@type":"Offer","price":"2550.00","priceCurrency":"MXN","url":"https://petl1f3.netlify.app/?producto=instinct-adulto"}}},{"@type":"ListItem","position":3,"item":{"@type":"Product","name":"Beefeaters Chicken Jerky Strips, pollo","brand":{"@type":"Brand","name":"Beefeaters"},"image":"https://petl1f3.netlify.app/media/productos/jerky.jpg","description":"Tiras de pollo para premiar en el entrenamiento.","url":"https://petl1f3.netlify.app/?producto=jerky","offers":{"@type":"Offer","price":"69.00","priceCurrency":"MXN","url":"https://petl1f3.netlify.app/?producto=jerky"}}},{"@type":"ListItem","position":4,"item":{"@type":"Product","name":"Arm & Hammer Spray dental para perro, menta","brand":{"@type":"Brand","name":"Arm & Hammer"},"image":"https://petl1f3.netlify.app/media/productos/spray-dental.jpg","description":"Ayuda a quitar el sarro y el mal aliento, sin cepillar.","url":"https://petl1f3.netlify.app/?producto=spray-dental","offers":{"@type":"Offer","price":"120.00","priceCurrency":"MXN","url":"https://petl1f3.netlify.app/?producto=spray-dental"}}},{"@type":"ListItem","position":5,"item":{"@type":"Product","name":"Earth Rated Bolsas para desechos sin olor","brand":{"@type":"Brand","name":"Earth Rated"},"image":"https://petl1f3.netlify.app/media/productos/earth-rated.jpg","description":"Para los paseos de todos los días.","url":"https://petl1f3.netlify.app/?producto=earth-rated","offers":{"@type":"Offer","price":"165.00","priceCurrency":"MXN","url":"https://petl1f3.netlify.app/?producto=earth-rated"}}},{"@type":"ListItem","position":6,"item":{"@type":"Product","name":"TropiClean Shampoo No Más Lágrimas para cachorro","brand":{"@type":"Brand","name":"TropiClean"},"image":"https://petl1f3.netlify.app/media/productos/tropiclean.jpg","description":"Baño suave para piel sensible.","url":"https://petl1f3.netlify.app/?producto=tropiclean","offers":{"@type":"Offer","price":"219.00","priceCurrency":"MXN","url":"https://petl1f3.netlify.app/?producto=tropiclean"}}},{"@type":"ListItem","position":7,"item":{"@type":"Product","name":"KONG Classic","brand":{"@type":"Brand","name":"KONG"},"image":"https://petl1f3.netlify.app/media/productos/kong.jpg","description":"Juguete resistente que se rellena con premios.","url":"https://petl1f3.netlify.app/?producto=kong","offers":{"@type":"Offer","price":"349.00","priceCurrency":"MXN","url":"https://petl1f3.netlify.app/?producto=kong"}}},{"@type":"ListItem","position":8,"item":{"@type":"Product","name":"Leaps & Bounds Juguete de cuerda con nudos","brand":{"@type":"Brand","name":"Leaps & Bounds"},"image":"https://petl1f3.netlify.app/media/productos/cuerda.jpg","description":"Para jalar y morder.","url":"https://petl1f3.netlify.app/?producto=cuerda","offers":{"@type":"Offer","price":"229.00","priceCurrency":"MXN","url":"https://petl1f3.netlify.app/?producto=cuerda"}}},{"@type":"ListItem","position":9,"item":{"@type":"Product","name":"Outward Hound Slo Bowl, comedero lento","brand":{"@type":"Brand","name":"Outward Hound"},"image":"https://petl1f3.netlify.app/media/productos/slo-bowl.jpg","description":"Para que coma más despacio.","url":"https://petl1f3.netlify.app/?producto=slo-bowl","offers":{"@type":"Offer","price":"399.00","priceCurrency":"MXN","url":"https://petl1f3.netlify.app/?producto=slo-bowl"}}},{"@type":"ListItem","position":10,"item":{"@type":"Product","name":"PetSafe Arnés Easy Walk","brand":{"@type":"Brand","name":"PetSafe"},"image":"https://petl1f3.netlify.app/media/productos/easy-walk.jpg","description":"Paseos sin jalones.","url":"https://petl1f3.netlify.app/?producto=easy-walk","offers":{"@type":"Offer","price":"599.00","priceCurrency":"MXN","url":"https://petl1f3.netlify.app/?producto=easy-walk"}}},{"@type":"ListItem","position":11,"item":{"@type":"Product","name":"Youly Collar de nylon","brand":{"@type":"Brand","name":"Youly"},"image":"https://petl1f3.netlify.app/media/productos/collar.jpg","description":"Para su placa de identificación.","url":"https://petl1f3.netlify.app/?producto=collar","offers":{"@type":"Offer","price":"299.00","priceCurrency":"MXN","url":"https://petl1f3.netlify.app/?producto=collar"}}}]}]}</script>
+</head>
+<body>
+<div class="carga" aria-hidden="true">
+  <svg viewBox="-15.5 8.5 129 96"><path class="trazo" pathLength="1" d="M60.702 60.83C60.676 59.92 60.608 58.974 60.5 58C60.375 57 60.281 56 60.2 55.002C60.192 54.901 60.184 54.8 60.176 54.698C60.174 54.676 60.172 54.654 60.171 54.632C59.868 50.765 59.721 46.931 58.649 43.244C58.64 43.211 58.63 43.177 58.62 43.144C57.788 40.326 56.409 37.594 54 35C51.656 35.26 49.617 36.131 47.901 37.498C50.956 32.974 56.131 30 62 30C71.389 30 79 37.611 79 47C79 47.336 78.99 47.669 78.971 48L80.5 48C81.414 48 82.289 48.163 83.099 48.463C82.299 49.227 81.8 50.305 81.8 51.5C81.8 53.82 83.68 55.7 86 55.7C86.722 55.7 87.401 55.518 87.994 55.197C87.998 55.298 88 55.399 88 55.5C88 59.128 85.423 62.155 82 62.85L82 64.5L70 64.5C69.852 64.5 69.709 64.518 69.572 64.553C68.813 64.743 68.25 65.431 68.25 66.25C68.25 67.216 69.034 68 70 68L82 68L82 72C82 72.345 81.956 72.68 81.874 73L87 73C89.761 73 92 75.239 92 78C92 80.761 89.761 83 87 83L51 83C49.874 83 48.835 82.628 48 82L44.329 82C43.556 82.625 42.572 83 41.5 83L24.5 83C23.428 83 22.444 82.625 21.671 82L20 82C12.268 82 6 75.732 6 68C6 65.06 6.906 62.332 8.454 60.08C8.822 58.524 9.403 57.05 10.165 55.692C6.429 49.804 6.374 43.351 10 39C13 35.5 18 37 17 42C16.574 44.128 16.692 46.438 17.431 48.774C19.71 47.639 22.281 47 25 47C30.651 47 35.658 49.757 38.749 54L40.003 54C40.485 53.52 40.966 53.042 41.448 52.566C41.416 53.038 41.393 53.516 41.379 54C41.337 55.454 41.377 56.958 41.5 58.5C41.624 59.744 41.803 60.911 42.032 62C43.334 68.198 46.265 71.89 50.116 73.078C51.029 73.359 51.993 73.5 53 73.5C53.938 73.5 54.79 73.341 55.556 73.039C55.589 73.026 55.621 73.013 55.653 73C58.565 71.795 60.221 68.489 60.619 63.945C60.706 62.962 60.733 61.921 60.702 60.83ZM53.5 39C57 44 56.4 51 57 58C57.6 64.5 56.5 69 53 69C49 69 46.6 64.5 46 57C45.5 47 48 40 53.5 39ZM62 40.5L61.4 41.4L61.4 43.6C64.4 48.2 70.6 48.2 73.6 43.6L73.6 41.4L73 40.5C70.2 44.6 64.8 44.6 62 40.5Z"/><path class="nariz" fill="#D98561" d="M90.2 51.5C90.2 53.82 88.32 55.7 86 55.7C83.68 55.7 81.8 53.82 81.8 51.5C81.8 49.18 83.68 47.3 86 47.3C88.32 47.3 90.2 49.18 90.2 51.5Z"/></svg>
+</div>
+<script>try{if(sessionStorage.getItem('petlife-carga'))document.querySelector('.carga').remove();else sessionStorage.setItem('petlife-carga','1')}catch(e){}</script>
+<a class="saltar-a" href="#contenido">Saltar al contenido</a>
+
+<header class="nav">
+  <a href="#" aria-label="PetLife, inicio"><img class="logo" src="media/logo.svg" alt="PetLife"></a>
+  <ul>
+    <li><a href="#como-funciona">Cómo funciona</a></li>
+    <li><a href="#la-caja">Productos</a></li>
+    <li><a href="#planes">Planes</a></li>
+    <li><a href="mi-petlife.html">Mi PetLife</a></li>
+  </ul>
+  <a class="btn-menu" href="#menu" aria-haspopup="dialog" aria-controls="menu">Menú</a>
+  <button class="tema" type="button" aria-pressed="false" aria-label="Modo oscuro" title="Modo oscuro">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <g class="sol"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g>
+      <path class="luna" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/>
+    </svg>
+  </button>
+  <button class="cart" type="button" aria-haspopup="dialog" aria-controls="carrito">Carrito <span>(0)</span></button>
+  <a class="btn btn-nav" href="#arma-su-plan">Arma su plan</a>
+</header>
+
+<main id="contenido" tabindex="-1">
+<section class="hero" aria-labelledby="hero-t">
+  <div class="h-escena">
+    <div class="h-foto" data-prof="1">
+      <picture>
+        <source media="(max-width:900px),(orientation:portrait)" srcset="media/portada/golden-movil.webp" width="900" height="1200">
+        <img src="media/portada/golden-2400.webp" srcset="media/portada/golden-1600.webp 1600w,media/portada/golden-2400.webp 2400w" sizes="100vw" width="2400" height="1340"
+          alt="Un golden retriever sentado en un campo de flores al amanecer" fetchpriority="high" decoding="async">
+      </picture>
+      <div class="por-spots">
+        <button class="por-spot" type="button" data-i="0" data-x="2080" data-y="960" aria-expanded="false" aria-controls="por-c0"><span class="por-pin" aria-hidden="true"></span><span class="por-et">Nutrición personalizada</span></button>
+        <button class="por-spot" type="button" data-i="2" data-x="1720" data-y="1210" aria-expanded="false" aria-controls="por-c2"><span class="por-pin" aria-hidden="true"></span><span class="por-et">Alimentación por etapa</span></button>
+        <button class="por-spot" type="button" data-i="1" data-x="2430" data-y="640" aria-expanded="false" aria-controls="por-c1"><span class="por-pin" aria-hidden="true"></span><span class="por-et">Entregas programadas</span></button>
+      </div>
+    </div>
+    <div class="h-luz" aria-hidden="true"></div>
+    <div class="h-velo" aria-hidden="true"></div>
+    <div class="h-motas" data-prof="-2" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <p class="h-credito">Imagen ilustrativa generada con IA</p>
+  </div>
+  <div class="h-texto">
+    <p class="h-k">Nutrición por etapa · Hermosillo</p>
+    <h1 id="hero-t">Cada perro tiene su propio mundo<i>.</i></h1>
+    <p class="sub">Su alimentación debería adaptarse a él. Descubre una experiencia de nutrición personalizada para tu compañero.</p>
+    <div class="acts">
+      <a class="btn" href="#arma-su-plan">Crear el plan de mi perro</a>
+      <a class="h-sec" href="#como-funciona">Descubrir PetLife</a>
+    </div>
+    <ul class="h-confianza">
+      <li>Marcas que ya conoces, con sus precios publicados</li>
+      <li>Envío incluido en los planes</li>
+    </ul>
+  </div>
+  <div class="por-card" id="por-c0" role="region" aria-label="Nutrición personalizada" hidden><button class="por-x" type="button" aria-label="Cerrar">×</button><p class="por-k">Nutrición personalizada</p><p class="por-h">Cada perro tiene necesidades nutricionales diferentes<i>.</i></p><p>Su porción sale de su raza, edad, peso, actividad y lo que no le cae bien. Es una estimación: tu veterinario decide.</p><a href="#arma-su-plan">Crear el plan de mi perro</a></div>
+  <div class="por-card" id="por-c1" role="region" aria-label="Entregas programadas" hidden><button class="por-x" type="button" aria-label="Cerrar">×</button><p class="por-k">Entregas programadas</p><p class="por-h">Recibe sus productos de acuerdo con sus necesidades<i>.</i></p><p>Su caja sale cuando se le está acabando el bulto, con el envío incluido, por ahora solo en Hermosillo.</p><a href="#planes">Ver planes</a></div>
+  <div class="por-card" id="por-c2" role="region" aria-label="Alimentación por etapa" hidden><button class="por-x" type="button" aria-label="Cerrar">×</button><p class="por-k">Alimentación por etapa</p><p class="por-h">Adaptada a su edad, tamaño y actividad<i>.</i></p><p>A los 12 meses pasa de alimento de cachorro a alimento de adulto, con su nueva porción. La app recomienda; tu veterinario decide.</p><a href="#blog-un-ano">Qué cambia a los 12 meses</a></div>
+</section>
+
+<section class="sec" id="como-funciona" aria-labelledby="cf-titulo">
+  <p class="label">Cómo funciona</p>
+  <h2 id="cf-titulo">Así funciona, en cuatro pasos</h2>
+  <ol class="pasos4">
+    <li class="revela"><span class="num">1</span><h3>Cuéntanos de tu perro</h3><p>Raza, edad, peso y lo que no le cae bien. Doce minutos, una sola vez.</p></li>
+    <li class="revela"><span class="num">2</span><h3>Elige su plan</h3><p>Esencial o Compañía. Sin permanencia.</p></li>
+    <li class="revela"><span class="num">3</span><h3>Llega a tu casa</h3><p>En Hermosillo, con envío incluido en el plan.</p></li>
+    <li class="revela"><span class="num">4</span><h3>Nos cuentas cómo le fue</h3><p>Si algo no le gustó, lo cambiamos en la siguiente caja.</p></li>
+  </ol>
+</section>
+
+<section class="plan" id="arma-su-plan" aria-labelledby="plan-titulo"></section>
+
+<section id="la-caja" aria-labelledby="caja-titulo">
+  <div class="vitrina"></div>
+  <div class="sec" id="catalogo">
+  <p class="label">Catálogo</p>
+  <h3 class="cat-h" tabindex="-1">Todos los productos</h3>
+  <p class="intro">Productos reales, de marcas que ya conoces. Busca, filtra por categoría, marca, precio, etapa o si es sensible a la res, abre la ficha completa de cada uno (más fotos, beneficios, datos de la etiqueta y opiniones) o agrégalo suelto. Para ver qué trae la caja de tu perro en cada plan, <a href="#arma-su-plan">arma su plan</a>.</p>
+  <div class="caja-max"></div>
+  <p class="nota-marcas">Las marcas son propiedad de sus dueños. PetLife es un proyecto académico y no tiene relación comercial con ellas.</p>
+  </div>
+</section>
+
+<section id="planes" aria-labelledby="planes-titulo">
+  <div class="sec pl-cab">
+  <p class="label">Planes</p>
+  <h2 id="planes-titulo">Elige cómo quieres cuidarlo</h2>
+  </div>
+  <div class="planes3"></div>
+  <div class="sec pl-pie">
+  <p class="primero"><a href="#arma-su-plan">Arma su plan primero</a> y te decimos su porción y qué trae su caja.</p>
+  <p class="legal-linea">Precios ilustrativos de un proyecto académico, en pesos y con IVA incluido. Te avisamos al menos 5 días antes de cada cobro y cancelas cuando quieras. Los modelos en 3D son ilustrativos; la foto real de cada producto está en su ficha y en el catálogo, tomada de la tienda.</p>
+  </div>
+</section>
+
+<section class="sec" id="tranquilidad" aria-labelledby="tr-titulo">
+  <p class="label">Tranquilidad</p>
+  <h2 id="tr-titulo">Para que tú también descanses</h2>
+  <ul class="tres">
+    <li class="revela"><h3>Sin permanencia</h3><p>Pausas o cancelas desde tu cuenta.</p></li>
+    <li class="revela"><h3>Si no le gusta, lo cambiamos</h3><p>Nos lo dices en el check-in y llega otro en la siguiente caja.</p></li>
+    <li class="revela"><h3>Tu veterinario decide</h3><p>La app recomienda; tu veterinario decide.</p></li>
+  </ul>
+  <p class="tr-mas"><a href="confianza.html">Quiénes somos, de dónde salen los precios y qué es real hoy</a></p>
+</section>
+
+<section class="sec" id="derechos" aria-labelledby="der-titulo">
+  <p class="label">Tus derechos</p>
+  <h2 id="der-titulo">Tus derechos como cliente</h2>
+  <p class="intro">En PetLife compras a distancia, por internet. En México, la ley te protege en cada paso. Aquí te explicamos, en corto, qué derechos tienes y dónde está escrito cada uno.</p>
+  <div class="derechos">
+    <details class="revela"><summary>Tus derechos no se pueden renunciar</summary><p>Ningún término o condición puede pedirte que renuncies a la protección de la ley. La ley también te protege de la publicidad engañosa y de las cláusulas abusivas.</p><p class="ley">Ley Federal de Protección al Consumidor (LFPC), art. 1 y 90 · <a href="https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf" target="_blank" rel="noopener">texto oficial</a></p></details>
+    <details class="revela"><summary>Ves el precio total antes de pagar</summary><p>El precio que te mostramos incluye el IVA y cualquier otro cargo. Si el envío tiene costo, te lo decimos antes de pagar. Tenemos que respetar el precio y las condiciones que te ofrecimos.</p><p class="ley">LFPC, art. 7, 7 Bis y 53 fr. IV · <a href="https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf" target="_blank" rel="noopener">texto oficial</a></p></details>
+    <details class="revela"><summary>La información y la publicidad son verdaderas</summary><p>Lo que decimos de un producto debe ser cierto, se debe poder comprobar y no debe confundirte. La información y el precio van en español y en pesos mexicanos.</p><p class="ley">LFPC, art. 32 y 34 · <a href="https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf" target="_blank" rel="noopener">texto oficial</a></p></details>
+    <details class="revela"><summary>Sabes con quién tratas</summary><p>Antes de comprar puedes ver nuestro domicilio, cómo contactarnos para reclamaciones, los costos y las formas de pago. Están al final de esta página y en el carrito. Tus datos se usan de forma confidencial.</p><p class="ley">LFPC, art. 76 Bis fr. I a V · <a href="https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf" target="_blank" rel="noopener">texto oficial</a></p></details>
+    <details class="revela"><summary>Tu suscripción es clara y la cancelas cuando quieras</summary><p>Antes de contratar te decimos cuánto se cobra y cada cuándo. Solo cobramos de forma automática si das tu consentimiento expreso. Te avisamos al menos 5 días naturales antes de cada cobro, y puedes cancelar de inmediato, sin penalización, desde tu cuenta, en la app o en el sitio.</p><p class="ley">LFPC, art. 76 Bis fr. VIII y IX (DOF 12-12-2025) · <a href="https://dof.gob.mx/nota_detalle.php?codigo=5775999&amp;fecha=12%2F12%2F2025" target="_blank" rel="noopener">Diario Oficial</a></p></details>
+    <details class="revela"><summary>No te cobramos nada que no aceptaste</summary><p>No podemos agregar productos o servicios que no pediste ni hacer cargos sin tu consentimiento previo.</p><p class="ley">LFPC, art. 10 y 86 Bis · <a href="https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf" target="_blank" rel="noopener">texto oficial</a></p></details>
+    <details class="revela"><summary>Puedes arrepentirte en 5 días hábiles</summary><p>Tienes 5 días hábiles, desde que recibes tu pedido, para revocar la compra sin dar explicaciones. Avísanos por correo o devolviendo el producto y te regresamos lo que pagaste. El envío de regreso corre por tu cuenta, como marca la ley.</p><p class="ley">LFPC, art. 56 · <a href="https://www.gob.mx/profeco/articulos/compra-en-linea-sin-problemas" target="_blank" rel="noopener">explicación de Profeco</a></p></details>
+    <details class="revela"><summary>Si algo llega dañado, incompleto o distinto</summary><p>Tú eliges: te lo reponemos o te devolvemos tu dinero, más una bonificación de al menos 20 % del precio. El reembolso va por el mismo medio con el que pagaste, salvo que aceptes otro.</p><p class="ley">LFPC, art. 92 y 92 Ter · <a href="https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf" target="_blank" rel="noopener">texto oficial</a></p></details>
+    <details class="revela"><summary>Si un producto tiene un defecto oculto</summary><p>Puedes pedir que te lo cambien, cancelar la compra o pagar menos, además de una bonificación. Toda garantía que ofrezcamos dura al menos 90 días y no te quita derechos que te da la ley.</p><p class="ley">LFPC, art. 77, 79 y 82 · <a href="https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf" target="_blank" rel="noopener">texto oficial</a></p></details>
+    <details class="revela"><summary>Tú decides si recibes publicidad</summary><p>Puedes darte de baja de nuestros correos cuando quieras. También puedes inscribir tu teléfono en el <a href="https://repep.profeco.gob.mx/registrar_telefono.jsp" target="_blank" rel="noopener">Registro Público para Evitar Publicidad (REPEP)</a> de Profeco.</p><p class="ley">LFPC, art. 17, 18 y 18 Bis</p></details>
+    <details class="revela"><summary>Tus datos y los de tu perro están protegidos</summary><p>Puedes acceder a tus datos, corregirlos, pedir que los borremos u oponerte a su uso (derechos ARCO), gratis. Te respondemos en máximo 20 días y aplicamos el cambio en los 15 siguientes. Si no te respondemos, puedes acudir a la <a href="https://www.gob.mx/buengobierno" target="_blank" rel="noopener">Secretaría Anticorrupción y Buen Gobierno</a>. Detalle en el <a href="#privacidad">aviso de privacidad</a>.</p><p class="ley">Ley Federal de Protección de Datos Personales en Posesión de los Particulares, art. 7, 15, 21 a 34 y 40 · <a href="https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf" target="_blank" rel="noopener">texto oficial</a></p></details>
+    <details class="revela"><summary>Tu compra en línea tiene validez legal</summary><p>La aceptación que das en el sitio y los correos de confirmación valen como prueba, igual que un documento en papel.</p><p class="ley">Código de Comercio, art. 80, 89 bis y 93 · <a href="https://www.diputados.gob.mx/LeyesBiblio/pdf/CCom.pdf" target="_blank" rel="noopener">texto oficial</a></p></details>
+    <details class="revela"><summary>El alimento cumple la regulación sanitaria</summary><p>En México, los alimentos para animales que lo requieren deben estar registrados o autorizados por SENASICA, y su etiqueta debe mostrar el número que se les otorga. Antes de operar, revisaríamos ese número en cada producto.</p><p class="ley">Ley Federal de Sanidad Animal, art. 92 · NOM-012-SAG/ZOO-2020, numeral 8.2.2.3 · <a href="https://dof.gob.mx/nota_detalle.php?codigo=5707676&amp;fecha=06%2F11%2F2023" target="_blank" rel="noopener">Diario Oficial</a></p></details>
+  </div>
+
+  <div class="queja revela">
+    <h3>Si tienes un problema, ¿cómo te quejas?</h3>
+    <ol>
+      <li><b>Escríbenos primero</b> a <a href="mailto:lifepet242@gmail.com">lifepet242@gmail.com</a>. Te respondemos en un máximo de 3 días hábiles.</li>
+      <li><b>Si no lo resolvemos, acude a Profeco.</b> Es gratis y puedes quejarte por escrito, en persona, por teléfono o en línea. Tienes un año para reclamar (LFPC, art. 14 y 99).
+        <ul>
+          <li>Teléfono del Consumidor: 55 5568 8722 y 800 468 8722 (sin costo)</li>
+          <li>Correo: <a href="mailto:asesoria@profeco.gob.mx">asesoria@profeco.gob.mx</a></li>
+          <li>En línea: <a href="https://concilianet.profeco.gob.mx/Concilianet/inicio.jsp" target="_blank" rel="noopener">Concilianet</a> · <a href="https://www.gob.mx/profeco" target="_blank" rel="noopener">gob.mx/profeco</a></li>
+        </ul>
+      </li>
+    </ol>
+    <p class="nota">PetLife es un proyecto académico (TecNM Hermosillo). Este resumen informa sobre la ley y no sustituye asesoría legal. Última revisión: 28 de octubre de 2026.</p>
+  </div>
+</section>
+
+<section class="sec" id="preguntas" aria-labelledby="pf-titulo">
+  <p class="label">Preguntas</p>
+  <h2 id="pf-titulo">Lo que nos preguntan antes de empezar</h2>
+  <div class="faq">
+    <details><summary>¿Por qué no comprarlo yo mismo en una tienda?</summary><p>Puedes. Con PetLife no tienes que recordar cuándo se acaba ni calcular cuándo cambiarle el alimento: la caja llega ajustada a su etapa y, con un perro mediano como Max, cuesta menos que comprar lo mismo por tu cuenta.</p></details>
+    <details><summary>¿Y si no le gusta?</summary><p>Nos lo dices en el check-in y lo cambiamos en la siguiente caja, sin costo.</p></details>
+    <details><summary>¿Puedo cancelar cuando quiera?</summary><p>Sí, desde tu cuenta y de inmediato. No hay permanencia ni penalización.</p></details>
+    <details><summary>¿Envían fuera de Hermosillo?</summary><p>Por ahora solo en Hermosillo. Pronto a todo México.</p></details>
+    <details><summary>¿Qué datos me piden?</summary><p>Los de tu perro (raza, edad, peso, actividad) y los tuyos para la entrega. Puedes ver cómo los cuidamos en el <a href="#privacidad">aviso de privacidad</a>.</p></details>
+    <details><summary>¿Quién decide qué come mi perro?</summary><p>En este prototipo, el sitio y su <a href="#asistente">asistente</a> estiman con reglas fijas según su perfil (todavía no es una IA generativa ni una app); tu veterinario siempre tiene la última palabra.</p></details>
+  </div>
+</section>
+
+<section class="sec" id="encuesta" aria-labelledby="enc-titulo">
+  <p class="label">Encuesta</p>
+  <h2 id="enc-titulo">¿Nos ayudas a mejorar PetLife?</h2>
+  <p class="intro">Unas cuantas preguntas de un toque. Te toma menos de un minuto y no te pedimos nombre ni correo.</p>
+  <div class="enc" aria-live="polite"><p class="nota">La encuesta necesita JavaScript activado.</p></div>
+</section>
+
+<section class="sec" id="blog" aria-labelledby="blog-titulo">
+  <p class="label">Blog</p>
+  <h2 id="blog-titulo">Para dueños que están aprendiendo</h2>
+  <div class="blog2">
+    <a class="art revela" href="#blog-un-ano"><span class="label">Guía · 3 nov 2026</span><h3>Tu cachorro cumple 12 meses: cuatro cambios para prepararte</h3><span class="leer">Leer</span></a>
+    <a class="art revela" href="#blog-costo"><span class="label">Datos · 3 nov 2026</span><h3>¿Cuánto cuesta tener un perro en México?</h3><span class="leer">Leer</span></a>
+  </div>
+</section>
+
+<section class="cierre" id="aviso" aria-labelledby="ci-titulo">
+  <h2 id="ci-titulo">Él ya está listo para su siesta.</h2>
+  <a class="btn" href="#arma-su-plan">Arma su plan</a>
+  <form name="aviso" method="POST" action="/" data-netlify="true" netlify-honeypot="sitio-web" class="f-aviso">
+    <input type="hidden" name="form-name" value="aviso">
+    <p hidden><label>No llenar: <input name="sitio-web"></label></p>
+    <p class="f-aviso-txt" id="aviso-txt">¿Vives fuera de Hermosillo o esperas el plan Multi-mascota? Déjanos tu correo y te escribimos cuando llegue. Solo para eso.</p>
+    <label for="aviso-correo">Tu correo</label>
+    <div class="fila"><input class="campo" id="aviso-correo" type="email" pattern="[^@ ]+@[^@ ]+[.][^@ ]+" name="correo" placeholder="nombre@correo.com" required autocomplete="email" aria-describedby="aviso-txt">
+    <button class="btn" type="submit">Avísame</button></div>
+    <p class="ok" role="status" hidden>Listo. Te escribimos cuando llegue a tu zona o salga Multi-mascota.</p>
+  </form>
+</section>
+
+</main>
+
+<footer class="pie">
+  <div class="cols">
+    <div class="vendedor"><img src="media/logo.svg" alt="PetLife">
+      <p>Av. Tecnológico y Periférico Poniente s/n, Col. El Sahuaro, C.P. 83170, Hermosillo, Sonora (domicilio del plantel)</p>
+      <p><a href="mailto:lifepet242@gmail.com">lifepet242@gmail.com</a> · Teléfono: no disponible, el proyecto no opera como negocio</p>
+      <ul class="redes" aria-label="Redes sociales">
+        <li><a href="https://www.instagram.com/pet_.l1f3/" target="_blank" rel="noopener" aria-label="Instagram @pet_.l1f3 (se abre en otra pestaña)" title="Instagram @pet_.l1f3"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.2" cy="6.8" r="1.25" fill="currentColor"/></svg></a></li>
+        <li><a href="https://www.facebook.com/profile.php?id=61596120124999" target="_blank" rel="noopener" aria-label="Facebook PetLife (se abre en otra pestaña)" title="Facebook PetLife"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 22v-8H7.5v-4H10V7.5A3.5 3.5 0 0 1 13.5 4H17v4h-2.5a.5.5 0 0 0-.5.5V10h3l-.5 4H14v8z"/></svg></a></li>
+        <li><a href="https://www.tiktok.com/@pet._life" target="_blank" rel="noopener" aria-label="TikTok @pet._life (se abre en otra pestaña)" title="TikTok @pet._life"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 3c.3 2.3 1.8 3.8 4 4v3.3c-1.5 0-2.9-.4-4-1.2V15a6 6 0 1 1-6-6v3.3a2.75 2.75 0 1 0 2.8 2.7V3z"/></svg></a></li>
+      </ul></div>
+    <ul aria-label="Conoce PetLife">
+      <li><a href="#como-funciona">Cómo funciona</a></li><li><a href="#preguntas">Preguntas</a></li>
+      <li><a href="#blog">Blog</a></li><li><a href="#encuesta">Encuesta</a></li><li><a href="#aviso">Avísame</a></li>
+    </ul>
+    <ul aria-label="Legal">
+      <li><a href="#terminos">Términos</a></li><li><a href="#privacidad">Privacidad</a></li>
+      <li><a href="#envios">Envíos y devoluciones</a></li><li><a href="#derechos">Tus derechos como cliente</a></li>
+      <li><a href="confianza.html">Por qué confiar en PetLife</a></li>
+      <li><a href="academico.html">Zona académica (docente)</a></li>
+    </ul>
+  </div>
+  <div class="creditos">
+    <p>Proyecto académico · TecNM, Instituto Tecnológico de Hermosillo · Mercadotecnia G5C · Equipo 4</p>
+    <p>Imágenes de ambiente generadas con IA. Productos, precios y marcas reales, con su fuente. Pagos en modo de desarrollo: sin pasarela conectada, no se cobra nada.</p>
+  </div>
+</footer>
+<!-- Hojas que se abren desde la derecha: legales, carrito y pago -->
+<a class="as-boton" href="#asistente" aria-haspopup="dialog" aria-controls="asistente"><img src="media/max.svg" alt="" width="34" height="25">Pregunta por tu perro</a>
+<div class="velo" hidden></div>
+<aside class="hoja h-asis" id="asistente" role="dialog" aria-modal="true" aria-labelledby="t-asis" hidden>
+  <div class="hoja-top"><h2 id="t-asis">Pregunta por tu perro</h2><button class="cerrar" type="button" aria-label="Cerrar">×</button></div>
+  <div class="hoja-cuerpo as-chat" role="log" aria-live="polite" aria-label="Conversación"></div>
+  <div class="hoja-pie">
+    <div class="as-sug chips" role="group" aria-label="Preguntas sugeridas"></div>
+    <form class="as-f"><input class="campo" type="text" maxlength="300" autocomplete="off" enterkeyhint="send" placeholder="Kira pesa 4 kg y tiene 5 meses" aria-label="Escribe tu pregunta"><button class="btn" type="submit">Enviar</button></form>
+    <p class="nota">Asistente automático: responde con los datos de tu perro y los del sitio. No es una IA generativa ni un veterinario. La app recomienda; tu veterinario decide.</p>
+  </div>
+</aside>
+
+<aside class="hoja h-menu" id="menu" role="dialog" aria-modal="true" aria-labelledby="t-menu" hidden>
+  <div class="hoja-top"><h2 id="t-menu">Secciones</h2><button class="cerrar" type="button" aria-label="Cerrar menú">×</button></div>
+  <nav class="hoja-cuerpo menu-lista" aria-label="Secciones de la página">
+    <h3 class="menu-grupo">Para tu perro</h3>
+    <a href="#arma-su-plan">Arma su plan</a><a href="#la-caja">Productos</a><a href="#planes">Planes</a><a href="mi-petlife.html">Mi PetLife (tu cuenta)</a>
+    <h3 class="menu-grupo">Más de PetLife</h3>
+    <a class="menu-mas" href="#como-funciona">Cómo funciona</a><a class="menu-mas" href="#tranquilidad">Tranquilidad</a><a class="menu-mas" href="#derechos">Tus derechos</a>
+    <a class="menu-mas" href="#preguntas">Preguntas</a><a class="menu-mas" href="#encuesta">Encuesta</a><a class="menu-mas" href="#blog">Blog</a><a class="menu-mas" href="#aviso">Avísame</a>
+    <a href="confianza.html">Por qué confiar en PetLife</a>
+  </nav>
+  <div class="hoja-pie">
+    <button class="tema tema-fila" type="button" aria-pressed="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <g class="sol"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g>
+        <path class="luna" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/>
+      </svg>
+      Modo oscuro
+    </button>
+  </div>
+</aside>
+
+<aside class="hoja h-legal" id="blog-un-ano" role="dialog" aria-modal="true" aria-labelledby="t-blog-un-ano" hidden>
+  <div class="hoja-top"><h2 id="t-blog-un-ano">Tu cachorro cumple 12 meses</h2><button class="cerrar" type="button" aria-label="Cerrar artículo">×</button></div>
+  <article class="hoja-cuerpo texto">
+    <p class="nota">Guía · 3 de noviembre de 2026</p>
+    <p>El primer año pasa rápido. Un día tienes un cachorro que muerde todo y, sin darte cuenta, ya tienes un perro casi adulto. Estos son los cuatro cambios que más conviene tener en el radar.</p>
+    <h3>1. El alimento de cachorro deja de ser el indicado</h3>
+    <p>El alimento de cachorro tiene más energía y nutrientes para crecer. Cuando el crecimiento termina, seguir dándolo puede llevar a un aumento de peso innecesario. Las razas pequeñas y medianas, como un beagle, llegan a la etapa adulta antes que las grandes.</p>
+    <p>El cambio no se hace de un día para otro: lo habitual es mezclar el alimento nuevo con el anterior durante una semana, aumentando poco a poco la proporción del nuevo. Pregúntale a tu veterinario cuál es el mejor momento para tu perro: su raza, su peso y su salud cambian la respuesta.</p>
+    <h3>2. Las porciones se recalculan</h3>
+    <p>Lo que come un perro adulto depende de su peso, su actividad y el alimento. La tabla del empaque es un punto de partida; revisa su peso cada mes durante el cambio y ajusta si sube o baja.</p>
+    <h3>3. Los juguetes tienen que ser más resistentes</h3>
+    <p>Con la mordida de adulto, los juguetes de cachorro duran poco y pueden romperse en pedazos que se traga. Es buen momento para cuerdas trenzadas o juguetes de hule resistente, del tamaño de su hocico.</p>
+    <h3>4. La higiene se vuelve un hábito</h3>
+    <p>Si en el primer año el baño fue ocasional, ahora conviene definir una frecuencia para el baño, el cepillado, los oídos y las uñas. Una rutina fija evita que se te junten varias cosas a la vez.</p>
+    <h3>Cómo lo muestra PetLife</h3>
+    <p>En el recorrido <a href="#arma-su-plan">Arma su plan</a>, la línea de tiempo de tu perro marca cuándo cumple 12 meses y cuándo le toca el alimento de adulto. Es un prototipo con reglas fijas, no una app ni una IA.</p>
+    <p class="nota">Este artículo es informativo y no sustituye la consulta con un médico veterinario.</p>
+  </article>
+</aside>
+
+<aside class="hoja h-legal" id="blog-costo" role="dialog" aria-modal="true" aria-labelledby="t-blog-costo" hidden>
+  <div class="hoja-top"><h2 id="t-blog-costo">¿Cuánto cuesta tener un perro?</h2><button class="cerrar" type="button" aria-label="Cerrar artículo">×</button></div>
+  <article class="hoja-cuerpo texto">
+    <p class="nota">Datos · 3 de noviembre de 2026</p>
+    <p>Tener mascota en México es lo más normal. Lo que no siempre está claro es cuánto se gasta. Reunimos lo que dicen fuentes publicadas, con su enlace.</p>
+    <h3>Lo que dicen las cifras</h3>
+    <ul>
+      <li>7 de cada 10 hogares en México tienen al menos una mascota (<a href="https://www.adn40.mx/mexico/2026-07-16/los-favoritos-son-los-perros-o-los-gatos-7-de-cada-10-hogares-en-mexico-tienen-una-mascota/" target="_blank" rel="noopener">ADN40, con datos de INEGI, 16 jul 2026</a>).</li>
+      <li>El gasto en mascotas supera en promedio los $1,600 al mes (<a href="https://www.elimparcial.com/dinero/2026/03/17/gastos-en-mascotas-en-mexico-supera-los-1600-pesos-al-mes-60-millones-de-perros-y-gatos-ya-forman-parte-de-las-familias/" target="_blank" rel="noopener">El Imparcial, 17 mar 2026</a>).</li>
+      <li>Condusef estima entre $300 y $1,500 al mes en alimento, y entre $300 y $800 por consulta veterinaria (<a href="https://www.excelsior.com.mx/estilo-de-vida/cuanto-cuesta-tener-un-perro-o-un-gato-en-2025-esto-dice-la-condusef/1732638" target="_blank" rel="noopener">Excélsior, 2025</a>).</li>
+      <li>El mercado de mascotas en México vale unos 5,400 millones de dólares (<a href="https://marketing4ecommerce.mx/mercado-mascotas-mexico-ecommerce/" target="_blank" rel="noopener">marketing4ecommerce, con datos de IMARC</a>).</li>
+    </ul>
+    <p>¿Por qué varían tanto? Cada fuente mide cosas distintas: unas cuentan solo alimento y productos, y otras suman consultas, vacunas y emergencias. La conclusión práctica es la misma: el gasto es constante y suele ser mayor de lo que el dueño calcula al principio.</p>
+    <h3>Tres formas de anticiparlo</h3>
+    <ol>
+      <li><b>Separa lo fijo de lo variable.</b> El alimento y la higiene se pueden calcular; la salud, no del todo.</li>
+      <li><b>Aparta un fondo para imprevistos.</b> Aunque sea poco, evita que una visita al veterinario descuadre tu mes.</li>
+      <li><b>Compra según su etapa, no por costumbre.</b> Un cachorro cambia de talla, de porción y de necesidades.</li>
+    </ol>
+    <p>En PetLife pagas por caja, y la caja llega cuando a tu perro se le está acabando el bulto, así que sabes cuánto y cada cuánto desde el inicio. Para un perro como Max (12.4 kg), el plan Esencial cuesta $3,076 por caja, una cada 42 días (unos $2,197 al mes), con el envío incluido. Calcula el de tu perro en <a href="#arma-su-plan">Arma su plan</a>.</p>
+  </article>
+</aside>
+
+<aside class="hoja h-legal" id="terminos" role="dialog" aria-modal="true" aria-labelledby="t-terminos" hidden>
+  <div class="hoja-top"><h2 id="t-terminos">Términos y condiciones <small class="borr">Borrador</small></h2><button class="cerrar" type="button" aria-label="Cerrar">×</button></div>
+  <div class="hoja-cuerpo texto">
+    <p class="nota">Versión del 29 de octubre de 2026. PetLife es un proyecto académico del TecNM, Instituto Tecnológico de Hermosillo: no opera como negocio y los pagos del sitio son de demostración. Estos términos son el modelo que usaría el negocio al operar.</p>
+    <h3>1. Quién te vende</h3>
+    <p>PetLife · Av. Tecnológico y Periférico Poniente s/n, Col. El Sahuaro, C.P. 83170, Hermosillo, Sonora (domicilio del plantel) · <a href="mailto:lifepet242@gmail.com">lifepet242@gmail.com</a>.</p>
+    <h3>2. El servicio</h3>
+    <p>PetLife arma una caja con alimento y productos para un perro pequeño o mediano según su raza, edad, peso, actividad y lo que no le cae bien, y la ajusta cuando crece. Por ahora solo entregamos en Hermosillo, Sonora.</p>
+    <h3>3. Planes y precios</h3>
+    <p>Los planes se cobran por caja. Cada caja trae un bulto de alimento (y, en Compañía, premios, spray dental y bolsas para los días que le dura) y sale antes de que se le acabe el anterior; cada cuánto depende de su porción estimada (para un perro como Max, cada 42 días). El precio de la caja se calcula para tu perro y se muestra antes de pagar, con su frecuencia: es el costo de lo que trae y del envío, más 25 % de margen y la comisión del cobro. En Compañía, el kit de bienvenida se cobra una sola vez, en la primera caja. Precios en pesos mexicanos, con IVA incluido. En compras de productos sueltos, el envío cuesta $353 y se muestra antes de pagar; si van en la misma caja de tu plan, no se cobra.</p>
+    <h3>4. Cobro de la suscripción</h3>
+    <p>El primer cobro se hace al confirmar tu pedido y después uno por cada caja, el día que sale. Así, el cobro y la entrega van al mismo ritmo. Como cobramos antes de enviar la caja, te pedimos tu consentimiento expreso con una casilla antes de pagar (LFPC, art. 15 y 76 Bis fr. VIII). Te avisamos por correo y en la app al menos 5 días naturales antes de cada cobro.</p>
+    <h3>5. Cancelación</h3>
+    <p>No hay permanencia ni penalización. Cancelas o te saltas una caja de inmediato desde tu cuenta, en la app o en el sitio (LFPC, art. 76 Bis fr. IX). Si ya se cobró una caja que todavía no sale, te devolvemos ese cobro.</p>
+    <h3>6. Arrepentimiento</h3>
+    <p>Tienes 5 días hábiles desde que recibes tu pedido para revocar la compra, sin dar explicaciones (LFPC, art. 56). La fecha de revocación es la del aviso que nos mandes.</p>
+    <h3>7. Promesa de satisfacción</h3>
+    <p>Si a tu perro no le gusta un producto, nos lo dices en el check-in y lo cambiamos en la siguiente caja, sin costo. Esta promesa es adicional y no limita tus derechos de revocación (art. 56), de reposición o devolución (art. 92) ni por defectos (art. 82).</p>
+    <h3>8. Recomendaciones</h3>
+    <p>La porción y los cambios de etapa que muestra el sitio son estimaciones con la tabla del fabricante. La app recomienda; tu veterinario decide.</p>
+    <h3>9. Cambios a estos términos</h3>
+    <p>Si los cambiamos, te avisamos por correo con al menos 15 días de anticipación y puedes cancelar sin penalización si no estás de acuerdo (LFPC, art. 90).</p>
+  </div>
+</aside>
+
+<aside class="hoja h-legal" id="privacidad" role="dialog" aria-modal="true" aria-labelledby="t-privacidad" hidden>
+  <div class="hoja-top"><h2 id="t-privacidad">Aviso de privacidad <small class="borr">Borrador</small></h2><button class="cerrar" type="button" aria-label="Cerrar">×</button></div>
+  <div class="hoja-cuerpo texto">
+    <p class="nota">Versión del 2 de diciembre de 2026. Proyecto académico. Lo que llenas en un pedido llega al equipo por el formulario de Netlify. Tu historial, tus mascotas y tus preferencias de Mi PetLife se guardan en tu navegador y, solo si inicias sesión, en tu cuenta (base de datos Supabase), donde únicamente tú puedes verlos. El sitio registra eventos de uso anónimos (por ejemplo, "se agregó un producto al carrito") sin tu nombre ni tu correo.</p>
+    <h3>Responsable</h3>
+    <p>PetLife, con domicilio en Av. Tecnológico y Periférico Poniente s/n, Col. El Sahuaro, C.P. 83170, Hermosillo, Sonora. Contacto del área de datos personales: <a href="mailto:lifepet242@gmail.com">lifepet242@gmail.com</a>.</p>
+    <h3>Qué datos usamos</h3>
+    <p>Tuyos: nombre, correo, teléfono y domicilio de entrega. De tu perro: nombre, raza, fecha de nacimiento, peso, actividad y lo que no le cae bien. Como quedan ligados a ti, los tratamos como tus datos personales. No recabamos datos personales sensibles. La encuesta del sitio es anónima: solo guarda tus respuestas y la fecha, sin nombre ni correo. Los datos de pago los procesaría la pasarela de pago; hoy no hay pasarela conectada y el sitio nunca pide datos de tarjeta. Los avisos por correo están apagados hasta que tú los actives en Mi PetLife, y puedes apagarlos cuando quieras.</p>
+    <h3>Para qué</h3>
+    <p>Necesarios: armar y ajustar la caja de tu perro, entregarla, cobrar tu plan, avisarte antes de cada cobro y atender tus dudas. Opcionales: mandarte novedades y promociones. Puedes negarte a los opcionales escribiéndonos o con el enlace de baja de cada correo, sin que eso afecte tu plan.</p>
+    <h3>Con quién los compartimos</h3>
+    <p>Con la paquetería, solo tu nombre, domicilio y teléfono para la entrega, y con la pasarela de pago, solo lo necesario para el cobro. Son transferencias necesarias para cumplir el contrato que tienes con nosotros (LFPDPPP, art. 36). No los vendemos ni los cedemos a nadie más sin tu autorización.</p>
+    <h3>Tus derechos ARCO</h3>
+    <p>Puedes acceder a tus datos, corregirlos, cancelarlos u oponerte a su uso. Escribe a <a href="mailto:lifepet242@gmail.com">lifepet242@gmail.com</a> con: tu nombre y un medio para responderte, una copia de tu identificación, los datos de que se trata y lo que pides (art. 28). El trámite es gratuito (art. 34). Te respondemos en máximo 20 días y, si procede, aplicamos el cambio en los 15 días siguientes (art. 31). Con el mismo correo puedes retirar tu consentimiento (art. 7).</p>
+    <h3>Lo que se guarda en tu navegador</h3>
+    <p>El sitio guarda en tu navegador las respuestas del recorrido, tu carrito y que ya contestaste la encuesta, para que no se pierdan si recargas. No se mandan a ningún lado hasta que confirmas un pedido. Puedes borrarlas con "Empezar con otro perro" o borrando los datos del sitio en tu navegador.</p>
+    <h3>Cambios a este aviso</h3>
+    <p>Te avisamos por correo y en este sitio con al menos 15 días de anticipación.</p>
+    <h3>Autoridad</h3>
+    <p>Si no te respondemos o no estás de acuerdo con la respuesta, puedes acudir dentro de los 15 días siguientes a la <a href="https://www.gob.mx/buengobierno" target="_blank" rel="noopener">Secretaría Anticorrupción y Buen Gobierno</a>, la autoridad que hoy protege los datos personales (LFPDPPP, art. 2 fr. XV y 40).</p>
+  </div>
+</aside>
+
+<aside class="hoja h-legal" id="envios" role="dialog" aria-modal="true" aria-labelledby="t-envios" hidden>
+  <div class="hoja-top"><h2 id="t-envios">Envíos y devoluciones <small class="borr">Borrador</small></h2><button class="cerrar" type="button" aria-label="Cerrar">×</button></div>
+  <div class="hoja-cuerpo texto">
+    <h3>Dónde entregamos</h3>
+    <p>Por ahora solo en Hermosillo, Sonora. Si vives en otra ciudad, déjanos tu correo y te avisamos cuando lleguemos.</p>
+    <h3>Cuánto cuesta</h3>
+    <p>En los planes, el envío está incluido: una caja antes de que se le acabe su bulto (para un perro como Max, cada 6 semanas). Productos sueltos: $353 por envío (FedEx Nacional Económico, cotizado en octubre de 2026), o sin costo si van en la caja de tu plan.</p>
+    <h3>Cuándo llega</h3>
+    <p>La primera caja llega en unos 5 días después de confirmar tu pedido. Te mandamos la fecha estimada en la confirmación.</p>
+    <h3>Si algo llega dañado, incompleto o distinto</h3>
+    <p>Avísanos lo antes posible a <a href="mailto:lifepet242@gmail.com">lifepet242@gmail.com</a>, de preferencia con una foto; tus derechos no dependen de un plazo corto. Tú eliges: te lo reponemos o te devolvemos el dinero, más una bonificación de al menos 20 % (LFPC, art. 92 y 92 Ter). Nosotros pagamos el envío de la reposición.</p>
+    <h3>Si te arrepientes</h3>
+    <p>Tienes 5 días hábiles desde que recibes tu pedido (LFPC, art. 56). Te devolvemos lo que pagaste; el envío de regreso corre por tu cuenta.</p>
+    <h3>Cómo te devolvemos el dinero</h3>
+    <p>Por el mismo medio con el que pagaste. Si pagaste en OXXO, por transferencia, solo si tú lo aceptas.</p>
+  </div>
+</aside>
+
+<aside class="hoja h-carrito" id="carrito" role="dialog" aria-modal="true" aria-labelledby="t-carrito" hidden>
+  <div class="hoja-top"><h2 id="t-carrito">Tu carrito</h2><button class="cerrar" type="button" aria-label="Cerrar carrito">×</button></div>
+  <div class="hoja-cuerpo">
+    <div class="c-sus"></div>
+    <div class="c-lista"></div>
+    <div class="c-totales"></div>
+    <p class="nota c-vendedor">Precios ilustrativos de un proyecto académico. Te vende PetLife · Av. Tecnológico y Periférico Poniente s/n, Col. El Sahuaro, C.P. 83170, Hermosillo · <a href="mailto:lifepet242@gmail.com">lifepet242@gmail.com</a></p>
+  </div>
+  <div class="hoja-pie"><button class="btn c-pagar" type="button">Finalizar pedido</button><p class="nota c-demo">Modo de desarrollo: el pedido se registra como pendiente de pago y no se cobra nada.</p></div>
+</aside>
+
+<aside class="hoja h-sus" id="suscripcion" role="dialog" aria-modal="true" aria-labelledby="t-sus" hidden>
+  <div class="hoja-top"><h2 id="t-sus">Tu suscripción</h2><button class="cerrar" type="button" aria-label="Cerrar">×</button></div>
+  <div class="hoja-cuerpo s-cuerpo" aria-live="polite"></div>
+</aside>
+<aside class="hoja h-prod" id="producto" role="dialog" aria-modal="true" aria-labelledby="t-prod" hidden>
+  <div class="hoja-top"><h2 id="t-prod">Ficha del producto</h2><button class="cerrar" type="button" aria-label="Cerrar ficha">×</button></div>
+  <div class="hoja-cuerpo pr-cuerpo"></div>
+</aside>
+<aside class="hoja h-pago" id="pago" role="dialog" aria-modal="true" aria-labelledby="t-pago" hidden>
+  <div class="hoja-top"><h2 id="t-pago">Finalizar pedido</h2><button class="cerrar" type="button" aria-label="Cerrar pedido">×</button></div>
+  <div class="hoja-cuerpo">
+    <ol class="pasos-pago" aria-label="Pasos del pedido">
+      <li><span>1</span>Tus datos</li><li><span>2</span>Dirección</li><li><span>3</span>Entrega</li><li><span>4</span>Pago</li><li><span>5</span>Listo</li>
+    </ol>
+    <div class="p-grid">
+    <details class="p-res" open><summary><span>Resumen del pedido</span><b class="p-res-total"></b></summary><div class="p-res-cuerpo"></div></details>
+    <form class="f-pago" novalidate>
+      <fieldset data-p="0"><legend>Tus datos</legend>
+        <p class="p-cuenta nota" hidden></p>
+        <label>Nombre completo<input class="campo" name="nombre" autocomplete="name" pattern=".*[^ ].*" required aria-describedby="e-nombre"></label><span class="e-campo" id="e-nombre">Escribe tu nombre.</span>
+        <label>Correo<input class="campo" name="correo" type="email" pattern="[^@ ]+@[^@ ]+[.][^@ ]+" autocomplete="email" required aria-describedby="e-correo"></label><span class="e-campo" id="e-correo">Escribe un correo válido, por ejemplo nombre@correo.com.</span>
+        <label>Teléfono<input class="campo" name="telefono" type="tel" autocomplete="tel" inputmode="tel" pattern="( *[0-9]){10} *" maxlength="14" required aria-describedby="e-telefono"></label><span class="e-campo" id="e-telefono">Escribe 10 dígitos.</span>
+        <label class="casilla"><input type="checkbox" name="recordar"><span>Recordar mis datos en este navegador para la próxima vez.</span></label>
+      </fieldset>
+      <fieldset data-p="1" hidden><legend>Dirección de entrega</legend>
+        <label>Calle y número<input class="campo" name="calle" autocomplete="address-line1" pattern=".*[^ ].*" required aria-describedby="e-calle"></label><span class="e-campo" id="e-calle">Escribe la calle y el número.</span>
+        <div class="dos"><label>Colonia<input class="campo" name="colonia" pattern=".*[^ ].*" required aria-describedby="e-colonia"></label>
+        <label>Código postal<input class="campo" name="cp" inputmode="numeric" pattern="83[0-9]{3}" maxlength="5" required aria-describedby="e-cp"></label></div>
+        <span class="e-campo" id="e-colonia">Escribe tu colonia.</span><span class="e-campo" id="e-cp">Por ahora solo entregamos en Hermosillo: el código postal empieza con 83.</span>
+        <label>Indicaciones para encontrar tu casa <small>(opcional)</small><input class="campo" name="referencias" maxlength="120" placeholder="Por ejemplo, portón verde, entre calles…"></label>
+      </fieldset>
+      <fieldset data-p="2" hidden><legend>Entrega</legend>
+        <label class="metodo metodo-envio"><input type="radio" name="envio" value="domicilio-hermosillo" checked><span><b>Entrega a domicilio en Hermosillo</b><small class="p-envio-costo"></small></span></label>
+        <p class="nota">Es la única forma de envío por ahora.</p>
+        <div class="p-cal"></div>
+      </fieldset>
+      <fieldset data-p="3" hidden><legend>Pago y revisión</legend>
+        <p class="p-dev"><b>Modo de desarrollo.</b> Todavía no hay una pasarela de pago conectada, así que tu pedido se registra como <b>pendiente de pago</b> y no se cobra nada. Este sitio nunca te pide los datos de tu tarjeta.</p>
+        <p class="p-sub" id="p-metodo-t">¿Cómo te gustaría pagar cuando esté disponible?</p>
+        <div class="metodos" role="radiogroup" aria-labelledby="p-metodo-t">
+          <label class="metodo"><input type="radio" name="metodo" value="Tarjeta" required><span>Tarjeta</span></label>
+          <label class="metodo"><input type="radio" name="metodo" value="OXXO"><span>OXXO</span></label>
+          <label class="metodo"><input type="radio" name="metodo" value="Transferencia"><span>Transferencia</span></label>
+        </div>
+        <div class="p-revisa"></div>
+        <label class="casilla c-recurrente"><input type="checkbox" name="consentimiento_cobro"><span class="txt"></span></label>
+        <label class="casilla"><input type="checkbox" name="privacidad" required><span>Leí el <a href="#privacidad">aviso de privacidad</a> y los <a href="#terminos">términos</a>.</span></label>
+        <p class="nota">Aviso corto de privacidad: PetLife usa tus datos para entregar tu pedido y, si lo activas en Mi PetLife, avisarte antes de cada cobro. Los compartimos solo con la paquetería y, cuando exista, la pasarela de pago. Más detalle y tus derechos ARCO en el aviso de privacidad.</p>
+      </fieldset>
+      <p class="error" role="alert" hidden></p>
+      <div class="p-nav"><button class="btn2 p-atras" type="button" hidden>Atrás</button><button class="btn p-sig" type="submit">Continuar</button></div>
+    </form>
+    </div>
+    <div class="p-exito" hidden role="status" tabindex="-1"></div>
+  </div>
+</aside>
+
+<!-- Formulario de pedidos para Netlify: el sitio lo llena con JavaScript -->
+<form name="pedidos" data-netlify="true" netlify-honeypot="sitio-web" hidden>
+  <input name="pedido"><input name="estado"><input name="nombre"><input name="referencias"><input name="cobro"><input name="entrega"><input name="correo"><input name="telefono"><input name="domicilio">
+  <input name="metodo"><textarea name="productos"></textarea><input name="hoy"><input name="cada_mes">
+  <input name="consentimiento_cobro"><input name="privacidad"><input name="fecha"><input name="sitio-web">
+</form>
+<!-- Formulario de la encuesta para Netlify: un campo por cada id de pregunta en encuesta.js -->
+<form name="encuesta" data-netlify="true" netlify-honeypot="sitio-web" hidden>
+  <input name="perro"><input name="edad"><input name="tamano"><input name="precio"><input name="cancelar"><input name="porcion"><input name="recomendar">
+  <textarea name="comentario"></textarea><input name="version"><input name="fecha"><input name="sitio-web">
+</form>
+
+
+<script src="portada.js"></script>
+<script src="datos.js"></script>
+<script src="petlife-config.js"></script>
+<script src="nucleo.js"></script>
+<script src="pasaporte.js"></script>
+<script src="recorrido.js"></script>
+<script src="inicio.js"></script>
+<script src="tienda.js"></script>
+<script src="encuesta.js"></script>
+<script src="asistente.js"></script>
+<script src="tema.js"></script>
+</body>
+</html>

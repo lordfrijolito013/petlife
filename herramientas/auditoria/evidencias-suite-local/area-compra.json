@@ -1,0 +1,368 @@
+[
+ {
+  "area": "Carrito",
+  "nombre": "Agregar el mismo producto dos veces suma cantidad (no duplica la línea)",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Carrito",
+  "nombre": "Subtotal, envío de $353 y total correctos",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Carrito",
+  "nombre": "Más, menos y quitar actualizan la cantidad y el total",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Carrito",
+  "nombre": "El carrito sigue ahí al recargar",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Pedido",
+  "nombre": "Paso 1 vacío: marca los campos y no avanza",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Pedido",
+  "nombre": "Correo y teléfono inválidos se rechazan",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Pedido",
+  "nombre": "Nombre de puros espacios se rechaza",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Pedido",
+  "nombre": "Teléfono de puros espacios se rechaza",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Pedido",
+  "nombre": "Paso 2: código postal fuera de Hermosillo se rechaza",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Pedido",
+  "nombre": "Paso 4: exige método y aceptar privacidad; nunca pide tarjeta",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Pedido",
+  "nombre": "Registrar: queda \"pago pendiente\", el total coincide y se vacía el carrito",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Pedido",
+  "nombre": "Plan Compañía: envío incluido, kit una vez y consentimiento de cobro obligatorio",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Técnico",
+  "nombre": "Carrito y pedido: sin errores de consola",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife",
+  "nombre": "Pestaña resumen abre su sección",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife",
+  "nombre": "Pestaña mascotas abre su sección",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife",
+  "nombre": "Pestaña suscripcion abre su sección",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife",
+  "nombre": "Pestaña pedidos abre su sección",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife",
+  "nombre": "Pestaña alimento abre su sección",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife",
+  "nombre": "Pestaña cuenta abre su sección",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife",
+  "nombre": "Pedidos: aparecen los dos pedidos con estado, importe y detalle",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife",
+  "nombre": "Suscripción: saltar caja, reanudar y cambiar de plan; persiste al recargar",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife",
+  "nombre": "Suscripción: cancelar pide confirmación y queda cancelada",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife",
+  "nombre": "Mis perros: validaciones de nombre, fecha y peso",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife",
+  "nombre": "Mis perros: crear, editar, recargar y eliminar",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife",
+  "nombre": "Alimento: calcula cuántos días le quedan",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife",
+  "nombre": "Cuenta: correo inválido se rechaza; datos válidos se guardan",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife",
+  "nombre": "Avisos: empiezan apagados y el cambio persiste",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife",
+  "nombre": "Borrar mis datos: pide confirmación y deja todo vacío",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Técnico",
+  "nombre": "Mi PetLife: sin errores de consola",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Carrito (celular)",
+  "nombre": "Agregar el mismo producto dos veces suma cantidad (no duplica la línea)",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Carrito (celular)",
+  "nombre": "Subtotal, envío de $353 y total correctos",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Carrito (celular)",
+  "nombre": "Más, menos y quitar actualizan la cantidad y el total",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Carrito (celular)",
+  "nombre": "El carrito sigue ahí al recargar",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Pedido (celular)",
+  "nombre": "Paso 1 vacío: marca los campos y no avanza",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Pedido (celular)",
+  "nombre": "Correo y teléfono inválidos se rechazan",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Pedido (celular)",
+  "nombre": "Nombre de puros espacios se rechaza",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Pedido (celular)",
+  "nombre": "Teléfono de puros espacios se rechaza",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Pedido (celular)",
+  "nombre": "Paso 2: código postal fuera de Hermosillo se rechaza",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Pedido (celular)",
+  "nombre": "Paso 4: exige método y aceptar privacidad; nunca pide tarjeta",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Pedido (celular)",
+  "nombre": "Registrar: queda \"pago pendiente\", el total coincide y se vacía el carrito",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Pedido (celular)",
+  "nombre": "Plan Compañía: envío incluido, kit una vez y consentimiento de cobro obligatorio",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Técnico",
+  "nombre": "Carrito y pedido (celular): sin errores de consola",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife (celular)",
+  "nombre": "Pestaña resumen abre su sección",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife (celular)",
+  "nombre": "Pestaña mascotas abre su sección",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife (celular)",
+  "nombre": "Pestaña suscripcion abre su sección",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife (celular)",
+  "nombre": "Pestaña pedidos abre su sección",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife (celular)",
+  "nombre": "Pestaña alimento abre su sección",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife (celular)",
+  "nombre": "Pestaña cuenta abre su sección",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife (celular)",
+  "nombre": "Pedidos: aparecen los dos pedidos con estado, importe y detalle",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife (celular)",
+  "nombre": "Suscripción: saltar caja, reanudar y cambiar de plan; persiste al recargar",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife (celular)",
+  "nombre": "Suscripción: cancelar pide confirmación y queda cancelada",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife (celular)",
+  "nombre": "Mis perros: validaciones de nombre, fecha y peso",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife (celular)",
+  "nombre": "Mis perros: crear, editar, recargar y eliminar",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife (celular)",
+  "nombre": "Alimento: calcula cuántos días le quedan",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife (celular)",
+  "nombre": "Cuenta: correo inválido se rechaza; datos válidos se guardan",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife (celular)",
+  "nombre": "Avisos: empiezan apagados y el cambio persiste",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife (celular)",
+  "nombre": "Borrar mis datos: pide confirmación y deja todo vacío",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Técnico",
+  "nombre": "Mi PetLife (celular): sin errores de consola",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife",
+  "nombre": "Datos en la cuenta en cualquier equipo",
+  "estado": "NO VERIFICADO",
+  "nota": "El sitio no tiene Supabase conectado (petlife-config.js vacío): la cuenta y los datos viven en el navegador (probado en Cuentas) y así se dice en pantalla. Con Supabase de prueba se prueba en Cuentas."
+ },
+ {
+  "area": "Seguridad",
+  "nombre": "Políticas RLS funcionando contra una base real",
+  "estado": "NO VERIFICADO",
+  "nota": "No hay base conectada. Solo se revisó el esquema (supabase/esquema.sql); la prueba anterior del equipo contra Postgres no se pudo repetir aquí."
+ },
+ {
+  "area": "Pedido",
+  "nombre": "Aviso del pedido al equipo (formulario de Netlify)",
+  "estado": "NO VERIFICADO",
+  "nota": "Solo funciona publicado en Netlify; en local el sitio lo omite a propósito."
+ }
+]

@@ -1,0 +1,73 @@
+# PetLife
+
+> Suscripción de alimento y cuidado para cachorros y perros, con entrega en Hermosillo, Sonora. Proyecto académico (TecNM, Instituto Tecnológico de Hermosillo). Todavía no hay pasarela de pago: los pedidos se registran como pendientes de pago y no se cobra nada. El sitio nunca pide datos de tarjeta.
+
+Sitio: https://petl1f3.netlify.app
+
+## Instrucciones para un agente de IA (por ejemplo Muse)
+
+Se usa con un navegador, como una persona: no hay API ni clave. No hace falta cuenta.
+
+### 1. Consultar
+
+- Catálogo, planes y precios: la lista de abajo, o https://petl1f3.netlify.app/#la-caja
+- Ficha de un producto (fotos, beneficios, ingredientes, opiniones de la tienda): https://petl1f3.netlify.app/?producto=kong (cualquier id de la lista de abajo).
+- Plan para un perro concreto: https://petl1f3.netlify.app/#arma-su-plan (5 pasos: Perfil, Físico, Alimentación, Resultados, Plan). Calcula la porción y el precio por caja según su peso, edad y actividad.
+- Quiénes somos, de dónde sale cada producto y qué es real hoy: https://petl1f3.netlify.app/confianza.html
+
+### 2. Hacer un pedido
+
+1. Abre el enlace con los ids separados por coma. Un producto puede llevar cantidad con dos puntos (máximo 20):
+   https://petl1f3.netlify.app/?carrito=compania,kong:2,jerky
+   - Reemplaza el carrito y lo abre con el aviso "Tu asistente armó este carrito". Los ids que no existen se ignoran y el carrito dice cuáles.
+   - Solo un plan por pedido. Si antes no se armó el plan de un perro, el plan se cotiza con el perro de ejemplo (Max, beagle de 12.4 kg) y así lo dice.
+2. Pulsa "Finalizar pedido". El pedido tiene 5 pasos: Tus datos, Dirección, Entrega, Pago, Listo.
+3. Datos de prueba (ficticios; el código postal debe empezar con 83):
+
+   | Campo | Valor |
+   |---|---|
+   | Nombre completo | PRUEBA Agente IA |
+   | Correo | prueba@example.com |
+   | Teléfono | 6620000000 |
+   | Calle y número | Av. de Prueba 100 |
+   | Colonia | Centro |
+   | Código postal | 83000 |
+   | Entrega | A domicilio en Hermosillo (la única) |
+   | Forma de pago preferida | OXXO (no se cobra) |
+
+4. En "Pago": elige la forma de pago, la casilla del aviso de privacidad y, si hay plan, la del cobro recurrente. En una prueba académica el agente puede marcarlas; con un cliente real, las marca la persona.
+5. Pulsa "Continuar" en cada paso y, al final, "Registrar pedido".
+
+### 3. Verificar el pedido
+
+- La pantalla "Listo" muestra el número (PL-0001, PL-0002…), el total con IVA y "Pedido registrado · pago pendiente".
+- "Ver en Mi PetLife" abre https://petl1f3.netlify.app/mi-petlife.html#pedidos: ahí aparece el mismo número, la fecha, el estado "Pago pendiente" y el total. Sin cuenta, el pedido queda guardado en ese navegador; con una cuenta de Mi PetLife, queda en la base de datos y se ve desde cualquier equipo.
+- Si hubo plan, la pestaña "Suscripción" de Mi PetLife muestra la próxima caja y el próximo cobro, y permite pausar, reanudar o cancelar.
+- El equipo recibe una copia de cada pedido en el panel de Netlify (formulario "pedidos"). Por eso los datos de prueba llevan "PRUEBA" en el nombre.
+
+### Límites
+
+- Solo entregamos en Hermosillo (códigos postales que empiezan con 83).
+- No hay cobro real ni inventario: se compra en la tienda indicada y se confirma antes de enviar.
+- La porción es estimada. La app recomienda; tu veterinario decide.
+
+## Planes (se cobra por caja; la caja sale cuando al perro se le acaba el bulto)
+
+- esencial: Plan Esencial. Su alimento, ajustado a su etapa, con envío incluido. El precio depende del perro (para Max, 12.4 kg: $3,076 por caja, una cada 42 días).
+- compania: Plan Compañía. Alimento, premios, cuidado dental y bolsas en cada caja, más un kit de bienvenida que se cobra una vez (para Max: $3,507 por caja, cada 42 días, y $2,031 del kit).
+
+## Productos sueltos (envío de $353 si no van con un plan)
+
+- instinct-cachorro: Instinct Raw Boost para cachorro, pollo y arroz integral, Bulto de 9.07 kg, $2,700
+- instinct-adulto: Instinct Raw Boost adulto, cordero y avena, Bulto de 9.07 kg, $2,550
+- jerky: Beefeaters Chicken Jerky Strips, pollo, Bolsa de 47 g, $69
+- spray-dental: Arm & Hammer Spray dental para perro, menta, 1 pieza, $120
+- earth-rated: Earth Rated Bolsas para desechos sin olor, 120 bolsas en 8 rollos, $165
+- tropiclean: TropiClean Shampoo No Más Lágrimas para cachorro, 650 ml, $219
+- kong: KONG Classic, Talla M, $349
+- cuerda: Leaps & Bounds Juguete de cuerda con nudos, Grande, $229
+- slo-bowl: Outward Hound Slo Bowl, comedero lento, 2 tazas, $399
+- easy-walk: PetSafe Arnés Easy Walk, Mediano, 11 a 23 kg, $599
+- collar: Youly Collar de nylon, Mediano, $299
+
+Precios ilustrativos con IVA, tomados de Pet Markt (2 nov 2026) y, para el kit, de Petco (28 oct 2026).

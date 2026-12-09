@@ -1,0 +1,112 @@
+/* Base de PetLife: tokens del sistema de diseño (colores, espacios, radios, tipografía), encabezado, botones y piezas comunes.
+   La usan index.html y mi-petlife.html para que todas las páginas se vean igual. */
+:root{
+  /* Borde lateral del contenido: el mismo que dejan las secciones (.sec, 84rem con relleno de 6vw). Los bloques de lado a lado lo usan para alinear su contenido con el resto */
+  --borde:max(clamp(1rem,6vw,6rem),calc((100% - 84rem) / 2 + clamp(1rem,6vw,6rem)));
+  /* Sistema de diseño PetLife 2.0: Ivory, Forest Green, Sand, Terracotta y Charcoal */
+  --ivory:#F4EFE6;
+  --forest:#263C32;
+  --sand:#B9A17D;
+  --terracotta:#D98561;
+  --charcoal:#252724;
+  --canvas:var(--ivory);
+  --panel:#FFFDF9;
+  --accent:var(--forest);
+  --accent-hover:#1B2C24;
+  --accent-muted:rgba(217,133,97,.18);
+  --nariz:var(--terracotta);          /* acento decorativo (puntos, nariz de Max, detalles) */
+  --nariz-texto:#A4502B;              /* terracota para texto: contraste 5:1 sobre ivory */
+  --text-primary:var(--charcoal);
+  --text-secondary:#5A5A52;
+  --line:#DCD2C2;
+  --canvas-rgb:244 239 230;
+  --on-accent:#FFFFFF;
+  --hover:#ECE5D8;
+  --disabled:#CFC6B6;
+  --caja-tint:#EADFCB;
+  --error:#B3261E;
+  --ok:#2F6B4A;
+  /* Escala de radios: cada componente usa uno de estos, nunca un valor suelto */
+  --r-xs:8px;--r-sm:12px;--r-md:16px;--r-lg:24px;--r-xl:32px;--r-pill:999px;
+  --radio:var(--r-lg);
+  --radio-s:var(--r-sm);
+  /* Elevación: 1 = tarjeta sobre el fondo; 2 = lo que flota (tarjetas emergentes, avisos, menús) */
+  --sombra-1:0 1px 0 rgb(0 0 0 / .04),0 14px 40px rgb(37 39 36 / .08);
+  --sombra-2:0 1px 0 rgb(0 0 0 / .04),0 18px 44px -12px rgb(28 24 25 / .32);
+  --esp-1:.5rem;--esp-2:1rem;--esp-3:1.5rem;--esp-4:2rem;--esp-5:3rem;--esp-6:4.5rem;
+  --serif:"Newsreader", Georgia, serif;
+  --sans:"Atkinson Hyperlegible Next", system-ui, sans-serif;
+  --mono:"Atkinson Hyperlegible Mono", ui-monospace, monospace;
+  color-scheme:light;
+}
+/* Modo oscuro: bosque profundo; el terracota se queda como acento */
+:root[data-tema="oscuro"]{
+  --canvas:#1A211D;
+  --canvas-rgb:26 33 29;
+  --panel:#232C27;
+  --accent:#EDE6D8;
+  --accent-hover:#D6CEBE;
+  --accent-muted:rgba(217,133,97,.22);
+  --nariz-texto:#E8A383;
+  --text-primary:#F4EFE6;
+  --text-secondary:#B8B1A3;
+  --line:#3A453E;
+  --on-accent:#1A211D;
+  --hover:#2C3631;
+  --disabled:#47524B;
+  --caja-tint:rgba(185,161,125,.16);
+  --error:#F2A39B;
+  --ok:#8FCB9F;
+  color-scheme:dark;
+}
+[data-tema="oscuro"] img[src="media/logo.svg"]{content:url(media/logo-oscuro.svg)}
+[data-tema="oscuro"] img[src="media/max.svg"]{content:url(media/max-oscuro.svg)}
+*{box-sizing:border-box;margin:0}
+html{background:var(--canvas)}
+body{background:var(--canvas);color:var(--text-primary);font:400 1rem/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:underline;text-underline-offset:.18em}
+img{display:block}
+
+/* Barra superior: material translúcido, el contenido pasa por debajo */
+.nav{position:fixed;inset:0 0 auto 0;z-index:20;display:flex;align-items:center;gap:2rem;
+  padding:.85rem clamp(1rem,4vw,3rem);
+  background:rgb(var(--canvas-rgb) / .62);backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%)}
+.nav::after{content:"";position:absolute;inset:auto 0 -14px 0;height:14px;pointer-events:none;
+  background:linear-gradient(rgb(var(--canvas-rgb) / .5),rgb(var(--canvas-rgb) / 0))}
+.nav .logo{height:30px;width:auto}
+.nav ul{display:flex;gap:1.6rem;list-style:none;padding:0;margin-left:auto;font-size:.95rem}
+.nav ul a{text-decoration-color:color-mix(in srgb,currentColor 35%,transparent)}
+.nav ul a:hover{text-decoration-color:currentColor}
+.cart{font:500 .82rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;background:none;border:1px solid var(--line);
+  border-radius:var(--r-pill);padding:.6rem .9rem;color:var(--text-primary);cursor:pointer}
+.cart span{color:var(--text-secondary)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;font:700 1rem/1 var(--sans);
+  background:var(--accent);color:var(--on-accent);text-decoration:none;border:0;border-radius:var(--r-pill);padding:1rem 1.6rem;cursor:pointer;
+  transition:background-color 160ms ease, transform 100ms ease-out}
+.btn:hover{background:var(--accent-hover)}
+.btn:active{transform:scale(.97)}
+.btn:focus-visible,.cart:focus-visible,a:focus-visible{outline:2px solid var(--nariz);outline-offset:3px}
+
+/* Lo que sigue (solo para ver la transición) */
+.next{padding:clamp(4rem,12vh,8rem) clamp(1rem,6vw,6rem);max-width:72rem}
+.label{font:500 .78rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--text-secondary);margin-bottom:1rem}
+.next h2{font:400 clamp(1.8rem,3vw,2.6rem)/1.1 var(--serif);letter-spacing:-.015em;max-width:30ch}
+footer{padding:2rem clamp(1rem,6vw,6rem);border-top:1px solid var(--line);color:var(--text-secondary);font-size:.9rem}
+
+/* Botón principal de la barra, igual en todas las páginas */
+.nav .btn-nav{padding:.75rem 1.2rem;font-size:.92rem}
+/* En las páginas sin hoja de menú, el celular cambia "Cómo funciona" por "Arma su plan" (su botón no cabe ahí) */
+.nav .solo-movil{display:none}
+/* Celular: el menú va en una hoja */
+@media (max-width:767px){
+  .nav{gap:.6rem} .nav ul,.nav .btn-nav{display:none} .nav .btn-menu{margin-left:auto}
+  .nav .solo-movil{display:list-item}.nav .solo-ancho{display:none}
+}
+.insignia,.cf-chip,.mp-chip{display:inline-block;padding:.32rem .62rem;border-radius:var(--r-pill);font:500 .7rem/1 var(--mono);letter-spacing:.06em;
+  text-transform:uppercase;background:var(--accent-muted);color:var(--text-primary)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* Enlace para saltar al contenido con el teclado (todas las páginas) */
+.saltar-a{position:absolute;left:1rem;top:-4rem;z-index:200;padding:.75rem 1rem;border-radius:var(--r-sm);background:var(--accent);color:var(--on-accent);font-weight:700}
+.saltar-a:focus{top:1rem}

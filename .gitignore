@@ -1,0 +1,19 @@
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Dependencias
+node_modules/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+# Credenciales de las cuentas de prueba (herramientas/pruebas/supabase-real.mjs)
+*.env
+
+# Paquetes generados y salidas de pruebas (se regeneran con herramientas/empaquetar.mjs y las pruebas)
+*.zip
+herramientas/respaldos-zip/
+herramientas/pruebas/salida/
+.netlify/

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mi PetLife · Tu cuenta, tus perros y tus pedidos</title>
+<meta name="description" content="Tu panel de PetLife: perfiles de tus perros, suscripción, pedidos y cuándo se acaba su alimento.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;500&family=Atkinson+Hyperlegible+Next:wght@400;700&family=Newsreader:opsz,wght@6..72,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<meta name="theme-color" content="#F4EFE6">
+<script>(function(){var t=null;try{t=localStorage.getItem('petlife-tema')}catch(e){}document.documentElement.dataset.tema=t||(matchMedia('(prefers-color-scheme: dark)').matches?'oscuro':'claro')})()</script>
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="recorrido.css">
+<link rel="stylesheet" href="tienda.css">
+<link rel="stylesheet" href="mi-petlife.css">
+</head>
+<body>
+<a class="saltar-a" href="#contenido">Saltar al contenido</a>
+<header class="nav">
+  <a href="index.html" aria-label="PetLife, inicio"><img class="logo" src="media/logo.svg" alt="PetLife"></a>
+  <ul>
+    <li class="solo-ancho"><a href="index.html#como-funciona">Cómo funciona</a></li>
+    <li class="solo-movil"><a href="index.html#arma-su-plan">Arma su plan</a></li>
+    <li><a href="index.html#la-caja">Productos</a></li>
+    <li><a href="index.html#planes">Planes</a></li>
+    <li><a href="mi-petlife.html" aria-current="page">Mi PetLife</a></li>
+  </ul>
+  <button class="tema" type="button" aria-pressed="false" aria-label="Modo oscuro" title="Modo oscuro">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <g class="sol"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g>
+      <path class="luna" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/>
+    </svg>
+  </button>
+  <a class="cart" href="index.html#carrito">Carrito <span>(0)</span></a>
+  <a class="btn btn-nav" href="index.html#arma-su-plan">Arma su plan</a>
+</header>
+
+<main class="mp" id="contenido" tabindex="-1">
+  <div class="mp-top">
+    <p class="label">Mi PetLife</p>
+    <h1 class="mp-hola">Hola</h1>
+    <div class="mp-cab">
+      <div class="mp-modo" role="note"></div>
+      <div class="mp-sesion"></div>
+    </div>
+  </div>
+  <div class="mp-cuerpo">
+    <nav class="mp-menu" aria-label="Secciones de tu cuenta">
+      <a href="#resumen">Resumen</a><a href="#mascotas">Mis perros</a><a href="#suscripcion">Suscripción</a>
+      <a href="#pedidos">Pedidos</a><a href="#alimento">Alimento</a><a href="#cuenta">Cuenta y avisos</a>
+    </nav>
+    <div class="mp-paneles">
+      <section class="mp-panel" id="resumen" aria-labelledby="t-resumen"><h2 id="t-resumen">Resumen</h2><div class="mp-c"></div></section>
+      <section class="mp-panel" id="mascotas" aria-labelledby="t-mascotas" hidden><h2 id="t-mascotas">Mis perros</h2><div class="mp-c"></div></section>
+      <section class="mp-panel" id="suscripcion" aria-labelledby="t-suscripcion" hidden><h2 id="t-suscripcion">Suscripción</h2><div class="mp-c"></div></section>
+      <section class="mp-panel" id="pedidos" aria-labelledby="t-pedidos" hidden><h2 id="t-pedidos">Pedidos</h2><div class="mp-c"></div></section>
+      <section class="mp-panel" id="alimento" aria-labelledby="t-alimento" hidden><h2 id="t-alimento">¿Cuándo se acaba su alimento?</h2><div class="mp-c"></div></section>
+      <section class="mp-panel" id="cuenta" aria-labelledby="t-cuenta" hidden><h2 id="t-cuenta">Cuenta y avisos</h2><div class="mp-c"></div></section>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <p>PetLife · Proyecto académico del TecNM, Instituto Tecnológico de Hermosillo. <a href="index.html#privacidad">Aviso de privacidad</a> · <a href="index.html#terminos">Términos</a> · <a href="confianza.html">Por qué confiar en PetLife</a> · <a href="mailto:lifepet242@gmail.com">lifepet242@gmail.com</a></p>
+</footer>
+
+<script src="datos.js"></script>
+<script src="petlife-config.js"></script>
+<script src="nucleo.js"></script>
+<script src="mi-petlife.js"></script>
+<script src="tema.js"></script>
+</body>
+</html>

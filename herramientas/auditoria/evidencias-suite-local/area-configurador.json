@@ -1,0 +1,254 @@
+[
+ {
+  "area": "Configurador computadora",
+  "nombre": "1. Nombre vacío: muestra el error y no avanza",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador computadora",
+  "nombre": "2. Nombre válido avanza a la raza",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador computadora",
+  "nombre": "3. Mestizo pide el tamaño antes de avanzar",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador computadora",
+  "nombre": "4. Fecha de nacimiento futura no deja avanzar",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador computadora",
+  "nombre": "5. Edad válida y sexo (opcional)",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador computadora",
+  "nombre": "6. Peso: el control no acepta valores fuera de 0.5 a 25 kg",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador computadora",
+  "nombre": "6b. Un solo progreso visible: etapas y \"Pregunta n de 5\"; el contador queda para lector de pantalla",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador computadora",
+  "nombre": "7. Actividad avanza sola al elegirla",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador computadora",
+  "nombre": "7b. El resumen lleva a cada pregunta: tocar \"Peso\" regresa a esa pregunta con el foco en ella",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador computadora",
+  "nombre": "8. Necesidades: exige contestar \"no le cae bien\"",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador computadora",
+  "nombre": "9. Preferencias, restricciones, objetivo y alimento actual se guardan",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador computadora",
+  "nombre": "10. Resultado: línea de tiempo y caja con su alimento de cachorro",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador computadora",
+  "nombre": "10b. La caja dice con qué datos se calculó la porción; tocar uno lo corrige y regresa a la caja",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador computadora",
+  "nombre": "11. Plan: exige elegir uno; el resumen dice cada cuánto llega y se cobra",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador computadora",
+  "nombre": "12. Pasaporte y guardar el perfil en Mi PetLife",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador computadora",
+  "nombre": "12b. Descargar el pasaporte genera un PNG de 1080 × 1350 con su nombre",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador computadora",
+  "nombre": "13. Al recargar la página sigue donde iba",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador computadora",
+  "nombre": "14. Editar: regresar a una etapa y cambiar el peso actualiza la porción",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador computadora",
+  "nombre": "15. Sin desborde horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Técnico",
+  "nombre": "Configurador computadora: sin errores de consola",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador celular",
+  "nombre": "1. Nombre vacío: muestra el error y no avanza",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador celular",
+  "nombre": "2. Nombre válido avanza a la raza",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador celular",
+  "nombre": "3. Mestizo pide el tamaño antes de avanzar",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador celular",
+  "nombre": "4. Fecha de nacimiento futura no deja avanzar",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador celular",
+  "nombre": "5. Edad válida y sexo (opcional)",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador celular",
+  "nombre": "6. Peso: el control no acepta valores fuera de 0.5 a 25 kg",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador celular",
+  "nombre": "6b. Un solo progreso visible: etapas y \"Pregunta n de 5\"; el contador queda para lector de pantalla",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador celular",
+  "nombre": "7. Actividad avanza sola al elegirla",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador celular",
+  "nombre": "7b. El resumen lleva a cada pregunta: tocar \"Peso\" regresa a esa pregunta con el foco en ella",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador celular",
+  "nombre": "8. Necesidades: exige contestar \"no le cae bien\"",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador celular",
+  "nombre": "9. Preferencias, restricciones, objetivo y alimento actual se guardan",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador celular",
+  "nombre": "10. Resultado: línea de tiempo y caja con su alimento de cachorro",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador celular",
+  "nombre": "10b. La caja dice con qué datos se calculó la porción; tocar uno lo corrige y regresa a la caja",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador celular",
+  "nombre": "11. Plan: exige elegir uno; el resumen dice cada cuánto llega y se cobra",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador celular",
+  "nombre": "12. Pasaporte y guardar el perfil en Mi PetLife",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador celular",
+  "nombre": "12b. Descargar el pasaporte genera un PNG de 1080 × 1350 con su nombre",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador celular",
+  "nombre": "13. Al recargar la página sigue donde iba",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador celular",
+  "nombre": "14. Editar: regresar a una etapa y cambiar el peso actualiza la porción",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador celular",
+  "nombre": "15. Sin desborde horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Técnico",
+  "nombre": "Configurador celular: sin errores de consola",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador reglas",
+  "nombre": "Adulto sensible a la res: no se le ofrece un alimento con res sin decirlo",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Configurador reglas",
+  "nombre": "Cachorro sensible a la res: su alimento no lleva res según su etiqueta",
+  "estado": "APROBADO",
+  "nota": ""
+ }
+]

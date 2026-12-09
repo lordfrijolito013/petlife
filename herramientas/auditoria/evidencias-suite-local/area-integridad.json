@@ -1,0 +1,134 @@
+[
+ {
+  "area": "Integridad computadora",
+  "nombre": "A. El perro guardado desde el configurador aparece en Mis perros con la misma porción, sin pedir guardarlo otra vez",
+  "estado": "APROBADO",
+  "nota": "155 g al día en los dos"
+ },
+ {
+  "area": "Integridad computadora",
+  "nombre": "B. Editar el peso propone la cotización nueva y no la aplica hasta que se acepta (M1, decisión 2)",
+  "estado": "APROBADO",
+  "nota": "155 → 230 g al día, 58 → 39 días, precio 3076 → 3076"
+ },
+ {
+  "area": "Integridad computadora",
+  "nombre": "B. \"Mantener la actual\" deja la suscripción como estaba",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Integridad computadora",
+  "nombre": "B. Eliminar un perro con suscripción lo advierte, y la suscripción lo dice después (M2)",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Integridad computadora",
+  "nombre": "B. Una suscripción cotizada con el perro de ejemplo lo dice (no se muestra como si fuera de su perro)",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Integridad computadora",
+  "nombre": "C. \"Hoy\" usa la hora local: la fecha del bulto no se corre al día siguiente (M3)",
+  "estado": "APROBADO",
+  "nota": "Pacific/Pago_Pago: 2026-12-07"
+ },
+ {
+  "area": "Integridad computadora",
+  "nombre": "C. Formulario de perro: dos grupos, nombre obligatorio y peso fuera de rango con su mensaje",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Integridad computadora",
+  "nombre": "C. \"Configurar avisos\" lleva directo a los avisos",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Integridad computadora",
+  "nombre": "D. Sin desborde horizontal en Mi PetLife",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Técnico",
+  "nombre": "Integridad computadora: sin errores de consola",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Integridad celular",
+  "nombre": "A. El perro guardado desde el configurador aparece en Mis perros con la misma porción, sin pedir guardarlo otra vez",
+  "estado": "APROBADO",
+  "nota": "155 g al día en los dos"
+ },
+ {
+  "area": "Integridad celular",
+  "nombre": "B. Editar el peso propone la cotización nueva y no la aplica hasta que se acepta (M1, decisión 2)",
+  "estado": "APROBADO",
+  "nota": "155 → 230 g al día, 58 → 39 días, precio 3076 → 3076"
+ },
+ {
+  "area": "Integridad celular",
+  "nombre": "B. \"Mantener la actual\" deja la suscripción como estaba",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Integridad celular",
+  "nombre": "B. Eliminar un perro con suscripción lo advierte, y la suscripción lo dice después (M2)",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Integridad celular",
+  "nombre": "B. Una suscripción cotizada con el perro de ejemplo lo dice (no se muestra como si fuera de su perro)",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Integridad celular",
+  "nombre": "C. \"Hoy\" usa la hora local: la fecha del bulto no se corre al día siguiente (M3)",
+  "estado": "APROBADO",
+  "nota": "Pacific/Pago_Pago: 2026-12-07"
+ },
+ {
+  "area": "Integridad celular",
+  "nombre": "C. Formulario de perro: dos grupos, nombre obligatorio y peso fuera de rango con su mensaje",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Integridad celular",
+  "nombre": "C. \"Configurar avisos\" lleva directo a los avisos",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Integridad celular",
+  "nombre": "D. Sin desborde horizontal en Mi PetLife",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Técnico",
+  "nombre": "Integridad celular: sin errores de consola",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Integridad",
+  "nombre": "C. Sesión expirada",
+  "estado": "NO VERIFICADO",
+  "nota": "Sin Supabase conectado no hay sesiones que expiren; las cuentas locales no caducan. Probarlo al conectar la base."
+ },
+ {
+  "area": "Integridad",
+  "nombre": "Recotizar con Supabase real",
+  "estado": "NO VERIFICADO",
+  "nota": "El flujo con la base se prueba en el área remoto (SQL real en PGlite); falta correrlo contra un proyecto Supabase."
+ }
+]

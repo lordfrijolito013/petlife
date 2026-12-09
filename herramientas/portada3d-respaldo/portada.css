@@ -1,0 +1,102 @@
+/* Portada 3D: "Cada perro tiene su propio mundo". Un golden retriever sentado en su pedazo de pasto, con luz de amanecer.
+   La escena la dibuja portada.js con three.js; si no hay WebGL se ve una imagen fija de la escena (.h3d-alt). */
+.hero{position:relative;height:100vh;height:100svh;min-height:34rem}
+.stage{position:relative;height:100%;overflow:hidden;background:var(--canvas);isolation:isolate}
+
+/* Luz cálida de amanecer detrás de la escena */
+.h3d-halo{position:absolute;z-index:0;left:46%;top:-6%;width:64%;height:112%;pointer-events:none;
+  background:radial-gradient(closest-side at 52% 48%,rgba(246,214,184,.95),rgba(246,214,184,.5) 42%,rgba(244,233,221,.18) 66%,rgba(244,233,221,0) 100%)}
+[data-tema="oscuro"] .h3d-halo{background:radial-gradient(closest-side at 52% 48%,rgba(201,140,96,.26),rgba(201,140,96,.12) 45%,rgba(201,140,96,0) 100%)}
+
+.h3d-cv{position:absolute;z-index:1;inset:0;width:100%;height:100%;opacity:0;transition:opacity 1.2s ease;touch-action:pan-y}
+.h3d-listo .h3d-cv{opacity:1}
+
+/* Respaldo sin WebGL: imagen fija de la escena 3D */
+.h3d-alt{display:none;position:absolute;z-index:1;right:clamp(1rem,5vw,5rem);top:50%;translate:0 -46%;width:min(46vw,62rem);margin:0;
+  aspect-ratio:16/10;border-radius:32px;overflow:hidden;box-shadow:0 30px 70px rgba(37,39,36,.18)}
+.h3d-alt img{width:100%;height:100%;object-fit:cover;object-position:58% 60%}
+.sin-gl .h3d-alt{display:block}
+.sin-gl .h3d-cv{display:none}
+
+/* Texto: entra escalonado */
+.por-t{position:absolute;z-index:3;left:clamp(1rem,6vw,6rem);top:53%;translate:0 -50%;width:min(44vw,40rem);pointer-events:none;will-change:transform,opacity}
+.por-t a{pointer-events:auto}
+.por-t h1{font:400 clamp(3.2rem,6.4vw,6.4rem)/.98 var(--serif);letter-spacing:-.032em;font-optical-sizing:auto}
+.por-t h1 i{font-style:normal;color:var(--nariz)}
+.por-t .sub{color:var(--text-secondary);font-size:clamp(1.05rem,1.4vw,1.25rem);line-height:1.45;max-width:32ch;margin-top:1.4rem}
+.por-t .acts{display:flex;align-items:center;gap:1.4rem;margin-top:1.8rem}
+.por-t h1,.por-t .sub,.por-t .acts{animation:h3d-sube .95s cubic-bezier(.2,.7,.2,1) both}
+.por-t .sub{animation-delay:.14s}
+.por-t .acts{animation-delay:.28s}
+@keyframes h3d-sube{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+
+/* Hotspots: el punto 3D lo dibuja la escena; el botón es la zona de toque y la etiqueta */
+.h3d-spots{position:absolute;z-index:4;inset:0;pointer-events:none}
+.h3d-spot{position:absolute;left:0;top:0;display:flex;align-items:center;gap:.55rem;padding:0;border:0;background:none;color:var(--text-primary);
+  cursor:pointer;pointer-events:auto;font:500 .74rem/1 var(--mono);letter-spacing:.07em;text-transform:uppercase;opacity:0;transition:opacity .6s ease;will-change:transform}
+.h3d-listo .h3d-spot,.sin-gl .h3d-spot{opacity:1}
+.h3d-pin{display:block;flex:none;width:44px;height:44px;margin:-22px 0 -22px -22px;border-radius:50%}
+.h3d-et{padding:.5rem .75rem;border-radius:999px;background:rgb(var(--canvas-rgb) / .78);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+  border:1px solid var(--line);white-space:nowrap;transition:background-color .25s ease,color .25s ease,border-color .25s ease,transform .25s ease}
+.h3d-spot.izq{flex-direction:row-reverse}
+.h3d-spot.izq .h3d-pin{margin:-22px -22px -22px 0}
+.h3d-spot:hover .h3d-et,.h3d-spot:focus-visible .h3d-et,.h3d-spot[aria-expanded="true"] .h3d-et{background:var(--accent);color:var(--on-accent);border-color:var(--accent);transform:scale(1.04)}
+.h3d-spot:focus-visible{outline:none}
+.h3d-spot:focus-visible .h3d-pin{outline:2px solid var(--nariz);outline-offset:-6px}
+/* Sin WebGL el punto lo dibuja CSS, en lugares fijos sobre la foto */
+.sin-gl .h3d-pin{background:radial-gradient(circle,var(--nariz) 0 6px,rgba(217,133,97,.25) 7px 13px,transparent 14px)}
+
+.h3d-card{position:absolute;left:0;top:0;width:min(19rem,calc(100vw - 2rem));padding:1.15rem 1.2rem 1.1rem;border-radius:22px;background:var(--panel);
+  color:var(--text-primary);pointer-events:auto;box-shadow:0 1px 0 rgba(0,0,0,.04),0 22px 50px rgba(37,39,36,.16);
+  opacity:0;transform:translateY(8px) scale(.98);transition:opacity .22s ease,transform .22s ease;will-change:transform}
+.h3d-card.ver{opacity:1;transform:none}
+.h3d-k{font:500 .7rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--text-secondary);margin-bottom:.6rem;padding-right:2rem}
+.h3d-h{font:400 1.45rem/1.1 var(--serif);letter-spacing:-.01em;margin-bottom:.5rem}
+.h3d-h i{font-style:normal;color:var(--nariz)}
+.h3d-card p:not(.h3d-k):not(.h3d-h){color:var(--text-secondary);font-size:.95rem;line-height:1.45}
+.h3d-card a{display:inline-block;margin-top:.75rem;font-weight:700;font-size:.92rem}
+.h3d-x{position:absolute;top:.55rem;right:.55rem;width:36px;height:36px;border:0;border-radius:50%;background:var(--hover);color:var(--text-primary);
+  font:400 1.25rem/1 var(--sans);cursor:pointer}
+.h3d-x:focus-visible{outline:2px solid var(--nariz);outline-offset:2px}
+
+.por-aviso{position:absolute;z-index:3;left:50%;bottom:1.6rem;transform:translateX(-50%);font:500 .78rem/1 var(--mono);letter-spacing:.08em;
+  text-transform:uppercase;color:var(--text-secondary);transition:opacity 400ms ease}
+.por-aviso::after{content:"";display:block;width:1px;height:28px;margin:.6rem auto 0;background:currentColor;transform-origin:top;animation:baja 2.4s ease-in-out infinite}
+@keyframes baja{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+
+/* Tableta */
+@media (max-width:1100px) and (min-width:768px){
+  .por-t{width:min(48vw,34rem)}
+  .por-t h1{font-size:clamp(3rem,6.6vw,4.6rem)}
+  .h3d-et{font-size:.68rem}
+}
+/* Celular y tableta vertical: título arriba, el perro en medio, texto y botones abajo */
+@media (max-width:767px),(max-width:1100px) and (orientation:portrait){
+  .h3d-halo{left:-20%;top:14%;width:140%;height:70%}
+  .por-t{left:1rem;right:1rem;width:auto;top:5.2rem;translate:none}
+  .por-t h1{font-size:clamp(2.7rem,13vw,4.6rem)}
+  .por-t .sub{position:absolute;top:calc(100svh - 5.2rem - 13.4rem);left:0;right:0;margin:0;font-size:.98rem}
+  .por-t .acts{position:absolute;top:calc(100svh - 5.2rem - 7.6rem);left:0;right:0;margin:0;flex-wrap:wrap;gap:.35rem 1.2rem}
+  .por-t .acts a:not(.btn){min-height:44px;display:inline-flex;align-items:center}
+  .por-t .sub,.por-t .acts a:not(.btn){text-shadow:0 0 14px rgb(var(--canvas-rgb)),0 0 6px rgb(var(--canvas-rgb)),0 0 2px rgb(var(--canvas-rgb))} /* se lee sobre el pasto */
+  .h3d-alt{left:1rem;right:1rem;width:auto;top:50%;translate:0 -50%;aspect-ratio:4/3}
+  .por-aviso{display:none}
+}
+@media (max-width:767px){
+  .h3d-et{display:none}
+  .h3d-card{width:calc(100vw - 2rem)}
+}
+@media (min-width:768px) and (max-width:1100px) and (orientation:portrait){
+  .por-t{left:clamp(1.5rem,5vw,3rem);right:clamp(1.5rem,5vw,3rem);top:7rem}
+  .por-t h1{font-size:clamp(3.4rem,9vw,5.6rem)}
+  .por-t .sub{top:calc(100svh - 7rem - 13rem);font-size:1.15rem}
+  .por-t .acts{top:calc(100svh - 7rem - 6.2rem)}
+}
+/* Menos movimiento: sin entradas ni animación ambiental (portada.js deja la escena quieta) */
+@media (prefers-reduced-motion:reduce){
+  .por-t h1,.por-t .sub,.por-t .acts{animation:none}
+  .h3d-cv,.h3d-card,.h3d-spot,.h3d-et{transition:none}
+  .por-aviso::after{animation:none}
+}
+/* Celular: el pasto se desvanece antes del texto de abajo para que se lea bien */
+@media (max-width:767px){.stage::after{content:'';position:absolute;z-index:2;left:0;right:0;bottom:0;height:36%;pointer-events:none;background:linear-gradient(to bottom,rgb(var(--canvas-rgb) / 0),rgb(var(--canvas-rgb) / .94) 42%)}}

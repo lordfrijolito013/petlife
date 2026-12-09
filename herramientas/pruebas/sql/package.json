@@ -1,0 +1,9 @@
+{
+  "name": "petlife-pruebas-sql",
+  "private": true,
+  "description": "Solo para probar supabase/*.sql con PGlite (Postgres en WebAssembly). No es parte del sitio.",
+  "type": "module",
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.1"
+  }
+}

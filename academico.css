@@ -1,0 +1,107 @@
+/* Zona académica: mismos tokens de Siesta que el sitio. */
+:root{--canvas:#F4EFE6;--panel:#FFFFFF;--accent:#263C32;--accent-hover:#1B2C24;--nariz:#D98561;--text-primary:#252724;--text-secondary:#5A5A52;--line:#DCD2C2;
+  --serif:"Newsreader",Georgia,serif;--sans:"Atkinson Hyperlegible Next",system-ui,sans-serif;--mono:"Atkinson Hyperlegible Mono",ui-monospace,monospace}
+*{box-sizing:border-box;margin:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;background:var(--canvas)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--canvas);color:var(--text-primary);font:400 1rem/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:.18em}
+a:focus-visible,.btn:focus-visible,.campo:focus-visible{outline:2px solid var(--nariz);outline-offset:3px}
+
+.barra{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:1rem;padding:.8rem clamp(1rem,4vw,3rem);
+  background:rgba(244,239,230,.72);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.barra img{display:block}
+.barra .etq{font:500 .75rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--text-secondary)}
+.barra .volver{margin-left:auto}
+@media (prefers-reduced-transparency:reduce){.barra{background:var(--canvas);backdrop-filter:none}}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 1.5rem;border:0;border-radius:var(--r-pill);background:var(--accent);color:#fff;
+  font:700 1rem/1 var(--sans);cursor:pointer;transition:background-color 150ms ease,transform 100ms ease-out}
+.btn:hover{background:var(--accent-hover)}
+.btn:active{transform:scale(.97)}
+.campo{display:block;width:100%;height:50px;padding:0 1rem;border:1px solid var(--line);border-radius:var(--r-sm);background:#fff;font:400 1.05rem/1 var(--sans);margin:.4rem 0 1rem}
+
+.puerta{min-height:80vh;display:grid;place-items:center;padding:2rem 1rem}
+.f-clave{width:min(26rem,100%);background:var(--panel);border-radius:var(--r-lg);padding:2rem;box-shadow:var(--sombra-1)}
+.f-clave h1{font:400 2rem/1.1 var(--serif);margin-bottom:.6rem}
+.f-clave p{color:var(--text-secondary);margin-bottom:1.2rem}
+.f-clave label{font:500 .75rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--text-secondary)}
+.error{color:#B3261E!important;font-weight:700}
+
+.contenido{max-width:72rem;margin:0 auto;padding:2.5rem clamp(1rem,4vw,3rem) 4rem}
+.intro h1{font:400 clamp(2.2rem,4vw,3.4rem)/1.05 var(--serif);letter-spacing:-.02em;margin:.5rem 0 .8rem}
+.intro p{max-width:65ch}
+.label{font:500 .75rem/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--text-secondary)}
+.indice{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.75rem 0 1rem}
+.indice a{padding:.5rem .85rem;border:1px solid var(--line);border-radius:var(--r-pill);background:#fff;text-decoration:none;font-size:.9rem}
+.indice a:hover{border-color:var(--accent)}
+
+.crit{background:var(--panel);border-radius:var(--r-lg);padding:clamp(1.25rem,3vw,2.25rem);margin-top:1.25rem;scroll-margin-top:5rem}
+.crit h2{display:flex;align-items:center;gap:.8rem;font:400 clamp(1.6rem,2.6vw,2.2rem)/1.1 var(--serif);letter-spacing:-.015em;margin-bottom:1rem}
+.crit h2 span{display:inline-grid;place-items:center;width:2.3rem;height:2.3rem;border-radius:50%;background:var(--accent);color:#fff;font:500 1rem/1 var(--mono);flex:none}
+.crit h3{font:700 1.05rem/1.3 var(--sans);margin:1.5rem 0 .6rem}
+.crit h4{font:700 .95rem/1.3 var(--sans);margin-bottom:.3rem}
+.crit p{margin-bottom:.75rem;max-width:75ch}
+.nota{font-size:.9rem;color:var(--text-secondary)}
+.cita{font:400 1.5rem/1.25 var(--serif)}
+
+table{width:100%;border-collapse:collapse;font-size:.92rem;margin:.5rem 0 1rem;display:block;overflow-x:auto}
+th,td{text-align:left;vertical-align:top;padding:.6rem .7rem;border-bottom:1px solid var(--line)}
+thead th{font:500 .72rem/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--text-secondary);background:var(--canvas)}
+tbody th{font-weight:700;background:#FAF9F7}
+tr.total td{font-weight:700}
+
+.ok,.hip,.sim,.pend{font-weight:700}
+.ok{color:#2F6B3A}.hip{color:#8A5A00}.sim{color:#7A3E9D}.pend{color:#B3261E}
+
+.dos-col{display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:1.5rem}
+.cuatro{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:.8rem;margin-bottom:.5rem}
+.cuatro div{background:var(--canvas);border-radius:var(--r-md);padding:1rem}
+.persona{display:grid;grid-template-columns:8rem 1fr;gap:1.25rem;align-items:start;background:var(--canvas);border-radius:var(--r-md);padding:1.25rem}
+.persona img{width:100%}
+.persona dl{display:grid;grid-template-columns:auto 1fr;gap:.4rem 1rem}
+.persona dt{font:500 .72rem/1.6 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--text-secondary)}
+.persona dd{margin:0}
+.marca{display:grid;grid-template-columns:minmax(12rem,18rem) 1fr;gap:1.5rem;align-items:start}
+.logo-caja{background:var(--canvas);border-radius:var(--r-md);padding:2rem 1.5rem}
+.logo-caja img{width:100%}
+.paleta{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:.4rem;margin:.8rem 0}
+.paleta li{display:flex;align-items:center;gap:.6rem;font-size:.9rem}
+.paleta li::before{content:"";width:1.6rem;height:1.6rem;border-radius:var(--r-xs);background:var(--c);border:1px solid var(--line);flex:none}
+.leyes,.fuentes{padding-left:1.2rem;display:grid;gap:.5rem}
+.guion{padding-left:1.3rem;display:grid;gap:.4rem}
+
+.posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem}
+.post{border:1px solid var(--line);border-radius:var(--r-lg);padding:1rem;font-size:.92rem}
+.post p{margin-bottom:.45rem}
+.pieza{position:relative;aspect-ratio:4/5;border-radius:var(--r-sm);overflow:hidden;margin-bottom:.8rem;background:var(--canvas);display:flex;align-items:flex-end}
+.pieza img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pieza.p2 img{object-fit:contain;padding:12%;background:#fff}
+.pieza.p3 img{object-fit:contain;padding:22%}
+.pieza p{position:relative;margin:0!important;padding:1rem;width:100%;font:400 1.35rem/1.1 var(--serif);
+  background:linear-gradient(180deg,rgba(244,239,230,0),rgba(244,239,230,.95) 40%)}
+.copy{color:var(--text-secondary)}
+.cta{font:500 .8rem/1.4 var(--mono);color:var(--accent)}
+
+@media (max-width:640px){.persona,.marca{grid-template-columns:1fr}.persona img{width:6rem}.barra .etq{display:none}}
+
+/* Observaciones del docente (4 nov): responsable, tablero y capturas de los casos de prueba */
+.resp{font:500 .78rem/1.5 var(--mono);letter-spacing:.04em;color:var(--text-secondary);margin:-.4rem 0 1rem!important}
+.resp b{color:var(--text-primary)}
+.fuentes-t td:first-child{min-width:16rem}
+.aviso-ej{background:#FDF3E1;border:1px solid #E8C98A;border-radius:var(--r-sm);padding:.8rem 1rem;color:#5C3D00}
+.tablero{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:.8rem;margin:.8rem 0}
+.kpi{position:relative;display:grid;gap:.25rem;background:var(--canvas);border-radius:var(--r-md);padding:1rem;font-size:.9rem;color:var(--text-secondary);
+  background-image:repeating-linear-gradient(-45deg,transparent 0 10px,rgba(37,39,36,.035) 10px 20px)}
+.kpi strong{font:400 2.2rem/1.1 var(--serif);color:var(--text-primary)}
+.kpi .meta{font-weight:700}.kpi .en{color:#2F6B3A}.kpi .fuera{color:#B3261E}
+.en-vivo{margin-top:.6rem;border:1px dashed var(--line);border-radius:var(--r-sm);padding:.8rem 1rem}
+.en-vivo p{margin:0}
+.caso{margin:1rem 0 0}
+.caso figcaption{margin-bottom:.4rem}
+.capturas{display:grid;grid-template-columns:repeat(auto-fill,minmax(9.5rem,1fr));gap:.6rem}
+.capturas a{display:grid;gap:.3rem;text-decoration:none;font-size:.8rem;color:var(--text-secondary)}
+.capturas img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top;border:1px solid var(--line);border-radius:var(--r-xs);background:var(--canvas);transition:transform 100ms ease-out}
+.capturas a:active img{transform:scale(.97)}
+code{font:400 .88em/1 var(--mono)}

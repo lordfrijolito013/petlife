@@ -1,0 +1,151 @@
+[build]
+  publish = "."
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    # Nadie puede incrustar el sitio (clickjacking sobre el inicio de sesión)
+    X-Frame-Options = "DENY"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+    # Orígenes permitidos: Google Fonts, three.js en jsDelivr (planes 3D) y Supabase. empaquetar.mjs cambia *.supabase.co por el proyecto del paquete.
+    # 'unsafe-inline' sigue en scripts y estilos: las páginas tienen scripts y atributos onload/style en línea (pendiente: hashes)
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://*.supabase.co wss://*.supabase.co; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
+
+
+[[headers]]
+  for = "/herramientas/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/academico*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+# La landing se fusionó con Inicio (tarea 3.5). Los enlaces viejos llevan al recorrido "Arma su plan".
+[[redirects]]
+  from = "/landing"
+  to = "/?desde=landing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/landing.html"
+  to = "/?desde=landing"
+  status = 301
+  force = true
+
+# El sitio es una sola página (decidido el 29 oct). Las páginas viejas llevan a su sección.
+
+[[redirects]]
+  from = "/productos"
+  to = "/?ir=la-caja"
+  status = 301
+
+[[redirects]]
+  from = "/productos.html"
+  to = "/?ir=la-caja"
+  status = 301
+
+[[redirects]]
+  from = "/legal"
+  to = "/?ir=derechos"
+  status = 301
+
+[[redirects]]
+  from = "/legal.html"
+  to = "/?ir=derechos"
+  status = 301
+
+[[redirects]]
+  from = "/contacto"
+  to = "/?ir=aviso"
+  status = 301
+
+[[redirects]]
+  from = "/contacto.html"
+  to = "/?ir=aviso"
+  status = 301
+
+[[redirects]]
+  from = "/nosotros"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/nosotros.html"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/blog"
+  to = "/?ir=blog"
+  status = 301
+
+[[redirects]]
+  from = "/blog.html"
+  to = "/?ir=blog"
+  status = 301
+
+[[redirects]]
+  from = "/blog-12-meses"
+  to = "/?ir=blog-un-ano"
+  status = 301
+
+[[redirects]]
+  from = "/blog-12-meses.html"
+  to = "/?ir=blog-un-ano"
+  status = 301
+
+[[redirects]]
+  from = "/blog-cuanto-cuesta"
+  to = "/?ir=blog-costo"
+  status = 301
+
+[[redirects]]
+  from = "/blog-cuanto-cuesta.html"
+  to = "/?ir=blog-costo"
+  status = 301
+
+[[redirects]]
+  from = "/maestro"
+  to = "/academico"
+  status = 301
+
+[[redirects]]
+  from = "/maestro.html"
+  to = "/academico"
+  status = 301
+
+[[redirects]]
+  from = "/gracias"
+  to = "/?ir=aviso"
+  status = 301
+
+[[redirects]]
+  from = "/gracias.html"
+  to = "/?ir=aviso"
+  status = 301
+
+[[headers]]
+  for = "/mi-petlife*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+# Archivos de configuración del proyecto: no se publican como páginas
+[[redirects]]
+  from = "/supabase/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[functions]
+  directory = "netlify/functions"
+
+# Caché del navegador: las imágenes casi no cambian; HTML, CSS y JS se revalidan en cada visita (Netlify usa ETag)
+[[headers]]
+  for = "/media/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"

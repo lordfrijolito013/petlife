@@ -1,0 +1,140 @@
+[
+ {
+  "area": "Mi PetLife con base",
+  "nombre": "Al entrar, Mi PetLife muestra el perro y la suscripción que tiene la base",
+  "estado": "APROBADO",
+  "nota": "$3076.00, 155 g, cada 58 días"
+ },
+ {
+  "area": "Mi PetLife con base",
+  "nombre": "Prueba 1 · Cambiar el peso: el servidor guarda y propone; la página lo muestra y la caja sigue igual hasta aceptar",
+  "estado": "APROBADO",
+  "nota": "155 → 230 g propuestos"
+ },
+ {
+  "area": "Mi PetLife con base",
+  "nombre": "Prueba 1 · Aceptar el cambio lo aplica en la base; el pedido ya hecho no cambia",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife con base",
+  "nombre": "Cada error del servidor tiene su mensaje, no revela detalles internos y no guarda nada",
+  "estado": "APROBADO",
+  "nota": "6 códigos y tiempo agotado"
+ },
+ {
+  "area": "Mi PetLife con base",
+  "nombre": "Prueba 4 · Si el servidor falla, no se guarda nada, el formulario conserva lo escrito y \"Reintentar\" funciona",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife con base",
+  "nombre": "\"Mantener la actual\" con la base: quita la propuesta y la caja sigue igual",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife con base",
+  "nombre": "Prueba 6 · Si otra sesión cambió al perro antes, no se pisa: avisa y no guarda",
+  "estado": "APROBADO",
+  "nota": "Estos datos cambiaron en otra sesión"
+ },
+ {
+  "area": "Mi PetLife con base",
+  "nombre": "Si los precios cambiaron desde la propuesta, aceptar no aplica nada y muestra la nueva",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife con base",
+  "nombre": "Al volver a abrir Mi PetLife (navegador limpio, misma cuenta) todo sale de la base",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife con base",
+  "nombre": "Sin desborde horizontal con la base conectada",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Técnico",
+  "nombre": "Mi PetLife con base: sin errores de consola",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife con base (celular)",
+  "nombre": "Al entrar, Mi PetLife muestra el perro y la suscripción que tiene la base",
+  "estado": "APROBADO",
+  "nota": "$3076.00, 155 g, cada 58 días"
+ },
+ {
+  "area": "Mi PetLife con base (celular)",
+  "nombre": "Prueba 1 · Cambiar el peso: el servidor guarda y propone; la página lo muestra y la caja sigue igual hasta aceptar",
+  "estado": "APROBADO",
+  "nota": "155 → 230 g propuestos"
+ },
+ {
+  "area": "Mi PetLife con base (celular)",
+  "nombre": "Prueba 1 · Aceptar el cambio lo aplica en la base; el pedido ya hecho no cambia",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife con base (celular)",
+  "nombre": "Cada error del servidor tiene su mensaje, no revela detalles internos y no guarda nada",
+  "estado": "APROBADO",
+  "nota": "6 códigos"
+ },
+ {
+  "area": "Mi PetLife con base (celular)",
+  "nombre": "Prueba 4 · Si el servidor falla, no se guarda nada, el formulario conserva lo escrito y \"Reintentar\" funciona",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife con base (celular)",
+  "nombre": "\"Mantener la actual\" con la base: quita la propuesta y la caja sigue igual",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife con base (celular)",
+  "nombre": "Prueba 6 · Si otra sesión cambió al perro antes, no se pisa: avisa y no guarda",
+  "estado": "APROBADO",
+  "nota": "Estos datos cambiaron en otra sesión"
+ },
+ {
+  "area": "Mi PetLife con base (celular)",
+  "nombre": "Si los precios cambiaron desde la propuesta, aceptar no aplica nada y muestra la nueva",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife con base (celular)",
+  "nombre": "Al volver a abrir Mi PetLife (navegador limpio, misma cuenta) todo sale de la base",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife con base (celular)",
+  "nombre": "Sin desborde horizontal con la base conectada",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Técnico",
+  "nombre": "Mi PetLife con base (celular): sin errores de consola",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Mi PetLife con base",
+  "nombre": "Supabase real (Auth, PostgREST, RLS en la nube)",
+  "estado": "NO VERIFICADO",
+  "nota": "Se usó el SQL real en PGlite con un puente que imita PostgREST; falta correrlo contra un proyecto Supabase."
+ }
+]

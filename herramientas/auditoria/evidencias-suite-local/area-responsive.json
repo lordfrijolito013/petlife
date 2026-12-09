@@ -1,0 +1,416 @@
+[
+ {
+  "area": "Responsive",
+  "nombre": "index.html a 1920 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "index.html a 1920 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "mi-petlife.html a 1920 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "mi-petlife.html a 1920 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "confianza.html a 1920 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "confianza.html a 1920 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "academico.html a 1920 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "academico.html a 1920 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Técnico",
+  "nombre": "Responsive a 1920 px: sin errores de consola",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "index.html a 1440 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "index.html a 1440 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "mi-petlife.html a 1440 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "mi-petlife.html a 1440 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "confianza.html a 1440 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "confianza.html a 1440 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "academico.html a 1440 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "academico.html a 1440 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Técnico",
+  "nombre": "Responsive a 1440 px: sin errores de consola",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "index.html a 1024 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "index.html a 1024 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "mi-petlife.html a 1024 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "mi-petlife.html a 1024 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "confianza.html a 1024 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "confianza.html a 1024 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "academico.html a 1024 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "academico.html a 1024 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Técnico",
+  "nombre": "Responsive a 1024 px: sin errores de consola",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "index.html a 768 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "index.html a 768 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "mi-petlife.html a 768 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "mi-petlife.html a 768 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "confianza.html a 768 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "confianza.html a 768 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "academico.html a 768 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "academico.html a 768 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "Hoja \"carrito\" a 768 px cabe en la pantalla",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "Hoja \"producto\" a 768 px cabe en la pantalla",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "Hoja \"pago\" a 768 px cabe en la pantalla",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "Hoja \"menu\" a 768 px cabe en la pantalla",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "Hoja \"terminos\" a 768 px cabe en la pantalla",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Técnico",
+  "nombre": "Responsive a 768 px: sin errores de consola",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "index.html a 390 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "index.html a 390 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "mi-petlife.html a 390 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "mi-petlife.html a 390 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "confianza.html a 390 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "confianza.html a 390 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "academico.html a 390 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "academico.html a 390 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "Hoja \"carrito\" a 390 px cabe en la pantalla",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "Hoja \"producto\" a 390 px cabe en la pantalla",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "Hoja \"pago\" a 390 px cabe en la pantalla",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "Hoja \"menu\" a 390 px cabe en la pantalla",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "Hoja \"terminos\" a 390 px cabe en la pantalla",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Técnico",
+  "nombre": "Responsive a 390 px: sin errores de consola",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "index.html a 360 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "index.html a 360 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "mi-petlife.html a 360 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "mi-petlife.html a 360 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "confianza.html a 360 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "confianza.html a 360 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "academico.html a 360 px: sin scroll horizontal",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "academico.html a 360 px: sin texto cortado",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "Hoja \"carrito\" a 360 px cabe en la pantalla",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "Hoja \"producto\" a 360 px cabe en la pantalla",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "Hoja \"pago\" a 360 px cabe en la pantalla",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "Hoja \"menu\" a 360 px cabe en la pantalla",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Responsive",
+  "nombre": "Hoja \"terminos\" a 360 px cabe en la pantalla",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Técnico",
+  "nombre": "Responsive a 360 px: sin errores de consola",
+  "estado": "APROBADO",
+  "nota": ""
+ }
+]

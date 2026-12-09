@@ -1,0 +1,590 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>PetLife · Zona académica</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;500&family=Atkinson+Hyperlegible+Next:wght@400;700&family=Newsreader:opsz,wght@6..72,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="academico.css">
+</head>
+<body>
+
+<header class="barra">
+  <a href="index.html" aria-label="Volver al sitio"><img src="media/logo.svg" alt="PetLife" height="28"></a>
+  <span class="etq">Zona académica · Equipo 4</span>
+  <a class="volver" href="index.html">Volver al sitio</a>
+</header>
+
+<!-- Acceso para el docente. shortcut: clave en el navegador, no es seguridad real; basta para "restringida con acceso entregado al docente". -->
+<section class="puerta" id="puerta">
+  <form class="f-clave">
+    <h1>Zona académica</h1>
+    <p>Apartado para el docente con los 12 criterios de la rúbrica. Escribe la clave que te compartió el equipo.</p>
+    <label for="clave">Clave de acceso</label>
+    <input id="clave" class="campo" type="password" autocomplete="off" required>
+    <p class="error" role="alert" hidden>Esa clave no es. Revísala con el equipo.</p>
+    <button class="btn" type="submit">Entrar</button>
+  </form>
+</section>
+
+<main class="contenido" id="contenido" hidden>
+  <div class="intro">
+    <p class="label">Comercio Electrónico · ITH / TecNM · Entrega del lunes 2 de noviembre de 2026</p>
+    <h1>PetLife AI · Equipo 4</h1>
+    <p>Caja por suscripción para el primer año de un cachorro de raza pequeña o mediana, en Hermosillo. Sitio: <a href="https://petl1f3.netlify.app">petl1f3.netlify.app</a>. Cada apartado distingue lo <b class="ok">verificado</b> (con fuente y fecha), las <b class="hip">hipótesis</b> del equipo y lo <b class="sim">simulado</b> en el sitio.</p>
+  </div>
+
+  <nav class="indice" aria-label="Los 12 criterios">
+    <a href="#c1">1. Proyecto y roles</a><a href="#c2">2. Problema y propuesta</a><a href="#c3">3. Cliente</a><a href="#c4">4. Competencia</a>
+    <a href="#c5">5. Modelo de negocio</a><a href="#c6">6. Marca</a><a href="#c7">7. Normatividad</a><a href="#c8">8. Mercadotecnia</a>
+    <a href="#c9">9. Redes sociales</a><a href="#c10">10. Datos y KPI</a><a href="#c11">11. Sitio y evidencias</a><a href="#c12">12. Defensa</a>
+    <a href="#matriz">Matriz de cumplimiento</a><a href="#fuentes">Fuentes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="c1" class="crit">
+    <h2><span>1</span> Identificación del proyecto y roles</h2>
+    <p>Distribución especial de la guía para cinco integrantes: Martín 2 y 5; Eunice 3, 4 y 10; Alejandro 7 y 11; Isaac 6, 8 y 9; Judith 1 y 12.</p>
+    <table>
+      <thead><tr><th>Integrante</th><th>Rol</th><th>Criterios</th><th>Responsabilidad</th></tr></thead>
+      <tbody>
+        <tr><td>Martín Olvera Campillo</td><td>Estratega</td><td>2, 5</td><td>Oferta, propuesta de valor y modelo de negocio; aprueba precios y planes</td></tr>
+        <tr><td>Eunice Nohemí Estrada Díaz</td><td>Investigadora</td><td>3, 4, 10</td><td>Cliente, competencia, datos y KPI; revisa fuentes e imágenes de productos</td></tr>
+        <tr><td>Alejandro López Velázquez</td><td>Constructor digital</td><td>7, 11</td><td>Sitio, políticas publicadas, pruebas en celular y computadora</td></tr>
+        <tr><td>César Isaac Fraijo Morales</td><td>Comunicador</td><td>6, 8, 9</td><td>Marca, mercadotecnia y redes; contenido del sitio</td></tr>
+        <tr><td>Judith Analeth Velázquez Fragoso</td><td>Integradora</td><td>1, 12</td><td>Matriz de cumplimiento, bitácora y ensayo de defensa</td></tr>
+      </tbody>
+    </table>
+    <p class="nota">La guía registra que Judith no asistió a la revisión previa. Su participación y quién cubre la integración mientras tanto se confirman con el docente antes del cierre; no se ocultan.</p>
+
+    <h3>Bitácora de aportaciones</h3>
+    <p>Se usó IA (Claude) como apoyo para investigar, redactar y programar, como permite la guía. Cada fila dice quién la pidió y revisó.</p>
+    <table class="bit">
+      <thead><tr><th>Fecha</th><th>Quién</th><th>Aportación</th><th>Evidencia</th></tr></thead>
+      <tbody>
+        <tr><td>28 oct</td><td>Isaac (Comunicador), con IA</td><td>Investigación de precios reales de alimento, higiene y accesorios; envío y comisiones; leyes</td><td><a href="#fuentes">Fuentes</a>, <a href="#c7">criterio 7</a></td></tr>
+        <tr><td>28 oct</td><td>Isaac (Comunicador), con IA</td><td>Identidad "Siesta": logo de Max dormido, colores, tipografía y manual</td><td><a href="#c6">Criterio 6</a></td></tr>
+        <tr><td>28–29 oct</td><td>Isaac (Comunicador), con IA</td><td>Video de portada (Google Flow) y portada con la caja que se abre</td><td><a href="index.html">Portada del sitio</a></td></tr>
+        <tr><td>29 oct</td><td>Isaac (Comunicador), con IA</td><td>Recorrido "Arma su plan", carrito y pago de demostración, derechos del cliente y políticas</td><td><a href="index.html#arma-su-plan">Recorrido</a>, <a href="#c11">criterio 11</a></td></tr>
+        <tr><td>2 nov</td><td>Isaac (Comunicador), con IA</td><td>Cambio de proveedor a Pet Markt y recálculo de costos; zona académica</td><td><a href="#c5">Criterio 5</a></td></tr>
+        <tr><td>2 dic</td><td>Isaac (Comunicador), con IA</td><td>PetLife 2.0: paleta nueva, catálogo con búsqueda y filtros, configurador en 5 etapas, pedido en 4 pasos con pago pendiente (sin pasarela), panel Mi PetLife, base de datos Supabase con seguridad por cliente, SEO, analítica y accesibilidad</td><td><a href="#c11">Criterio 11</a>, <a href="mi-petlife.html">Mi PetLife</a></td></tr>
+        <tr><td>2 dic</td><td>Isaac (Comunicador), con IA</td><td>Fase 5 del prompt "Premium": cobro por caja con los costos de la investigación, pedido en 5 pasos con IVA y frecuencias a la vista, tarjetas de catálogo fijas con fotos recortadas</td><td><a href="#c5">Criterio 5</a>, <a href="#c11">criterio 11</a></td></tr>
+        <tr><td>2 dic</td><td>Isaac (Comunicador), con IA</td><td>Portada "Cada perro tiene su propio mundo" con golden retriever, textos nuevos y espacio para un modelo 3D realista (.glb)</td><td><a href="index.html">Portada</a></td></tr>
+        <tr><td>2 dic</td><td>Isaac (Comunicador), con IA</td><td>Golden 3D con pelo: anatomía, pelaje por zonas (pecho, orejas, cola, patas), ojos, trufa, pasto nuevo y calidad que se ajusta al equipo</td><td><a href="index.html">Portada</a></td></tr>
+        <tr><td>—</td><td>Martín, Eunice, Alejandro y Judith</td><td class="pend">Por registrar por cada integrante antes de la defensa: qué hizo, cuándo y dónde está su evidencia</td><td>—</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 2 -->
+  <section id="c2" class="crit">
+    <h2><span>2</span> Problema y propuesta de valor</h2>
+    <div class="dos-col">
+      <div><h3>Problema</h3><p>Un dueño primerizo no sabe qué necesita su cachorro en cada etapa. Compra a prueba y error, se queda sin alimento y cambia de croqueta tarde. Las tiendas en línea repiten el último pedido aunque el perro ya haya cambiado. <span class="hip">Hipótesis del equipo; se valida con las entrevistas pendientes (criterio 3).</span></p></div>
+      <div><h3>Propuesta de valor</h3><p class="cita">"Lo que necesita tu perro, resuelto y hasta la puerta de tu casa."</p><p>PetLife arma la caja de su cachorro con productos reales para su etapa, calcula su porción y la ajusta cuando crece. La caja llega antes de que se le acabe el alimento. Es comprobable en el sitio: el recorrido calcula porción, línea de tiempo y caja con precios publicados.</p></div>
+    </div>
+    <p class="nota">Límites: la porción es una estimación con peso, edad y actividad; no es una recomendación clínica. "La app recomienda; tu veterinario decide." La app y la recomendación automática son una <span class="sim">propuesta</span>: en el sitio se simulan con reglas fijas, no con IA implementada.</p>
+  </section>
+
+  <!-- 3 -->
+  <section id="c3" class="crit">
+    <h2><span>3</span> Cliente objetivo y evidencia</h2>
+    <p class="resp">Responsable del apartado: <b>Eunice Nohemí Estrada Díaz</b> (Investigadora) · Fuentes revisadas y enlaces probados el 4 nov 2026</p>
+    <h3>Segmento</h3>
+    <p>Dueño primerizo de <b>un solo perro</b> de raza pequeña o mediana, durante su primer año, en Hermosillo. Solo perros: el alimento de un perro cambia de forma clara de cachorro a adulto, que es justo lo que PetLife ajusta.</p>
+    <h3>Buyer persona <span class="hip">(arquetipo, hipótesis)</span></h3>
+    <div class="persona">
+      <img src="media/max.svg" alt="">
+      <dl>
+        <dt>Quién</dt><dd>Adulto de 26 a 40 años, trabaja tiempo completo, primer perro (como Max, beagle de 8 meses).</dd>
+        <dt>Necesita</dt><dd>No quedarse sin alimento y saber qué le toca a su cachorro sin investigar cada vez.</dd>
+        <dt>Hábitos</dt><dd>Ya paga servicios recurrentes en línea y compra para su mascota en tiendas con entrega.</dd>
+        <dt>Objeciones</dt><dd>No ver el alimento antes, que su perro no lo acepte, suscripciones difíciles de cancelar y desconfiar de recomendaciones automáticas.</dd>
+      </dl>
+    </div>
+    <h3>Evidencia con fuente exacta</h3>
+    <p class="nota">Cada cifra lleva su fuente original (no una nota de prensa que la repite), la página donde aparece, cuándo se publicó y cuándo la consultamos. Las copias de los documentos están en la carpeta de evidencias del equipo.</p>
+    <table class="fuentes-t">
+      <thead><tr><th>Dato exacto</th><th>Fuente original</th><th>Publicada</th><th>Consultada</th><th>Tipo</th></tr></thead>
+      <tbody>
+        <tr><td>66.4 % de las viviendas de México tiene al menos una mascota. Hay 41.2 millones de perros y 19.2 millones de gatos.</td><td>INEGI, <a href="https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/enbiare/ENBIARE2025_RR.pdf" target="_blank" rel="noopener">ENBIARE 2025, Reporte de resultados</a>, página 44</td><td>14 jul 2026</td><td>4 nov 2026</td><td class="ok">Verificado (oficial)</td></tr>
+        <tr><td>De las viviendas con mascota, 58.7 % tiene perro (sin gato) y 24.8 % perro y gato: 83.5 % tiene perro. Sobre el total, unas 55 de cada 100 viviendas.</td><td>INEGI, <a href="https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/enbiare/ENBIARE2025_RR.pdf" target="_blank" rel="noopener">ENBIARE 2025</a>, página 44 (gráfica 47). La suma y la multiplicación (83.5 % × 66.4 %) son cálculo del equipo.</td><td>14 jul 2026</td><td>4 nov 2026</td><td class="ok">Dato oficial con cálculo propio</td></tr>
+        <tr><td>69.8 % de los hogares tenía alguna mascota en 2021; 43.8 millones eran perros.</td><td>INEGI, <a href="https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2021/EstSociodemo/ENBIARE_2021.pdf" target="_blank" rel="noopener">comunicado de prensa 772/21, ENBIARE 2021</a>, páginas 1 y 3. Antes lo citábamos por una nota de ADN40; ahora va a la fuente original.</td><td>14 dic 2021</td><td>4 nov 2026</td><td class="ok">Verificado (oficial)</td></tr>
+        <tr><td>43 % de los dueños de mascota ya usó una IA para la salud o la alimentación de su mascota; la alimentación es lo que más preguntan (55 %). 71 % dice que su veterinario es su fuente más confiable.</td><td><a href="https://talkerresearch.com/3-in-5-say-ai-recommendations-changed-how-they-care-for-their-pet/" target="_blank" rel="noopener">Talker Research para Darwin's</a>: encuesta en línea a 2,000 dueños de EE. UU., del 22 al 28 abr 2026</td><td>31 ago 2026</td><td>4 nov 2026</td><td class="ok">Verificado; estudio de EE. UU. pagado por una marca de alimento</td></tr>
+        <tr><td>Un cachorro como Max (8 meses, 15 kg de adulto) come 214 g al día.</td><td>Royal Canin, <a href="https://www.royalcanin.com/au/dogs/products/retail-products/medium-puppy-dry" target="_blank" rel="noopener">tabla de raciones de Medium Puppy</a> (Australia: la página de México no publica la tabla). Investigación 1-1 del equipo.</td><td>Sin fecha en la página</td><td>28 oct 2026</td><td class="ok">Verificado (fabricante)</td></tr>
+        <tr><td>Edad de 26 a 40 años, primer perro, trabajo de tiempo completo y hábitos de compra del buyer persona</td><td>Supuesto del equipo, sin fuente</td><td>—</td><td>—</td><td class="hip">Hipótesis: se valida con las preguntas 1 y 2 de la entrevista</td></tr>
+        <tr><td>Entrevistas a dueños primerizos</td><td>Guion y registro abajo</td><td>—</td><td>—</td><td class="pend">Pendiente: 0 de 5 al 4 nov 2026</td></tr>
+      </tbody>
+    </table>
+    <p class="nota"><b>Corrección del 4 nov:</b> antes decíamos "55 % de los dueños pregunta a una IA sobre nutrición". En la fuente original, el 55 % es lo que más preguntan quienes usan IA, no el porcentaje de todos los dueños. Lo que sí es de todos es el 43 %.</p>
+
+    <h3>Entrevistas a dueños primerizos <span class="pend">(pendientes)</span></h3>
+    <p><b>Estado al 4 nov 2026: 0 de 5 entrevistas hechas.</b> No reportamos resultados hasta tenerlos. Cada integrante consigue al menos una persona; Eunice junta las notas en el registro. Se hacen antes de la defensa.</p>
+    <div class="dos-col">
+      <div>
+        <h4>A quién entrevistamos</h4>
+        <ul class="leyes">
+          <li>Su primer perro, cachorro de menos de 12 meses o adoptado en el último año.</li>
+          <li>Vive en Hermosillo y es mayor de edad.</li>
+          <li>De preferencia, no es familiar directo del equipo.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Cómo</h4>
+        <ul class="leyes">
+          <li>15 minutos, en persona o por llamada.</li>
+          <li>Se pide permiso para tomar notas y para citar sus palabras sin su nombre. No se graba sin permiso.</li>
+          <li>Solo se anota nombre de pila, edad aproximada, raza y edad del perro.</li>
+        </ul>
+      </div>
+    </div>
+    <h4 style="margin-top:1rem">Guion: preguntas sobre lo que ya hizo, no sobre lo que haría</h4>
+    <ol class="guion">
+      <li>Cuéntame cómo llegó tu perro. ¿Es el primero que tienes? <span class="nota">(filtro)</span></li>
+      <li>¿Qué edad tienes y a qué te dedicas? <span class="nota">(segmento)</span></li>
+      <li>La última vez que compraste su alimento: ¿dónde, cuánto pagaste y cuánto te duró? <span class="nota">(precio)</span></li>
+      <li>¿Alguna vez se te acabó antes de reponerlo? ¿Qué hiciste? <span class="nota">(problema)</span></li>
+      <li>¿Cómo decides cuánto darle y cuándo cambiarle el alimento? ¿A quién le preguntas? <span class="nota">(recomendación automática)</span></li>
+      <li>¿Has usado una app, una página o una IA para preguntar algo de tu perro? ¿Le hiciste caso? <span class="nota">(recomendación automática)</span></li>
+      <li>¿Pagas alguna suscripción? ¿Has cancelado alguna? ¿Qué tan fácil fue? <span class="nota">(cancelación)</span></li>
+      <li>Se le enseña el recorrido "Arma su plan" con su perro. ¿Seguirías la porción que te da o se la preguntarías a tu veterinario? <span class="nota">(recomendación automática)</span></li>
+      <li>Se le enseñan los dos planes. ¿A qué precio te parecería caro? ¿A qué precio, sospechosamente barato? ¿Elegirías alguno? <span class="nota">(precio)</span></li>
+      <li>¿Qué tendría que pasar para que lo cancelaras? <span class="nota">(cancelación)</span></li>
+      <li>¿A quién se lo recomendarías y por qué? <span class="nota">(recomendación de boca en boca)</span></li>
+    </ol>
+    <h4 style="margin-top:1rem">Registro</h4>
+    <table>
+      <thead><tr><th>#</th><th>Fecha</th><th>Entrevistó</th><th>Perfil (edad, perro, edad del perro)</th><th>Caro / barato (preg. 9)</th><th>Lo cancelaría si… (preg. 10)</th><th>¿Seguiría la porción? (preg. 8)</th><th>¿A quién lo recomendaría? (preg. 11)</th><th>Cita textual</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td class="pend" colspan="8">Por hacer</td></tr>
+        <tr><td>2</td><td class="pend" colspan="8">Por hacer</td></tr>
+        <tr><td>3</td><td class="pend" colspan="8">Por hacer</td></tr>
+        <tr><td>4</td><td class="pend" colspan="8">Por hacer</td></tr>
+        <tr><td>5</td><td class="pend" colspan="8">Por hacer</td></tr>
+      </tbody>
+    </table>
+
+    <h3>Hipótesis que siguen por validar</h3>
+    <table>
+      <thead><tr><th>Tema</th><th>Hipótesis</th><th>Lo que sabemos hoy</th><th>Cómo se valida</th><th>Se da por buena si</th><th>Estado</th></tr></thead>
+      <tbody>
+        <tr><td>Precio</td><td>Un dueño primerizo paga $949 al mes por el alimento de su perro con entrega y ajuste por etapa.</td><td>Para Max (beagle de 12.4 kg), comprar lo mismo cuesta $1,920 al mes. Para Kira (chihuahua de 1.5 kg), $447: ahí el plan sale más caro que comprarlo (<a href="#c11">prueba del 4 nov</a>).</td><td>Preguntas 3 y 9 de la entrevista; <a href="#encuesta-sitio">encuesta del sitio</a></td><td>3 de 5 dicen que $949 no es caro para su perro</td><td class="hip">Sin validar</td></tr>
+        <tr><td>Precio</td><td>Para perros de menos de 5 kg hace falta un bulto o un plan más chico.</td><td>A Kira un bulto de 9.07 kg le dura 181 días, y el plan se cobra cada mes (hallazgo de la prueba del 4 nov).</td><td>Pregunta 3 y precios de bultos de 2 a 3 kg con el proveedor de la entrevista; <a href="#encuesta-sitio">encuesta del sitio</a></td><td>Los dueños de perro pequeño compran bultos de 3 kg o menos</td><td class="hip">Sin validar</td></tr>
+        <tr><td>Cancelación</td><td>El miedo a no poder cancelar frena la suscripción; avisar 5 días antes de cada cobro y cancelar en línea lo reduce.</td><td>Sin dato propio. La ley pide cancelar por el mismo medio en que se contrató (<a href="#c7">criterio 7</a>).</td><td>Preguntas 7 y 10 de la entrevista; <a href="#encuesta-sitio">encuesta del sitio</a></td><td>3 de 5 lo mencionan como freno y lo aceptan con el aviso previo</td><td class="hip">Sin validar</td></tr>
+        <tr><td>Cancelación</td><td>56 % de los clientes sigue activo a los 90 días.</td><td>Meta del equipo, sin dato.</td><td>Solo con clientes reales (piloto)</td><td>Retención a 90 días de 56 % o más</td><td class="pend">Requiere piloto</td></tr>
+        <tr><td>Recomendación automática</td><td>El dueño sigue la porción calculada si el sitio dice "tu veterinario decide".</td><td>En EE. UU., 71 % confía más en su veterinario y 43 % ya usó una IA (Talker Research, 2026).</td><td>Preguntas 5, 6 y 8 de la entrevista; <a href="#encuesta-sitio">encuesta del sitio</a></td><td>3 de 5 la seguirían o la llevarían a su veterinario</td><td class="hip">Sin validar</td></tr>
+        <tr><td>Recomendación de boca en boca</td><td>Un cliente contento recomienda PetLife a otro dueño primerizo.</td><td>Sin dato.</td><td>Pregunta 11; en el piloto, cuántos clientes llegan por recomendación de la entrevista; <a href="#encuesta-sitio">encuesta del sitio</a></td><td>3 de 5 nombran a alguien concreto</td><td class="hip">Sin validar</td></tr>
+        <tr><td>Segmento</td><td>El comprador tiene de 26 a 40 años y trabaja tiempo completo.</td><td>Supuesto del equipo.</td><td>Pregunta 2 de la entrevista; <a href="#encuesta-sitio">encuesta del sitio</a></td><td>La mayoría de los entrevistados cae en el rango</td><td class="hip">Sin validar</td></tr>
+      </tbody>
+    </table>
+    <h3 id="encuesta-sitio">Encuesta en el sitio <span class="pend">(sin respuestas todavía)</span></h3>
+    <p>Complementa las entrevistas, no las sustituye: la encuesta dice <i>cuántos</i>, la entrevista dice <i>por qué</i>. Está en la página principal, en la sección <a href="index.html#encuesta">Encuesta</a>: una pregunta a la vez, se contesta con un toque y no pide nombre ni correo. Si la persona dice que todavía no tiene perro, se salta la pregunta del tamaño.</p>
+    <p><b>Dónde quedan las respuestas:</b> en el panel de Netlify del sitio, en <i>Forms → encuesta</i>, con la fecha y la versión de las preguntas; desde ahí se descargan en CSV. El plan gratis de Netlify guarda hasta 100 envíos de formularios al mes. <b>Estado al 4 nov 2026: 0 respuestas</b>, porque la versión con encuesta aún no se publica. No reportamos resultados hasta tenerlos; Eunice los resume aquí con el número de respuestas y la fecha de corte.</p>
+    <table id="enc-preguntas">
+      <thead><tr><th>#</th><th>Pregunta</th><th>Opciones</th><th>Hipótesis que ayuda a validar</th></tr></thead>
+      <tbody><tr><td colspan="4" class="nota">La tabla se llena con las preguntas de <code>encuesta.js</code>.</td></tr></tbody>
+    </table>
+    <p class="nota" id="enc-version">Esta tabla se arma con el mismo archivo que usa la encuesta (<code>encuesta.js</code>), así que si cambian las preguntas, aquí cambian solas.</p>
+    <div class="en-vivo" id="enc-vivo" aria-live="polite"></div>
+  </section>
+
+  <!-- 4 -->
+  <section id="c4" class="crit">
+    <h2><span>4</span> Competencia y diferenciación</h2>
+    <table>
+      <thead><tr><th>Criterio</th><th>Petco México (Easy Buy)</th><th>Petstop MX</th><th>MUTT</th><th>PetLife</th></tr></thead>
+      <tbody>
+        <tr><th>Enlace y fecha</th><td><a href="https://www.petco.com.mx/petco/en/MARCAS/Royal-Canin/Royal-Canin-Alimento-Seco-para-Cachorro-Raza-Mediana%2C-13-6-kg/p/117287" target="_blank" rel="noopener">petco.com.mx</a> · 28 oct 2026</td><td><a href="https://petstop.mx/" target="_blank" rel="noopener">petstop.mx</a> · 2 nov 2026</td><td><a href="https://mutt.mx/" target="_blank" rel="noopener">mutt.mx</a> · 2 nov 2026</td><td>Este sitio</td></tr>
+        <tr><th>Oferta</th><td>Tienda general; recompra automática Easy Buy</td><td>Alimento, accesorios, higiene y desparasitantes</td><td>Alimento natural y premios para perro</td><td>Caja por etapa para un cachorro</td></tr>
+        <tr><th>Precio observable</th><td>Royal Canin Medium Puppy 13.6 kg: $2,900 lista; $2,066.25 con Easy Buy</td><td>Ej.: Bravecto 3 meses desde $555</td><td>Ej.: Pulmón de res, $169 (antes $180)</td><td>Por caja, según el perro: para Max, $3,076 (Esencial) o $3,595 (Compañía) cada 42 días</td></tr>
+        <tr><th>Entregas</th><td>Envío a domicilio nacional</td><td>"Envíos a domicilio en Monterrey"</td><td>Costo de envío calculado al pagar</td><td>Solo Hermosillo, incluido en el precio de la caja</td></tr>
+        <tr><th>Confianza</th><td>Marca nacional con tiendas físicas</td><td>Reseñas por producto</td><td>Testimonios de clientes en portada</td><td>Derechos del cliente con ley y fuente; sin testimonios inventados</td></tr>
+        <tr><th>Perfil de la mascota</th><td>No observado: el cliente cambia el pedido a mano</td><td>No observado</td><td>No observado</td><td>Sí: raza, edad, peso, actividad y sensibilidades</td></tr>
+      </tbody>
+    </table>
+    <p><b>Conclusión accionable:</b> ninguno de los tres pide un perfil del perro ni ajusta el pedido cuando cambia de etapa. PetLife compite por ese ajuste y por la entrega antes de que se acabe el alimento, no por precio. Riesgo: Petco ya tiene recompra con descuento; por eso el sitio compara contra Easy Buy y no contra el precio de lista.</p>
+  </section>
+
+  <!-- 5 -->
+  <section id="c5" class="crit">
+    <h2><span>5</span> Modelo de negocio</h2>
+    <div class="cuatro">
+      <div><h4>Comprador</h4><p>Dueño primerizo de un cachorro, en Hermosillo.</p></div>
+      <div><h4>Proveedores</h4><p><a href="https://www.petmarkt.com.mx/" target="_blank" rel="noopener">Pet Markt</a> (mayorista: alimento, premios, dental y bolsas) y Petco para el kit que Pet Markt no vende.</p></div>
+      <div><h4>Oferta</h4><p>Plan Esencial (alimento) y plan Compañía (alimento, premios, dental, bolsas y kit de bienvenida); compra suelta de productos.</p></div>
+      <div><h4>Ingresos</h4><p>Cobro por caja: la caja sale cuando al perro se le acaba el bulto, y se cobra al salir. Venta suelta: precio de tienda + $353 de envío.</p></div>
+    </div>
+    <h3>Precio de una caja, para Max <span class="ok">(precios de proveedor del 2 nov 2026; modelo vigente desde el 2 dic 2026)</span></h3>
+    <p>Max (beagle, 12.4 kg, 8 meses, muy activo) come 215 g al día (estimación): el bulto de 9.07 kg le dura 42 días. Por eso su caja sale y se cobra cada 42 días; cobro y entrega van al mismo ritmo. Precio = costo × 1.25 ÷ (1 − 0.0335).</p>
+    <table>
+      <thead><tr><th>Concepto, por caja</th><th>Esencial</th><th>Compañía</th></tr></thead>
+      <tbody>
+        <tr><td>Alimento: Instinct Raw Boost 9.07 kg a precio de revendedor (Pet Markt)</td><td>$2,025</td><td>$2,025</td></tr>
+        <tr><td>Envío por caja</td><td>$353</td><td>$353</td></tr>
+        <tr><td>Premios, spray dental y bolsas para 42 días ($287 al mes, revendedor)</td><td>—</td><td>$402</td></tr>
+        <tr class="total"><td>Costo de la caja</td><td>$2,378</td><td>$2,780</td></tr>
+        <tr><td>Precio de la caja, con 25 % de margen y 3.35 % de comisión</td><td>$3,076</td><td>$3,595</td></tr>
+        <tr><td>Equivale al mes (precio × 30 ÷ 42)</td><td>$2,197</td><td>$2,568</td></tr>
+        <tr><td>Ganancia por caja (precio − comisión − costo)</td><td>$595</td><td>$695</td></tr>
+        <tr><td>Kit de bienvenida (Petco − 25 % = $1,571), cobrado una vez en la primera caja</td><td>—</td><td>$2,031</td></tr>
+        <tr><td>Lo mismo comprado por el cliente en la tienda, con envío</td><td>$3,053</td><td>$3,545 (+ $2,094 el kit)</td></tr>
+      </tbody>
+    </table>
+    <p class="nota">Antes (hasta la v32) el sitio mostraba precios ilustrativos de $949 y $1,599 al mes, con los que PetLife perdía dinero en cada cliente y se cobraba cada mes aunque la caja llegara cada 6 semanas. El modelo por caja corrige las dos cosas. A cambio, PetLife ya no es más barato que comprar en la tienda: cuesta $23 más por caja en Esencial y $50 más en Compañía; compite por la comodidad, la entrega a tiempo y el ajuste por etapa. El alimento de adulto no tiene precio de revendedor registrado y se estima con el mismo 25 % de descuento. La viabilidad formal es del tema 5.3. El cálculo vive en un solo lugar (nucleo.js, función cotizar) y el servidor lo repite (supabase/esquema.sql, cotizar_caja); las pruebas comprueban que den lo mismo.</p>
+    <h3>Operación y responsables <span class="hip">(propuesta)</span></h3>
+    <table>
+      <thead><tr><th>Paso</th><th>Qué pasa</th><th>Responsable</th></tr></thead>
+      <tbody>
+        <tr><td>Perfil</td><td>El cliente responde 5 preguntas; se calcula porción y caja</td><td>Sitio (simulado con reglas)</td></tr>
+        <tr><td>Compra</td><td>Elige plan, revisa, confirma con consentimiento del cobro mensual</td><td>Sitio; pago de demostración</td></tr>
+        <tr><td>Surtido</td><td>Pedido a Pet Markt y Petco; requiere registro como tienda en Pet Markt</td><td>Estratega</td></tr>
+        <tr><td>Entrega</td><td>FedEx en Hermosillo, antes de que se acabe el bulto</td><td>Operación (por definir)</td></tr>
+        <tr><td>Check-in</td><td>El cliente cuenta cómo le fue; se ajusta la siguiente caja</td><td>Investigadora (datos)</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 6 -->
+  <section id="c6" class="crit">
+    <h2><span>6</span> Marca y posicionamiento (5.1)</h2>
+    <div class="marca">
+      <div class="logo-caja"><img src="media/logo.svg" alt="Logo de PetLife: Max dormido y la palabra petlife"></div>
+      <div>
+        <h3>Identidad "Siesta"</h3>
+        <p>Un cachorro que duerme es un cachorro que ya comió bien y está tranquilo. PetLife vende ese momento, no croquetas. El logo es Max, el beagle de ejemplo, dormido; su nariz rosa es el único acento de color.</p>
+        <ul class="paleta">
+          <li style="--c:#F4EFE6">Almohada #F4EFE6 · fondo</li><li style="--c:#263C32">Cobija #263C32 · botones y logo</li>
+          <li style="--c:#D98561">Rosa nariz #D98561 · detalles</li><li style="--c:#FFFFFF">Panel #FFFFFF · tarjetas</li>
+        </ul>
+        <p>Tipografía: Newsreader (títulos), Atkinson Hyperlegible Next (texto) y Atkinson Hyperlegible Mono (cifras), todas con licencia libre OFL.</p>
+      </div>
+    </div>
+    <p><b>Posicionamiento:</b> para dueños primerizos que ya compran en línea, PetLife es la caja que se ajusta a la etapa de su cachorro y llega antes de que se le acabe el alimento, a diferencia de la recompra fija de Petco.</p>
+    <p><b>Tono:</b> de tú, frases cortas, sin emojis, sin culpa y sin testimonios inventados.</p>
+    <p><b>Señales de confianza en el sitio:</b> sin permanencia, precio total con IVA antes de pagar, derechos del cliente con su ley, productos reales con enlace a la tienda, y "la app recomienda; tu veterinario decide".</p>
+    <p class="nota">Pendiente: buscar "PetLife" en el registro de marcas del IMPI antes de cualquier uso comercial.</p>
+  </section>
+
+  <!-- 7 -->
+  <section id="c7" class="crit">
+    <h2><span>7</span> Normatividad y políticas</h2>
+    <p>Las políticas están publicadas en el sitio como <b>borradores</b> para el proyecto académico; tendrían que revisarse con un abogado antes de operar.</p>
+    <table>
+      <thead><tr><th>Política</th><th>Dónde está</th><th>Estado</th></tr></thead>
+      <tbody>
+        <tr><td>Términos y condiciones (cobro, cancelación, arrepentimiento, promesa de satisfacción)</td><td><a href="index.html#terminos">Sitio · Términos</a></td><td>Borrador</td></tr>
+        <tr><td>Aviso de privacidad (datos, finalidades, ARCO, autoridad)</td><td><a href="index.html#privacidad">Sitio · Privacidad</a></td><td>Borrador</td></tr>
+        <tr><td>Envíos, cambios y devoluciones, garantía</td><td><a href="index.html#envios">Sitio · Envíos y devoluciones</a></td><td>Borrador</td></tr>
+        <tr><td>Contacto y datos del vendedor</td><td>Pie del sitio y carrito</td><td>Publicado (teléfono no disponible: proyecto sin operación)</td></tr>
+        <tr><td>Tus derechos como cliente (13 derechos con su artículo y enlace oficial)</td><td><a href="index.html#derechos">Sitio · Tus derechos</a></td><td>Publicado</td></tr>
+      </tbody>
+    </table>
+    <h3>Leyes que aplican</h3>
+    <ul class="leyes">
+      <li><b>LFPC, art. 76 Bis fr. VIII y IX</b> (reforma DOF 12-12-2025): consentimiento expreso del cobro recurrente, aviso 5 días antes y cancelación inmediata. En el sitio: casilla obligatoria en el pago.</li>
+      <li><b>LFPC, art. 56:</b> 5 días hábiles para revocar la compra. <b>Art. 92 y 92 Ter:</b> reposición o reembolso más 20 %.</li>
+      <li><b>LFPC, art. 7 Bis:</b> precio total con IVA y envío antes de pagar. En el sitio: "Total hoy, con IVA".</li>
+      <li><b>LFPDPPP:</b> aviso de privacidad, ARCO en 20 + 15 días; autoridad: Secretaría Anticorrupción y Buen Gobierno.</li>
+      <li><b>Ley Federal de Sanidad Animal y NOM-012-SAG/ZOO-2020:</b> registro SENASICA del alimento; se verificaría en cada etiqueta antes de operar.</li>
+    </ul>
+  </section>
+
+  <!-- 8 -->
+  <section id="c8" class="crit">
+    <h2><span>8</span> Mercadotecnia digital</h2>
+    <p><b>Objetivo:</b> que 100 dueños completen el recorrido "Arma su plan" en 8 semanas, con un costo por registro de $40 o menos. <span class="hip">Meta del equipo, por validar.</span></p>
+    <h3>Embudo y contenido por etapa</h3>
+    <table>
+      <thead><tr><th>Etapa</th><th>Qué vive el cliente</th><th>Canal</th><th>Contenido</th><th>Indicador</th></tr></thead>
+      <tbody>
+        <tr><td>Descubrimiento</td><td>Su cachorro creció y no sabe qué comprar</td><td>TikTok e Instagram (video corto)</td><td>"Tu cachorro cambia cada mes"</td><td>Alcance</td></tr>
+        <tr><td>Consideración</td><td>Compara con Petco o su compra de siempre</td><td>Instagram (carrusel) y sitio</td><td>Lo que trae la caja, con precios reales</td><td>Clics al sitio</td></tr>
+        <tr><td>Conversión</td><td>Duda en dar datos y atarse a una suscripción</td><td>Sitio</td><td>Recorrido de 5 preguntas, sin permanencia, derechos visibles</td><td>Recorridos completados y planes en el carrito</td></tr>
+        <tr><td>Fidelización</td><td>Recibe la caja y su perro la prueba</td><td>Correo y check-in</td><td>Consejo de su etapa en cada aviso de envío</td><td>Retención a 90 días</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 9 -->
+  <section id="c9" class="crit">
+    <h2><span>9</span> Social media marketing</h2>
+    <p><b>Redes elegidas:</b> Instagram (<a href="https://www.instagram.com/pet_.l1f3/" target="_blank" rel="noopener">@pet_.l1f3</a>) para carruseles que se guardan y explican paso a paso, y TikTok (<a href="https://www.tiktok.com/@pet._life" target="_blank" rel="noopener">@pet._life</a>) para video corto que llega a quien todavía no nos conoce. <a href="https://www.facebook.com/profile.php?id=61596120124999" target="_blank" rel="noopener">Facebook</a> repite las imágenes de Instagram el mismo día, con el enlace directo al sitio en el texto. <span class="hip">Elección por el tipo de contenido (enseñar antes de vender); no se tienen datos propios de uso por plataforma del público.</span> La cuenta de Instagram ya tiene 2 publicaciones (2 nov 2026).</p>
+    <h3>Calendario de 4 semanas · Instagram martes, jueves y sábado; TikTok miércoles, viernes y domingo</h3>
+    <table class="cal">
+      <thead><tr><th>Semana</th><th>Instagram</th><th>TikTok</th></tr></thead>
+      <tbody>
+        <tr><td>3–8 nov · La caja y su ritmo</td><td>Carrusel: la caja de Max, con precio de tienda · Carrusel: ¿cada cuánto llega su caja? · Carrusel: 4 cambios a los 12 meses</td><td>POV: se acabaron las croquetas · ¿Cuánto come un beagle de 8 meses? · Esto trae la caja de Max</td></tr>
+        <tr><td>10–15 nov · Tu cachorro mes a mes</td><td>Carrusel: tu cachorro cambia cada mes · Historia con encuesta: ¿cada cuánto te quedas sin croquetas? · Carrusel: así funciona en 4 pasos</td><td>Un año de tu cachorro en 20 segundos · Respuesta en video a un comentario · Qué preguntarle al veterinario en la primera consulta</td></tr>
+        <tr><td>17–22 nov · Confianza</td><td>Carrusel: sin permanencia, cómo pausas o cancelas · Carrusel: tus derechos al comprar en línea · Carrusel: qué datos te pedimos y para qué</td><td>PetLife sugiere; tu veterinario decide · Si no le gusta, se cambia · El equipo detrás de PetLife</td></tr>
+        <tr><td>24–29 nov · Arma su plan</td><td>Reel: el recorrido en 30 segundos · Carrusel: preguntas frecuentes · Resultados reales de la encuesta</td><td>El recorrido en 30 segundos · La caja de un perro pequeño · Lo que aprendimos este mes</td></tr>
+      </tbody>
+    </table>
+    <h3>Primeras publicaciones (listas para subir)</h3>
+    <div class="posts">
+      <article class="post">
+        <div class="pieza"><img src="media/redes/instagram-1.jpg" alt="Portada del carrusel: Esto llega a su puerta. Con el precio de tienda de cada cosa."></div>
+        <p><b>Instagram · carrusel de 6 · mar 3 nov</b></p>
+        <p class="copy">La caja de Max con sus 10 productos reales y el precio de tienda de cada uno (Pet Markt y Petco).</p>
+        <p class="cta">CTA: Arma su plan → enlace en la bio</p>
+      </article>
+      <article class="post">
+        <div class="pieza"><img src="media/redes/instagram-2.jpg" alt="Portada del carrusel: Su caja no llega cada mes. Llega antes de que se acabe su bulto."></div>
+        <p><b>Instagram · carrusel de 5 · jue 5 nov</b></p>
+        <p class="copy">La cuenta de Max: 214 g al día, un bulto de 9.07 kg le dura 42 días, por eso su caja llega cada seis semanas.</p>
+        <p class="cta">CTA: Haz la cuenta con sus datos → enlace en la bio</p>
+      </article>
+      <article class="post">
+        <div class="pieza"><img src="media/redes/instagram-3.jpg" alt="Portada del carrusel: Tu cachorro cumple 12 meses: cuatro cambios para prepararte."></div>
+        <p><b>Instagram · carrusel de 6 · sáb 7 nov</b></p>
+        <p class="copy">Alimento, porciones, juguetes e higiene. Contenido para guardar, que lleva al artículo del blog.</p>
+        <p class="cta">CTA: Lee la guía completa → enlace en la bio</p>
+      </article>
+    </div>
+    <p>En TikTok, tres videos verticales de 16 a 18 segundos (mié 4, vie 6 y dom 8 nov) con los mismos datos: el olvido de las croquetas, la cuenta de cuánto come Max y lo que trae su caja.</p>
+    <h3>Métricas esperadas <span class="hip">(metas por validar)</span></h3>
+    <p>Tasa de interacción ≥ 4 % (me gusta + comentarios + guardados ÷ alcance) · 300 clics al sitio en 8 semanas, contados con los toques en el enlace de la bio que muestran las estadísticas de Instagram, más las vistas del perfil en TikTok (el sitio todavía no tiene analítica propia).</p>
+  </section>
+
+  <!-- 10 -->
+  <section id="c10" class="crit">
+    <h2><span>10</span> Datos e indicadores (5.2)</h2>
+    <table>
+      <thead><tr><th>Dato</th><th>Finalidad</th><th>Consentimiento</th><th>Acceso</th><th>Resguardo</th></tr></thead>
+      <tbody>
+        <tr><td>Datos del perro: nombre, raza, nacimiento, peso, actividad, sensibilidades</td><td>Calcular porción y caja</td><td>Al usar el recorrido; aviso de privacidad enlazado</td><td>Estratega e Investigadora</td><td>Hoy solo en el navegador del cliente (localStorage); propuesto: CRM</td></tr>
+        <tr><td>Nombre, correo, teléfono y domicilio</td><td>Entregar y avisar antes de cada cobro</td><td>Casilla "Leí el aviso de privacidad" en el pago</td><td>Operación</td><td>Formulario de Netlify "pedidos" (panel con acceso del equipo)</td></tr>
+        <tr><td>Aceptación del cobro recurrente</td><td>Prueba del consentimiento (LFPC 76 Bis fr. VIII)</td><td>Casilla obligatoria con monto y periodicidad</td><td>Estratega</td><td>Se guarda con fecha y hora en el pedido</td></tr>
+        <tr><td>Correo para avisos</td><td>Avisar cuando haya entrega en su zona</td><td>Formulario "Avísame"</td><td>Comunicador</td><td>Formulario de Netlify "aviso"</td></tr>
+      </tbody>
+    </table>
+    <p><b>CRM conceptual <span class="sim">(propuesto, no implementado)</span>:</b> una ficha por cliente con su perro, plan, fechas de entrega y respuestas del check-in. Sirve para avisar 5 días antes de cada cobro, programar la siguiente caja según lo que dura el bulto y detectar riesgo de cancelación.</p>
+    <p><b>Reporte "De los datos a la estrategia" (17 nov 2026):</b> embudo, conversión, CAC, ticket, ROAS, retención, CLV y margen de contribución con supuestos del equipo, hallazgo y propuesta. <a href="docs/PetLife-reporte-indicadores.pdf" target="_blank" rel="noopener">Reporte en PDF</a> · <a href="docs/PetLife-anexo-indicadores.xlsx">anexo en Excel con las fórmulas</a>. Sus cifras son una proyección, no resultados reales; la propuesta de cobrar según el perro es la que hoy usa el sitio (cobro por caja).</p>
+    <h3>Cuatro indicadores</h3>
+    <table>
+      <thead><tr><th>Indicador</th><th>Fórmula</th><th>Meta (hipótesis)</th><th>Fuente del dato</th></tr></thead>
+      <tbody>
+        <tr><td>Recorrido completado</td><td>Recorridos que llegan al plan ÷ recorridos iniciados</td><td>≥ 50 %</td><td>Analítica del sitio</td></tr>
+        <tr><td>Conversión a plan</td><td>Pedidos con plan ÷ recorridos completados</td><td>≥ 10 %</td><td>Formulario "pedidos"</td></tr>
+        <tr><td>Retención a 90 días</td><td>Clientes activos a los 90 días ÷ clientes que empezaron ese mes</td><td>≥ 56 %</td><td>CRM propuesto</td></tr>
+        <tr><td>Costo por cliente (CAC)</td><td>Gasto en anuncios ÷ clientes nuevos</td><td>≤ $400</td><td>Administrador de anuncios y pedidos</td></tr>
+      </tbody>
+    </table>
+    <h3 id="tablero">Tablero de indicadores</h3>
+    <p class="aviso-ej" role="note"><b>Los KPI de este tablero son de ejemplo y no son resultados reales.</b> PetLife todavía no tiene clientes ni analítica. Los números solo muestran cómo se leerá el tablero cuando haya datos.</p>
+    <div class="tablero">
+      <div class="kpi"><span class="label">Recorrido completado · ejemplo</span><strong>55 %</strong><span>66 de 120 recorridos</span><span class="meta en">Meta ≥ 50 % · cumple</span></div>
+      <div class="kpi"><span class="label">Conversión a plan · ejemplo</span><strong>9 %</strong><span>6 pedidos de 66 recorridos</span><span class="meta fuera">Meta ≥ 10 % · abajo</span></div>
+      <div class="kpi"><span class="label">Retención a 90 días · ejemplo</span><strong>60 %</strong><span>3 de 5 clientes siguen</span><span class="meta en">Meta ≥ 56 % · cumple</span></div>
+      <div class="kpi"><span class="label">Costo por cliente · ejemplo</span><strong>$430</strong><span>$2,580 en anuncios ÷ 6</span><span class="meta fuera">Meta ≤ $400 · arriba</span></div>
+    </div>
+    <h4 style="margin-top:1.2rem">Perfiles de prueba del 4 nov 2026 <span class="nota">(salidas reales del sitio; son perros de prueba, no clientes)</span></h4>
+    <table>
+      <thead><tr><th>Perro</th><th>Plan</th><th>Porción</th><th>Un bulto le dura</th><th>Entregas al año</th><th>Precio del plan</th><th>Comprarlo tú, al mes</th></tr></thead>
+      <tbody>
+        <tr><td>Max, beagle, 8 meses, 12.4 kg</td><td>Compañía</td><td>215 g al día</td><td>42 días</td><td>9</td><td>$1,599</td><td>$2,518</td></tr>
+        <tr><td>Kira, chihuahua, 3 meses, 1.5 kg</td><td>Esencial</td><td>50 g al día</td><td>181 días</td><td>2</td><td>$949</td><td>$447</td></tr>
+        <tr><td>Rocko, mestizo mediano, 15 meses, 9 kg</td><td>Esencial</td><td>155 g al día</td><td>59 días</td><td>6</td><td>$949</td><td>$1,307</td></tr>
+      </tbody>
+    </table>
+    <div class="en-vivo" id="en-vivo" aria-live="polite"></div>
+  </section>
+
+  <!-- 11 -->
+  <section id="c11" class="crit">
+    <h2><span>11</span> Sitio web y evidencias</h2>
+    <p class="resp">Responsable del apartado: <b>Alejandro López Velázquez</b> (Constructor digital) · Casos ejecutados el 4 nov 2026 por Isaac con apoyo de IA; Alejandro los repite en vivo en la defensa</p>
+    <table>
+      <thead><tr><th>Pieza</th><th>Estado</th><th>Detalle</th></tr></thead>
+      <tbody>
+        <tr><td>Portada con propuesta de valor, público y llamado a la acción</td><td class="ok">Construido</td><td>"Cada perro tiene su propio mundo.": escena 3D con un golden retriever con pelo (modelo propio generado por código, 730 KB, pelo por capas que se ajusta al equipo), sentado en su pasto con luz de amanecer y niebla ligera; respira, mueve orejas y cola, cambia de postura y sigue el cursor. Tres puntos con tarjeta (nutrición personalizada, alimentación por etapa, entregas programadas), "Crear el plan de mi perro" al configurador y "Descubrir PetLife" a Cómo funciona. Sin WebGL, imagen fija de la escena; si el modelo no carga, perro sencillo de respaldo</td></tr>
+        <tr><td>Catálogo: sección Productos con vitrina de 5 categorías a pantalla completa y 11 productos reales, filtros por categoría, foto, precio y enlace a la tienda; lo que trae la caja en cada plan se muestra al llenar el recorrido</td><td class="ok">Construido</td><td>Compra suelta con botón "Agregar"</td></tr>
+        <tr><td>Catálogo 2.0: búsqueda, filtros por categoría, marca y precio, orden, ficha con cantidad, relacionados y enlace directo a cada producto</td><td class="ok">Construido</td><td>Existencias honestas: no hay almacén propio; se confirma con la tienda antes de enviar</td></tr>
+        <tr><td>Recorrido "Arma su plan" en 5 etapas (Perfil, Físico, Alimentación, Resultados, Plan), con foto opcional, preferencias y restricciones</td><td class="sim">Simulación</td><td>Reglas fijas en el navegador; no es una IA. La porción es una estimación, no una indicación veterinaria</td></tr>
+        <tr><td>Mi PetLife: resumen, perros, suscripción, pedidos, cuándo se acaba el alimento, cuenta y avisos con consentimiento</td><td class="ok">Construido</td><td>Sin cuenta, lo guarda el navegador; con cuenta (correo y contraseña, o enlace al correo), en la base de datos de producción</td></tr>
+        <tr><td>Base de datos (Supabase): clientes, perros, productos, pedidos, suscripciones, avisos y eventos, con seguridad por cliente</td><td class="ok">Conectada</td><td>Proyecto de producción con esquema, semilla y migración 2.2 aplicados y verificados el 7 dic 2026. Un cliente no ve lo de otro y el servidor calcula los precios. Las pruebas automáticas escriben en un proyecto aparte</td></tr>
+        <tr><td>Acceso para un agente de IA (por ejemplo Muse): consultar, armar el carrito con un enlace, registrar y verificar un pedido</td><td class="ok">Construido</td><td>Instrucciones y datos de prueba en <a href="llms.txt">llms.txt</a> (público, enlazado desde la portada). Sin API ni claves: el agente usa el sitio como una persona. Probado el 8 dic 2026 de punta a punta: pedido PL-0001 registrado y visto en Mi PetLife</td></tr>
+        <tr><td>Suscripción (ver, pausar un mes, reanudar, cancelar, cambiar de plan)</td><td class="sim">Simulación</td><td>Queda "pago pendiente": no hay cobros. En una operación real la confirmaría la pasarela de pago</td></tr>
+        <tr><td>Asistente "Pregunta por tu perro" (porción, entregas, cambio a adulto, planes, cancelación)</td><td class="sim">Simulación</td><td>Entiende la pregunta y los datos del perro por palabras clave y responde con las mismas cifras del recorrido; no es una IA generativa ni un veterinario, y lo dice en pantalla</td></tr>
+        <tr><td>Carrito y pedido en 5 pasos, cobro por caja</td><td class="sim">Modo de desarrollo</td><td>5 pasos (datos, dirección, entrega, pago, listo) con resumen fijo: subtotal, envío, IVA incluido, total, frecuencia de cobro y de entrega. Sin pasarela de pago: el pedido se registra como pendiente de pago y no se cobra nada</td></tr>
+        <tr><td>Página "Por qué confiar en PetLife": quiénes somos, productos con tienda y fecha, qué es real hoy, pagos y datos, envíos, opiniones, salud y contacto</td><td class="ok">Construido</td><td>Sin testimonios, certificaciones ni domicilios inventados; la tabla y el estado salen de los mismos datos que usa el sitio</td></tr>
+        <tr><td>SEO, analítica y accesibilidad</td><td class="ok">Construido</td><td>Sitemap, robots y datos estructurados; 17 eventos sin datos personales; revisión WCAG 2.1 AA con axe en claro y oscuro</td></tr>
+        <tr><td>Blog con 2 artículos (primer año del cachorro y cuánto cuesta un perro), con fuentes enlazadas</td><td class="ok">Construido</td><td>Se abren en hoja dentro de la página</td></tr>
+        <tr><td>Modo oscuro con botón en la barra (en el celular, en el menú); el tema nuevo entra en círculo desde el botón y se recuerda la elección</td><td class="ok">Construido</td><td>Sigue al tema del sistema si no se elige; con "reducir movimiento" es un fundido corto</td></tr>
+        <tr><td>Políticas y derechos del cliente</td><td class="ok">Construido</td><td>Borradores marcados como tales</td></tr>
+        <tr><td>App móvil y recomendación automática</td><td class="pend">Falta</td><td>Propuesta para una siguiente fase</td></tr>
+      </tbody>
+    </table>
+    <h3 id="casos">Casos de prueba con tres perfiles de perro</h3>
+    <p>Se llenó el recorrido "Arma su plan" en el sitio con un navegador automatizado (Microsoft Edge) que escribe y da clic como una persona, del nombre al pasaporte, y agrega el plan al carrito. Lo esperado se calculó aparte con la regla publicada y se comparó con lo que muestra la página. Cada perfil prueba algo distinto del ajuste de caja.</p>
+    <table>
+      <thead><tr><th>Entradas</th><th>Max</th><th>Kira</th><th>Rocko</th></tr></thead>
+      <tbody>
+        <tr><td>Qué prueba</td><td>Perro de referencia: cachorro mediano muy activo</td><td>Perra pequeña de 3 meses (porción de cachorrito), sensible al pollo</td><td>Mestizo (pregunta extra de tamaño) que ya es adulto, sensible a la res</td></tr>
+        <tr><td>Raza</td><td>Beagle</td><td>Chihuahua</td><td>Mestizo u otra → mediano</td></tr>
+        <tr><td>Nació</td><td>Marzo 2026 (8 meses)</td><td>Agosto 2026 (3 meses)</td><td>Agosto 2025 (15 meses)</td></tr>
+        <tr><td>Peso · actividad</td><td>12.4 kg · muy activo</td><td>1.5 kg · tranquila</td><td>9 kg · juguetón</td></tr>
+        <tr><td>No le cae bien</td><td>Nada</td><td>Pollo</td><td>Res</td></tr>
+        <tr><td>Plan elegido</td><td>Compañía</td><td>Esencial</td><td>Esencial</td></tr>
+      </tbody>
+    </table>
+    <table>
+      <thead><tr><th>Salida revisada</th><th>Max</th><th>Kira</th><th>Rocko</th></tr></thead>
+      <tbody>
+        <tr><td>Porción (caja y pasaporte)</td><td>215 g al día · <b class="ok">pasa</b></td><td>50 g al día · <b class="ok">pasa</b></td><td>155 g al día · <b class="ok">pasa</b></td></tr>
+        <tr><td>Cuánto le dura un bulto de 9.07 kg</td><td>42 días · <b class="ok">pasa</b></td><td>181 días · <b class="ok">pasa</b></td><td>59 días · <b class="ok">pasa</b></td></tr>
+        <tr><td>Alimento en su caja</td><td>Raw Boost para cachorro · <b class="ok">pasa</b></td><td>Raw Boost para cachorro · <b class="ok">pasa</b></td><td>Raw Boost adulto (cambio por edad) · <b class="ok">pasa</b></td></tr>
+        <tr><td>Avisos de la caja</td><td>Ninguno · <b class="ok">pasa</b></td><td>Lleva pollo: se revisa con su veterinario · <b class="ok">pasa</b></td><td>Revisar que no lleve res; ya come de adulto · <b class="ok">pasa</b></td></tr>
+        <tr><td>Comparación "comprarlo tú" (Esencial / Compañía)</td><td>$1,920 / $2,518 · <b class="ok">pasa</b></td><td>No se muestra: PetLife no sale más barato · <b class="ok">pasa</b></td><td>$1,307 / $1,905 · <b class="ok">pasa</b></td></tr>
+        <tr><td>Plan en el carrito</td><td>Compañía, $1,599 · <b class="ok">pasa</b></td><td>Esencial, $949 · <b class="ok">pasa</b></td><td>Esencial, $949 · <b class="ok">pasa</b></td></tr>
+        <tr><td>Su nombre en los botones y títulos</td><td><b class="ok">pasa</b> (tras corregir)</td><td><b class="ok">pasa</b> (tras corregir)</td><td><b class="ok">pasa</b> (tras corregir)</td></tr>
+        <tr><td>Raza en el pasaporte</td><td>Beagle · <b class="ok">pasa</b></td><td>Chihuahua · <b class="ok">pasa</b></td><td>Mestizo u otra, mediano · <b class="ok">pasa</b> (tras corregir)</td></tr>
+        <tr><td>Errores en la consola</td><td colspan="3">Ninguno en los tres recorridos</td></tr>
+      </tbody>
+    </table>
+    <p class="nota">Resultado final: 30 de 30 revisiones pasan. El cálculo y el guion de la prueba (<code>casos.mjs</code>) están en la carpeta de evidencias para repetirla.</p>
+    <h4>Capturas de entradas y salidas <span class="nota">(toca una para verla completa)</span></h4>
+      <figure class="caso"><figcaption><b>Max · beagle</b></figcaption><div class="capturas"><a href="media/evidencia/max-1-entradas.jpg" target="_blank" rel="noopener"><img src="media/evidencia/max-1-entradas.jpg" alt="Max · beagle: Entradas: sus 5 respuestas y su ficha" loading="lazy"><span>Entradas: sus 5 respuestas y su ficha</span></a><a href="media/evidencia/max-2-linea.jpg" target="_blank" rel="noopener"><img src="media/evidencia/max-2-linea.jpg" alt="Max · beagle: Línea de tiempo" loading="lazy"><span>Línea de tiempo</span></a><a href="media/evidencia/max-3-caja.jpg" target="_blank" rel="noopener"><img src="media/evidencia/max-3-caja.jpg" alt="Max · beagle: Su caja ajustada" loading="lazy"><span>Su caja ajustada</span></a><a href="media/evidencia/max-4-plan.jpg" target="_blank" rel="noopener"><img src="media/evidencia/max-4-plan.jpg" alt="Max · beagle: Plan elegido" loading="lazy"><span>Plan elegido</span></a><a href="media/evidencia/max-5-pasaporte.jpg" target="_blank" rel="noopener"><img src="media/evidencia/max-5-pasaporte.jpg" alt="Max · beagle: Pasaporte" loading="lazy"><span>Pasaporte</span></a></div></figure>
+      <figure class="caso"><figcaption><b>Kira · chihuahua</b></figcaption><div class="capturas"><a href="media/evidencia/kira-1-entradas.jpg" target="_blank" rel="noopener"><img src="media/evidencia/kira-1-entradas.jpg" alt="Kira · chihuahua: Entradas: sus 5 respuestas y su ficha" loading="lazy"><span>Entradas: sus 5 respuestas y su ficha</span></a><a href="media/evidencia/kira-2-linea.jpg" target="_blank" rel="noopener"><img src="media/evidencia/kira-2-linea.jpg" alt="Kira · chihuahua: Línea de tiempo" loading="lazy"><span>Línea de tiempo</span></a><a href="media/evidencia/kira-3-caja.jpg" target="_blank" rel="noopener"><img src="media/evidencia/kira-3-caja.jpg" alt="Kira · chihuahua: Su caja ajustada" loading="lazy"><span>Su caja ajustada</span></a><a href="media/evidencia/kira-4-plan.jpg" target="_blank" rel="noopener"><img src="media/evidencia/kira-4-plan.jpg" alt="Kira · chihuahua: Plan elegido" loading="lazy"><span>Plan elegido</span></a><a href="media/evidencia/kira-5-pasaporte.jpg" target="_blank" rel="noopener"><img src="media/evidencia/kira-5-pasaporte.jpg" alt="Kira · chihuahua: Pasaporte" loading="lazy"><span>Pasaporte</span></a></div></figure>
+      <figure class="caso"><figcaption><b>Rocko · mestizo mediano</b></figcaption><div class="capturas"><a href="media/evidencia/rocko-1-entradas.jpg" target="_blank" rel="noopener"><img src="media/evidencia/rocko-1-entradas.jpg" alt="Rocko · mestizo mediano: Entradas: sus 5 respuestas y su ficha" loading="lazy"><span>Entradas: sus 5 respuestas y su ficha</span></a><a href="media/evidencia/rocko-2-linea.jpg" target="_blank" rel="noopener"><img src="media/evidencia/rocko-2-linea.jpg" alt="Rocko · mestizo mediano: Línea de tiempo" loading="lazy"><span>Línea de tiempo</span></a><a href="media/evidencia/rocko-3-caja.jpg" target="_blank" rel="noopener"><img src="media/evidencia/rocko-3-caja.jpg" alt="Rocko · mestizo mediano: Su caja ajustada" loading="lazy"><span>Su caja ajustada</span></a><a href="media/evidencia/rocko-4-plan.jpg" target="_blank" rel="noopener"><img src="media/evidencia/rocko-4-plan.jpg" alt="Rocko · mestizo mediano: Plan elegido" loading="lazy"><span>Plan elegido</span></a><a href="media/evidencia/rocko-5-pasaporte.jpg" target="_blank" rel="noopener"><img src="media/evidencia/rocko-5-pasaporte.jpg" alt="Rocko · mestizo mediano: Pasaporte" loading="lazy"><span>Pasaporte</span></a></div></figure>
+
+    <h4 style="margin-top:1rem">Errores que encontró la prueba y ya se corrigieron</h4>
+    <table>
+      <thead><tr><th>Error</th><th>Causa</th><th>Corrección (4 nov)</th></tr></thead>
+      <tbody>
+        <tr><td>El botón decía "Ver el año deKira", sin espacio</td><td>El botón acomoda su texto en bloques y se comía el espacio antes del nombre</td><td>Texto y nombre van juntos en un solo bloque</td></tr>
+        <tr><td>Los botones del recorrido salían corridos a la derecha y con una línea encima</td><td>El estilo del pie de página (clase <code>pie</code>) también se aplicaba a la fila de botones</td><td>El estilo se limita al pie de página</td></tr>
+        <tr><td>El pasaporte de un mestizo decía solo "Mestizo u otra", sin su tamaño; en celular el sello tapaba ese texto</td><td>La ficha agregaba el tamaño, pero el pasaporte y la imagen descargable no; el sello ocupa la esquina derecha</td><td>Ficha, pasaporte e imagen usan el mismo texto ("Mestizo u otra, mediano"); en celular la foto y el sello van arriba y el texto abajo</td></tr>
+        <tr><td>"Aviso de privacidad" en las preguntas frecuentes llevaba a <code>legal.html</code>, que ya no existe</td><td>Quedó de la versión con varias páginas</td><td>Ahora abre el aviso dentro de la misma página</td></tr>
+      </tbody>
+    </table>
+    <h4 id="enlaces">Revisión de enlaces (4 nov 2026)</h4>
+    <p>Se revisaron 172 enlaces de la página principal y de esta zona: 68 saltos dentro de la página, 65 archivos (imágenes, capturas, hojas y scripts) y 39 páginas externas (tiendas, leyes, fuentes y redes). 170 respondieron bien a la revisión automática. Los otros 2 rechazan revisiones automáticas: Facebook (respuesta 400) y una ficha de Pet Markt que limita las visitas seguidas (429). Los dos se abrieron a mano en el navegador y cargan bien. Detalle en <code>enlaces.csv</code> de la carpeta de evidencias.</p>
+    <h3>Pruebas de navegación</h3>
+    <table>
+      <thead><tr><th>Fecha</th><th>Prueba</th><th>Resultado</th></tr></thead>
+      <tbody>
+        <tr><td>29 oct</td><td>Recorrido completo con "Luna" (beagle) en computadora y celular de 375 px</td><td>Sin errores; sin desplazamiento lateral</td></tr>
+        <tr><td>29 oct</td><td>Compra: 2 productos sueltos + plan Compañía, código postal fuera de Hermosillo, pedido PL-0001</td><td>Envío $353 → incluido con plan; error claro con CP inválido; confirmación correcta</td></tr>
+        <tr><td>2 nov</td><td>Cambio a Pet Markt: tarjetas, fotos y comparación</td><td>Sin imágenes rotas ni errores en consola</td></tr>
+        <tr><td>2 nov</td><td>Animación de portada: 1,000 puntos del scroll</td><td>Siempre hay una frase visible</td></tr>
+        <tr><td>4 nov</td><td>Encuesta del sitio (<a href="#encuesta-sitio">criterio 3</a>): ruta con perro y sin perro, botón Anterior, envío, que no se pida dos veces, campos del formulario de Netlify, tabla de esta zona, celular de 375 px y modo oscuro</td><td>17 de 17 revisiones pasan. De paso se corrigió una sombra gris que asomaba en la orilla derecha del celular: las hojas laterales cerradas (menú, carrito, legales) la seguían dibujando.</td></tr>
+        <tr><td>5 nov</td><td>Vitrina de productos: las 5 categorías, puntos, "Ver productos" (filtra el catálogo), "Ver todo", celular de 375 px y preferencia de menos movimiento</td><td>22 de 22 revisiones pasan, sin errores en consola ni desborde horizontal.</td></tr>
+        <tr><td>5 nov</td><td>Carrusel de planes: pestañas, flechas, teclado, agregar al carrito, aviso de Multi-mascota, fotos, celular de 375 px, modo oscuro y preferencia de menos movimiento</td><td>24 de 24 revisiones pasan. Texto crema sobre cada color: contraste de 7.3 a 8.1:1; nombre grande: de 5.1 a 6.0:1.</td></tr>
+        <tr><td>5 nov</td><td>Portada nueva: etapas del scroll de ida y regreso, botones, celular de 375 px, modo oscuro, equipo sin WebGL y preferencia de menos movimiento</td><td>19 de 19 revisiones pasan, sin errores en consola; las pruebas de vitrina y planes siguen pasando.</td></tr>
+        <tr><td>6 nov</td><td>Planes interactivos: ficha de cada producto desde su foto o desde la lista, abrir y girar la caja, arrastrar el carrusel con mouse, teclado y celular de 375 px. Portada: colores propios en modo claro y cambio de tema</td><td>17 de 17 revisiones pasan. Se repitieron las pruebas de portada (19 de 19), planes (24 de 24) y vitrina (22 de 22).</td></tr>
+        <tr><td>6 nov</td><td>Portada de croquetas: scroll de ida y regreso, pelota que bota y salta a la caja, botones, celular de 375 × 812 y 375 × 640, modo oscuro, equipo sin WebGL y preferencia de menos movimiento</td><td>42 de 42 revisiones pasan. Se repitieron las pruebas de planes (24 de 24 y 17 de 17) y vitrina (22 de 22).</td></tr>
+        <tr><td>10 nov</td><td>Planes en 3D: una caja distinta por plan que se abre, productos flotando con su etiqueta, iluminado al pasar el ratón, ficha con foto real, celular de 375 px, menos movimiento y respaldo sin WebGL</td><td>21 de 21 revisiones pasan. Se repitieron las pruebas de planes (24 de 24 y 17 de 17), vitrina (22 de 22) y portada (42 de 42).</td></tr>
+        <tr><td>10 nov</td><td>Planes a pantalla completa, a partir de la evaluación del docente: ya no es carrusel; cada plan ocupa la pantalla, con la descripción a un lado (abajo en celular), la ficha del producto fuera de la escena y el aviso de compra de demostración. Computadora, celular de 375 px, menos movimiento y respaldo sin WebGL</td><td>33 de 33 revisiones pasan; sustituyen a las tres pruebas del carrusel. Se repitieron vitrina (22 de 22) y portada (42 de 42).</td></tr>
+        <tr><td>17 nov</td><td>Asistente "Pregunta por tu perro", a partir de la evaluación del docente (uso de IA, 50 %): entiende nombre, peso, edad, raza, actividad y sensibilidades en lenguaje natural; usa el perfil del recorrido; manda al veterinario en temas de salud; computadora y celular</td><td>24 de 24 revisiones pasan. Se repitieron planes (33 de 33), vitrina (22 de 22), portada (42 de 42) y los tres casos del recorrido (Max, Kira y Rocko: todo pasa; solo cambió la fecha de una entrega por correrse otro día).</td></tr>
+        <tr><td>17 nov</td><td>Compra y suscripción completas, a partir de la evaluación del docente (proceso de compra, 70 %; "probar el recorrido completo de suscripción y distinguir simulación de operación real"): el plan dice para qué perro es y su porción; antes de confirmar se ve qué pasa y cuándo (entrega, aviso y siguiente cobro); errores de código postal y de consentimiento; confirmación; "Tu suscripción" para pausar un mes o cancelar de inmediato; pedido solo de productos con envío. Computadora y celular</td><td>39 de 39 revisiones pasan. Se repitieron asistente (24), planes (33), vitrina (22), portada (42) y los tres casos del recorrido.</td></tr>
+        <tr><td>17 nov</td><td>Ficha completa de los 11 productos, a partir de la evaluación del docente ("ampliar la información de productos: fotos, beneficios, opiniones"): más fotos oficiales de la tienda, beneficios y datos resumidos de la descripción de Pet Markt y Petco (consultada el 17 nov 2026), en qué plan va, agregar suelto, y opiniones: solo la calificación que publica la tienda (KONG 4.9 de 5 con 79 reseñas; Easy Walk 4.1 de 5 con 11), "todavía no tiene reseñas" cuando no hay, y ninguna inventada de PetLife. Se abre desde el catálogo y desde Planes. Computadora y celular</td><td>81 de 81 revisiones pasan. Se repitieron compra (39), planes (33), asistente (24) y vitrina (22).</td></tr>
+        <tr><td>17 nov</td><td>Plan Compañía en celular, más limpio: sus 11 productos en 4 columnas, separados y bajo el menú; en lugar de 11 etiquetas encimadas, solo aparece la del producto que tocas, con su ficha abajo. En computadora y en Esencial no cambia</td><td>7 de 7 revisiones pasan (mínimo 78 px entre productos en 375 px). Se repitieron planes a pantalla completa (33), planes 3D (20) y fichas de producto (81).</td></tr>
+        <tr><td>17 nov</td><td>Un asistente personal de IA (por ejemplo Muse) puede armar el carrito con un enlace: <code>/?carrito=compania,kong:2,jerky</code>. El enlace reemplaza el carrito y lo abre con el aviso "Tu asistente armó este carrito"; el domicilio, el método de pago y el consentimiento del cobro mensual los confirma la persona. Las instrucciones y los ids están en <code>/llms.txt</code>, generado desde datos.js</td><td>22 de 22 revisiones pasan en computadora y celular (un solo plan, cantidades con tope de 20, ids desconocidos avisados, total y envío correctos, no se repite al recargar). Se repitió la compra completa (39 de 39).</td></tr>
+        <tr><td>2 dic</td><td>Portada 3D con Max: cursor y parallax, mirada hacia cada punto, tarjetas con mouse, clic, teclado (Tab, Enter, Esc) y toque; enlaces de las tarjetas, "Arma su plan", salida con el scroll, computadora, tableta vertical y horizontal, celular de 375 × 640 y 390 × 844, modo oscuro, equipo sin WebGL y preferencia de menos movimiento</td><td>11 de 11 revisiones automáticas y 12 de 12 visuales pasan, sin errores en consola. La página termina de cargar antes que la escena</td></tr>
+        <tr><td>2 dic</td><td>PetLife 2.0 con navegador automatizado: catálogo (búsqueda, filtros, orden, ficha, cantidad, enlace directo), pedido en 4 pasos con errores por campo, configurador en computadora y celular, Mi PetLife completo, modo nube contra la base de datos real en Postgres (tablas, columnas, funciones y seguridad por cliente), accesibilidad WCAG 2.1 AA con axe en claro y oscuro, desborde de 360 a 1920 px y la portada 3D</td><td>148 de 148 revisiones pasan, sin errores en consola, después de corregir lo que encontraron: el id de una mascota nueva, dos contrastes bajos, enlaces dentro de las tarjetas que voltean, la barra en tableta y un desborde a 360 px</td></tr>
+        <tr><td>4 nov</td><td>Tres perfiles de perro de punta a punta (<a href="#casos">casos de prueba</a>) y revisión de enlaces</td><td>30 de 30 revisiones pasan después de corregir 4 errores; enlaces sin fallas</td></tr>
+        <tr><td>Pendiente</td><td>Repetir los tres casos en el sitio publicado; formularios "pedidos" y "aviso"; prueba en iPad</td><td class="pend">Se hace al publicar</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 12 -->
+  <section id="c12" class="crit">
+    <h2><span>12</span> Dominio y defensa del equipo</h2>
+    <p>Cada integrante defiende sus criterios en la demostración. Guion de 5 minutos:</p>
+    <ol class="guion">
+      <li><b>Judith (1):</b> quiénes somos, roles y cómo se coordinó el equipo.</li>
+      <li><b>Martín (2, 5):</b> problema, propuesta de valor, proveedores y por qué el precio del sitio es ilustrativo.</li>
+      <li><b>Eunice (3, 4, 10):</b> cliente, matriz de competidores, datos y 4 KPI.</li>
+      <li><b>Isaac (6, 8, 9):</b> marca Siesta, embudo y calendario con las 3 publicaciones.</li>
+      <li><b>Alejandro (7, 11):</b> demostración en vivo: portada, recorrido, compra de demostración y políticas.</li>
+    </ol>
+    <p class="nota">Ensayo de la defensa: pendiente de registrar fecha y asistentes.</p>
+  </section>
+
+  <section id="matriz" class="crit">
+    <h2>Matriz de cumplimiento</h2>
+    <table>
+      <thead><tr><th>#</th><th>Criterio</th><th>Puntos</th><th>Estado (autoevaluación)</th><th>Qué falta</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td><a href="#c1">Proyecto y roles</a></td><td>5</td><td>Parcial</td><td>Bitácora de 4 integrantes</td></tr>
+        <tr><td>2</td><td><a href="#c2">Problema y propuesta</a></td><td>10</td><td>Completo</td><td>—</td></tr>
+        <tr><td>3</td><td><a href="#c3">Cliente</a></td><td>10</td><td>Parcial</td><td>Hacer las 5 entrevistas y llenar el registro; juntar respuestas de la encuesta del sitio (fuentes ya con enlace, fecha y página)</td></tr>
+        <tr><td>4</td><td><a href="#c4">Competencia</a></td><td>10</td><td>Completo</td><td>—</td></tr>
+        <tr><td>5</td><td><a href="#c5">Modelo de negocio</a></td><td>10</td><td>Completo</td><td>Visto bueno del Estratega</td></tr>
+        <tr><td>6</td><td><a href="#c6">Marca</a></td><td>10</td><td>Completo</td><td>Búsqueda en IMPI</td></tr>
+        <tr><td>7</td><td><a href="#c7">Normatividad</a></td><td>10</td><td>Completo</td><td>—</td></tr>
+        <tr><td>8</td><td><a href="#c8">Mercadotecnia</a></td><td>10</td><td>Completo</td><td>—</td></tr>
+        <tr><td>9</td><td><a href="#c9">Redes</a></td><td>10</td><td>Parcial</td><td>Tercera publicación en Instagram y primera en TikTok</td></tr>
+        <tr><td>10</td><td><a href="#c10">Datos y KPI</a></td><td>5</td><td>Completo</td><td>—</td></tr>
+        <tr><td>11</td><td><a href="#c11">Sitio y evidencias</a></td><td>5</td><td>Parcial</td><td>Repetir los casos en el sitio publicado y en iPad (casos locales, capturas y enlaces listos)</td></tr>
+        <tr><td>12</td><td><a href="#c12">Defensa</a></td><td>5</td><td>Parcial</td><td>Ensayo con los cinco</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="fuentes" class="crit">
+    <h2>Fuentes</h2>
+    <ul class="fuentes">
+      <li>Catálogo de Pet Markt, <a href="https://www.petmarkt.com.mx/products.json" target="_blank" rel="noopener">petmarkt.com.mx/products.json</a> (precio de lista y de revendedor), 2 nov 2026.</li>
+      <li>Petco México, fichas de producto enlazadas en cada tarjeta del sitio, 28 oct 2026.</li>
+      <li>Petstop MX, <a href="https://petstop.mx/" target="_blank" rel="noopener">petstop.mx</a>, y MUTT, <a href="https://mutt.mx/" target="_blank" rel="noopener">mutt.mx</a>, consultados el 2 nov 2026.</li>
+      <li>Ley Federal de Protección al Consumidor, <a href="https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf" target="_blank" rel="noopener">texto vigente</a>, y reforma del <a href="https://dof.gob.mx/nota_detalle.php?codigo=5775999&amp;fecha=12%2F12%2F2025" target="_blank" rel="noopener">DOF del 12 dic 2025</a>.</li>
+      <li>Ley Federal de Protección de Datos Personales en Posesión de los Particulares, <a href="https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf" target="_blank" rel="noopener">texto vigente</a>.</li>
+      <li>NOM-012-SAG/ZOO-2020, <a href="https://dof.gob.mx/nota_detalle.php?codigo=5707676&amp;fecha=06%2F11%2F2023" target="_blank" rel="noopener">DOF</a>.</li>
+      <li>INEGI, <a href="https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/enbiare/ENBIARE2025_RR.pdf" target="_blank" rel="noopener">Encuesta Nacional de Bienestar Autorreportado (ENBIARE) 2025, Reporte de resultados</a>, 14 jul 2026, página 44. Consultado el 4 nov 2026.</li>
+      <li>INEGI, <a href="https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2021/EstSociodemo/ENBIARE_2021.pdf" target="_blank" rel="noopener">Comunicado de prensa 772/21, ENBIARE 2021</a>, 14 dic 2021, páginas 1 y 3. Consultado el 4 nov 2026.</li>
+      <li>Talker Research para Darwin's, "<a href="https://talkerresearch.com/3-in-5-say-ai-recommendations-changed-how-they-care-for-their-pet/" target="_blank" rel="noopener">3 in 5 say AI recommendations changed how they care for their pet</a>", 31 ago 2026 (encuesta del 22 al 28 abr 2026, 2,000 dueños de EE. UU.). Consultado el 4 nov 2026.</li>
+      <li>Royal Canin, <a href="https://www.royalcanin.com/au/dogs/products/retail-products/medium-puppy-dry" target="_blank" rel="noopener">Medium Puppy, tabla de raciones</a> (Australia). Consultado el 28 oct 2026.</li>
+      <li>Investigación del equipo (archivos 1-1 a 2-3): alimento, higiene y accesorios, envío y comisiones, leyes, distribuidores y costos, 28 oct a 2 nov 2026.</li>
+    </ul>
+  </section>
+</main>
+
+<script src="encuesta.js"></script>
+<script>
+// Encuesta: las preguntas salen de encuesta.js; si en este navegador se contestó, se muestra esa respuesta (no es un resultado)
+(() => {
+  const E = window.ENCUESTA, cuerpo = document.querySelector('#enc-preguntas tbody'); if (!E || !cuerpo) return;
+  const esc = t => String(t).replace(/[&<>"']/g, x => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[x]));
+  cuerpo.innerHTML = E.preguntas.map((p, i) => `<tr><td>${i + 1}</td><td>${esc(p.texto)}${p.soloConPerro ? ' <span class="nota">(solo si tiene perro)</span>' : ''}</td><td>${p.opciones.map(esc).join(' · ')}</td><td>${esc(p.valida)}</td></tr>`).join('')
+    + `<tr><td>${E.preguntas.length + 1}</td><td>¿Algo más que quieras decirnos? <span class="nota">(opcional, texto libre)</span></td><td>—</td><td>Objeciones que no pensamos</td></tr>`;
+  document.getElementById('enc-version').innerHTML += ` Versión de las preguntas: <b>${esc(E.version)}</b>.`;
+  let r = null; try { r = JSON.parse(localStorage.getItem('petlife-encuesta') || 'null'); } catch (e) {}
+  const caja = document.getElementById('enc-vivo');
+  caja.innerHTML = r ? `<h4>Respuesta guardada en este navegador <span class="nota">(una prueba, no cuenta como resultado)</span></h4><p>${E.preguntas.map(p => esc(r[p.id] || '—')).join(' · ')}${r.comentario ? ' · "' + esc(r.comentario) + '"' : ''}</p>`
+    : '<p class="nota">Prueba en vivo: contesta la <a href="index.html#encuesta">encuesta</a> en este navegador y regresa; aquí aparecerá lo que respondiste.</p>';
+})();
+</script>
+<script>
+// Tablero: si en este navegador se llenó el recorrido del sitio, se muestra lo que quedó guardado (dato real de esa prueba)
+(() => {
+  const caja = document.getElementById('en-vivo');
+  let r = null, c = [];
+  try { r = JSON.parse(localStorage.getItem('petlife-recorrido') || 'null'); c = JSON.parse(localStorage.getItem('petlife-carrito') || '[]'); } catch (e) {}
+  if (!caja || !r || !r.nombre) { if (caja) caja.innerHTML = '<p class="nota">Prueba en vivo: llena <a href="index.html#arma-su-plan">"Arma su plan"</a> en este navegador y regresa; aquí aparecerá lo que quedó guardado.</p>'; return; }
+  const esc = t => String(t).replace(/[&<>"']/g, x => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[x]));
+  const plan = c.find(i => i.tipo === 'plan');
+  caja.innerHTML = `<h4>Prueba en vivo en este navegador <span class="nota">(dato real de tu prueba, guardado solo aquí)</span></h4>
+    <p>${esc(r.nombre)}${r.raza ? ', ' + esc(r.raza) : ''}${r.peso ? ', ' + Number(r.peso).toFixed(1) + ' kg' : ''} · llegó al paso ${Math.min(10, (r.max || 0) + 1)} de 10 · ${plan ? 'en el carrito: ' + esc(plan.nombre) + ' ($' + Number(plan.precio).toLocaleString('es-MX') + ')' : 'sin plan en el carrito'}.</p>`;
+})();
+(() => {
+  // shortcut: clave en el navegador, no es seguridad real; basta para un apartado académico.
+  const CLAVE = 'petlife2026', KEY = 'petlife-academico';
+  const puerta = document.getElementById('puerta'), cont = document.getElementById('contenido');
+  const abrir = () => { puerta.hidden = true; cont.hidden = false; if (location.hash) document.querySelector(location.hash)?.scrollIntoView(); };
+  try { if (sessionStorage.getItem(KEY) === '1') abrir(); } catch (e) {}
+  document.querySelector('.f-clave').addEventListener('submit', e => {
+    e.preventDefault();
+    const ok = document.getElementById('clave').value.trim() === CLAVE;
+    document.querySelector('.f-clave .error').hidden = ok;
+    if (ok) { try { sessionStorage.setItem(KEY, '1'); } catch (er) {} abrir(); }
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,236 @@
+[
+ {
+  "area": "Navegación",
+  "nombre": "index.html: enlaces a secciones de la misma página",
+  "estado": "APROBADO",
+  "nota": "72 enlaces internos"
+ },
+ {
+  "area": "Navegación",
+  "nombre": "index.html: enlaces a otras páginas y archivos del sitio",
+  "estado": "APROBADO",
+  "nota": "3 destinos"
+ },
+ {
+  "area": "Técnico",
+  "nombre": "index.html: sin errores de consola ni solicitudes fallidas al cargar",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "confianza.html: enlaces a secciones de la misma página",
+  "estado": "APROBADO",
+  "nota": "9 enlaces internos"
+ },
+ {
+  "area": "Navegación",
+  "nombre": "confianza.html: enlaces a otras páginas y archivos del sitio",
+  "estado": "APROBADO",
+  "nota": "23 destinos"
+ },
+ {
+  "area": "Técnico",
+  "nombre": "confianza.html: sin errores de consola ni solicitudes fallidas al cargar",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "mi-petlife.html: enlaces a secciones de la misma página",
+  "estado": "APROBADO",
+  "nota": "12 enlaces internos"
+ },
+ {
+  "area": "Navegación",
+  "nombre": "mi-petlife.html: enlaces a otras páginas y archivos del sitio",
+  "estado": "APROBADO",
+  "nota": "10 destinos"
+ },
+ {
+  "area": "Técnico",
+  "nombre": "mi-petlife.html: sin errores de consola ni solicitudes fallidas al cargar",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "academico.html: enlaces a secciones de la misma página",
+  "estado": "APROBADO",
+  "nota": "44 enlaces internos"
+ },
+ {
+  "area": "Navegación",
+  "nombre": "academico.html: enlaces a otras páginas y archivos del sitio",
+  "estado": "APROBADO",
+  "nota": "23 destinos"
+ },
+ {
+  "area": "Técnico",
+  "nombre": "academico.html: sin errores de consola ni solicitudes fallidas al cargar",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Enlaces externos (Profeco, leyes, fuentes, redes)",
+  "estado": "NO VERIFICADO",
+  "nota": "No se abrieron uno por uno: dependen de sitios de terceros."
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Menú de escritorio: #como-funciona",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Menú de escritorio: #la-caja",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Menú de escritorio: #planes",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Menú de escritorio: Mi PetLife abre su página",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Botón Atrás del navegador regresa a la página anterior",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Celular: el botón Menú abre el menú",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Celular: Esc cierra el menú",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Celular, menú: #arma-su-plan",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Celular, menú: #la-caja",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Celular, menú: #planes",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Celular, menú: #como-funciona",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Celular, menú: #tranquilidad",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Celular, menú: #derechos",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Celular, menú: #preguntas",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Celular, menú: #encuesta",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Celular, menú: #blog",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Celular, menú: #aviso",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Ruta vieja ?ir=la-caja lleva a #la-caja",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Ruta vieja ?desde=landing lleva a #arma-su-plan",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Ruta vieja ?ir=derechos lleva a #derechos",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Ruta inexistente responde 404",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Página 404 propia con estilos y regreso al sitio, también en una ruta anidada",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Redirecciones 301 de netlify.toml (/landing, /productos, /legal)",
+  "estado": "NO VERIFICADO",
+  "nota": "Solo funcionan en Netlify; en local se probaron los destinos (?ir=, ?desde=)."
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Pantalla de carga se quita sola",
+  "estado": "APROBADO",
+  "nota": "oculta"
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Celular (360 px): mi-petlife.html muestra sus 4 enlaces (con Arma su plan) sin tapar el contenido",
+  "estado": "APROBADO",
+  "nota": ""
+ },
+ {
+  "area": "Navegación",
+  "nombre": "Celular (360 px): confianza.html muestra sus 4 enlaces (con Arma su plan) sin tapar el contenido",
+  "estado": "APROBADO",
+  "nota": ""
+ }
+]

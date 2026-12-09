@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /academico
+Disallow: /mi-petlife
+
+Sitemap: https://petl1f3.netlify.app/sitemap.xml
